@@ -1,0 +1,29 @@
+# Ömer Faruk Özdemir — Portfolio
+
+> Personal portfolio of Ömer Faruk Özdemir: Kinetron Teknoloji, Qura Leather, SaraçCAD and DeveWood. Craft and technology on the same workbench.
+
+## Pages
+
+- [Home](https://farukozdemir.com/): Portfolio, four projects, contact form.
+- [Blog index (TR)](https://farukozdemir.com/blog/): Notes on production, tools and craft.
+- [Blog index (EN)](https://farukozdemir.com/blog/en/): English notes.
+
+## Articles
+
+- [SaraçCAD: Deri kalıbının CAD'i (TR)](https://farukozdemir.com/blog/saraccad-nedir/): Why and how SaraçCAD was built; 2D CAD, parametric stitching, 3D assembly, 1:1 production outputs.
+- [SaraçCAD: A CAD for leather patterns (EN)](https://farukozdemir.com/blog/en/saraccad-nedir/): English version of the above.
+- [Ajanlar tezgâhta: SaraçCAD ve MCP (TR)](https://farukozdemir.com/blog/mcp-ile-kalip-tasarimi/): MCP server, Pro Max only, AI agents designing leather patterns from scratch or by cloning, approval-first workflow.
+- [Agents at the bench: SaraçCAD and MCP (EN)](https://farukozdemir.com/blog/en/mcp-ile-kalip-tasarimi/): English version of the above.
+
+## Projects
+
+- Kinetron Teknoloji A.Ş. — water park safety technology, turnkey installations.
+- Qura Leather — hand-cut and hand-stitched genuine leather goods.
+- SaraçCAD — browser-based 2D leather pattern CAD, parametric stitching, 3D assembly, 1:1 PDF/DXF/STL outputs, MCP integration.
+- DeveWood — wooden accessories.
+
+## Contact
+
+- Contact form on the home page (Web3Forms). No public email address is published.
+- Canonical site: https://farukozdemir.com/
+- Sitemap: https://farukozdemir.com/sitemap.xml

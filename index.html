@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ömer Faruk Özdemir — Kinetron Teknoloji A.Ş. Kurucu Ortak</title>
+    <meta
+      name="description"
+      content="Ömer Faruk Özdemir kişisel portföyü: Kinetron Teknoloji, Qura Leather, SaraçCAD ve DeveWood projeleri. Zanaat ve teknoloji, aynı tezgâhda."
+    />
+    <meta name="theme-color" content="#0A0908" />
+    <meta property="og:title" content="Ömer Faruk Özdemir — Kinetron Teknoloji A.Ş. Kurucu Ortak" />
+    <meta property="og:description" content="Zanaat ve teknoloji, aynı tezgâhda." />
+    <meta property="og:type" content="website" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0908'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='32' fill='%23C67D4E' text-anchor='middle'%3EF%C3%96%3C/text%3E%3C/svg%3E"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: '#0A0908',
+              panel: '#12100E',
+              line: '#2A2520',
+              bone: '#F5F2EB',
+              tan: '#C67D4E',
+            },
+            fontFamily: {
+              sans: ['"DM Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+              serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+              mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+            },
+            maxWidth: {
+              content: '88rem',
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+
+  <body class="bg-ink font-sans text-bone antialiased selection:bg-tan selection:text-ink">
+    <!-- Analog paper / leather grain -->
+    <div class="noise-overlay pointer-events-none fixed inset-0 z-[9999]" aria-hidden="true"></div>
+
+    <a
+      href="#hakkinda"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:bg-tan focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink"
+      data-i18n="a11y.skip"
+      >İçeriğe geç</a
+    >
+
+    <!-- Header -->
+    <header class="fixed inset-x-0 top-0 z-50 border-b border-line bg-ink">
+      <div class="mx-auto flex h-20 max-w-content items-center justify-between gap-6 px-5 sm:px-8">
+        <a href="#ust" class="group" aria-label="Ömer Faruk Özdemir">
+          <span
+            class="text-sm font-bold uppercase tracking-[0.14em] sm:text-base"
+            >Ömer Faruk <span class="text-tan transition-colors group-hover:text-bone">Özdemir</span></span
+          >
+        </a>
+
+        <nav class="hidden items-center gap-8 md:flex" aria-label="Ana menü">
+          <a href="#hakkinda" class="nav-link" data-nav="hakkinda" data-i18n="nav.about">Hakkımda</a>
+          <a href="#projeler" class="nav-link" data-nav="projeler" data-i18n="nav.projects">Projeler</a>
+          <a href="/blog/" class="nav-link" data-i18n="nav.blog">Blog</a>
+          <a href="#iletisim" class="nav-link" data-nav="iletisim" data-i18n="nav.contact">İletişim</a>
+        </nav>
+
+        <div class="flex items-center gap-4">
+          <div
+            id="lang-toggle"
+            class="flex border border-line font-mono text-[10px] tracking-[0.18em]"
+            role="group"
+            aria-label="Dil seçimi / Language selection"
+            data-active="tr"
+          >
+            <button
+              type="button"
+              class="lang-btn border-r border-line px-3 py-2.5"
+              data-lang="tr"
+              aria-pressed="true"
+            >
+              TR
+            </button>
+            <button type="button" class="lang-btn px-3 py-2.5" data-lang="en" aria-pressed="false">
+              EN
+            </button>
+          </div>
+
+          <a
+            href="#iletisim"
+            class="hidden border border-line px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-bone/70 transition-colors hover:border-tan hover:text-tan lg:inline-block"
+            data-i18n="nav.cta"
+            >Konuşalım</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main id="ust">
+      <!-- Hero -->
+      <section id="hakkinda" class="border-b border-line pb-16 pt-32 sm:pb-24 sm:pt-40">
+        <div class="mx-auto max-w-content px-5 sm:px-8">
+          <p class="mono-label flex items-center gap-3 reveal">
+            <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
+            <span data-i18n="hero.eyebrow">KİŞİSEL PORTFÖY — 2026</span>
+          </p>
+
+          <h1
+            class="reveal mt-8 font-serif text-[clamp(3.25rem,11vw,9rem)] uppercase leading-[0.86] tracking-[-0.05em] sm:text-[clamp(4.5rem,13vw,12rem)]"
+            style="--reveal-delay: 60ms"
+          >
+            <span class="whitespace-nowrap">ÖMER FARUK</span><br /><span class="text-tan">ÖZDEMİR</span>
+          </h1>
+
+          <div class="mt-14 grid grid-cols-1 border-t border-line sm:grid-cols-12">
+            <div class="reveal border-line py-10 sm:col-span-5 sm:border-r sm:pr-10">
+              <p
+                class="font-mono text-[11px] uppercase leading-6 tracking-[0.18em] text-tan"
+                data-i18n="hero.role"
+              >
+                Kinetron Teknoloji A.Ş. Kurucu Ortak
+              </p>
+              <p
+                class="mt-6 max-w-lg text-[15px] leading-[1.85] text-bone/55"
+                data-i18n="hero.about"
+              >
+                Kinetron Teknoloji A.Ş.'nin kurucu ortağı; su parkı güvenlik sistemlerinden el yapımı
+                deri ürünlere, özel CAD çözümlerinden ahşap aksesuarlara uzanan bir üretim yolculuğu.
+                Zanaatı ve teknolojiyi aynı tezgâhda buluşturuyorum.
+              </p>
+            </div>
+
+            <!-- Numbered quick index -->
+            <div class="reveal py-10 sm:col-span-7 sm:pl-10" style="--reveal-delay: 100ms">
+              <div
+                class="mb-1 flex items-center justify-between border-b border-line pb-3 font-mono text-[10px] uppercase tracking-[0.2em] text-bone/40"
+              >
+                <span data-i18n="projects.eyebrow">01 / MARKALAR &amp; PROJELER</span>
+                <span class="text-tan">01—04</span>
+              </div>
+
+              <a href="#p1" class="index-row">
+                <span class="font-mono text-[10px] text-tan/80">01</span>
+                <span class="index-name font-serif text-xl leading-tight sm:text-2xl"
+                  >Kinetron Teknoloji<span
+                    class="ml-3 hidden font-mono text-[9px] uppercase tracking-[0.16em] text-bone/35 sm:inline"
+                    data-i18n="kinetron.tag1">Güvenlik Teknolojisi</span
+                  ></span
+                >
+                <span class="index-arrow font-mono text-sm text-bone/30">↗</span>
+              </a>
+
+              <a href="#p2" class="index-row">
+                <span class="font-mono text-[10px] text-tan/80">02</span>
+                <span class="index-name font-serif text-xl leading-tight sm:text-2xl"
+                  >Qura Leather<span
+                    class="ml-3 hidden font-mono text-[9px] uppercase tracking-[0.16em] text-bone/35 sm:inline"
+                    data-i18n="qura.tag1">El Yapımı</span
+                  ></span
+                >
+                <span class="index-arrow font-mono text-sm text-bone/30">↗</span>
+              </a>
+
+              <a href="#p3" class="index-row">
+                <span class="font-mono text-[10px] text-tan/80">03</span>
+                <span class="index-name font-serif text-xl leading-tight sm:text-2xl"
+                  >SaraçCAD<span
+                    class="ml-3 hidden font-mono text-[9px] uppercase tracking-[0.16em] text-bone/35 sm:inline"
+                    data-i18n="saraccad.tag1">Özel Yazılım</span
+                  ></span
+                >
+                <span class="index-arrow font-mono text-sm text-bone/30">↗</span>
+              </a>
+
+              <a href="#p4" class="index-row">
+                <span class="font-mono text-[10px] text-tan/80">04</span>
+                <span class="index-name font-serif text-xl leading-tight sm:text-2xl"
+                  >DeveWood<span
+                    class="ml-3 hidden font-mono text-[9px] uppercase tracking-[0.16em] text-bone/35 sm:inline"
+                    data-i18n="devewood.tag1">Ahşap Aksesuar</span
+                  ></span
+                >
+                <span class="index-arrow font-mono text-sm text-bone/30">↗</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Disciplines -->
+      <div class="border-b border-line bg-panel/40">
+        <div
+          class="mx-auto flex max-w-content flex-wrap items-center justify-between gap-x-8 gap-y-2 px-5 py-5 font-mono text-[10px] uppercase tracking-[0.2em] text-bone/40 sm:px-8"
+        >
+          <span data-i18n="ticker.1">SU PARKI GÜVENLİĞİ</span>
+          <span class="text-tan" aria-hidden="true">/</span>
+          <span data-i18n="ticker.2">DERİ İŞÇİLİĞİ</span>
+          <span class="text-tan" aria-hidden="true">/</span>
+          <span data-i18n="ticker.3">ÖZEL CAD</span>
+          <span class="text-tan" aria-hidden="true">/</span>
+          <span data-i18n="ticker.4">AHŞAP TASARIM</span>
+        </div>
+      </div>
+
+      <!-- Editorial project rows -->
+      <section id="projeler" class="border-b border-line py-24 sm:py-32">
+        <div class="mx-auto max-w-content px-5 sm:px-8">
+          <div class="reveal grid grid-cols-1 gap-8 border-b border-line pb-12 sm:grid-cols-12">
+            <p class="mono-label sm:col-span-3" data-i18n="projects.eyebrow">
+              01 / MARKALAR &amp; PROJELER
+            </p>
+            <div class="sm:col-span-9">
+              <h2
+                class="font-serif text-[clamp(2.75rem,7vw,6rem)] leading-[0.95] tracking-[-0.035em]"
+                data-i18n="projects.title"
+              >
+                Tezgâhtan teknolojiye.
+              </h2>
+              <p class="mt-5 text-[15px] leading-7 text-bone/50" data-i18n="projects.subtitle">
+                Dört ayrı disiplin, tek bir üretim anlayışı.
+              </p>
+            </div>
+          </div>
+
+          <div class="border-t border-line">
+            <!-- 01 -->
+            <a
+              id="p1"
+              href="https://kinetron.com.tr"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-row reveal group grid grid-cols-1 gap-5 border-b border-line py-10 sm:-mx-6 sm:grid-cols-12 sm:gap-8 sm:px-6 sm:py-12"
+              style="--reveal-delay: 60ms"
+              aria-label="Kinetron Teknoloji — siteyi yeni sekmede ziyaret et"
+              data-i18n-aria="aria.kinetron"
+            >
+              <span class="project-index order-1 font-serif text-[4.5rem] leading-[0.8] text-bone/15 sm:col-span-2 sm:text-[7rem]">01</span>
+              <div class="project-name-cell order-2 sm:col-span-4">
+                <div
+                  class="project-plate"
+                  style="background-image: url('assets/kinetron.jpg'); background-position: center 18%"
+                  aria-hidden="true"
+                ></div>
+                <h3 class="project-name font-serif text-[clamp(2.4rem,5vw,4.75rem)] leading-[0.95] tracking-[-0.035em]">
+                  Kinetron Teknoloji
+                </h3>
+              </div>
+              <div class="order-3 sm:col-span-5">
+                <div
+                  class="flex flex-wrap gap-x-6 gap-y-1 font-mono text-[10px] uppercase tracking-[0.16em] text-tan/70"
+                >
+                  <span data-i18n="kinetron.tag1">Güvenlik Teknolojisi</span>
+                  <span data-i18n="kinetron.tag2">Anahtar Teslim</span>
+                </div>
+                <p class="mt-5 max-w-xl text-[14px] leading-[1.85] text-bone/55" data-i18n="kinetron.desc">
+                  Su parkı güvenlik ekipmanları üreten, dünyada birçok tesiste kurulu çözümleriyle
+                  sektörüne yıllardır anahtar teslim güvenlik ortaklığı sunan teknoloji markası.
+                </p>
+              </div>
+              <span class="project-arrow order-4 justify-self-end font-mono text-2xl text-bone/30 sm:col-span-1">↗</span>
+            </a>
+
+            <!-- 02 -->
+            <a
+              id="p2"
+              href="https://quraleather.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-row reveal group grid grid-cols-1 gap-5 border-b border-line py-10 sm:-mx-6 sm:grid-cols-12 sm:gap-8 sm:px-6 sm:py-12"
+              style="--reveal-delay: 100ms"
+              aria-label="Qura Leather — siteyi yeni sekmede ziyaret et"
+              data-i18n-aria="aria.qura"
+            >
+              <span class="project-index order-1 font-serif text-[4.5rem] leading-[0.8] text-bone/15 sm:col-span-2 sm:text-[7rem]">02</span>
+              <div class="project-name-cell order-2 sm:col-span-4">
+                <div
+                  class="project-plate"
+                  style="background-image: url('assets/quraleather.jpg'); background-position: center 30%"
+                  aria-hidden="true"
+                ></div>
+                <h3 class="project-name font-serif text-[clamp(2.4rem,5vw,4.75rem)] leading-[0.95] tracking-[-0.035em]">
+                  Qura Leather
+                </h3>
+              </div>
+              <div class="order-3 sm:col-span-5">
+                <div
+                  class="flex flex-wrap gap-x-6 gap-y-1 font-mono text-[10px] uppercase tracking-[0.16em] text-tan/70"
+                >
+                  <span data-i18n="qura.tag1">El Yapımı</span>
+                  <span data-i18n="qura.tag2">Hakiki Deri</span>
+                </div>
+                <p class="mt-5 max-w-xl text-[14px] leading-[1.85] text-bone/55" data-i18n="qura.desc">
+                  Hobi olarak başlayan bir serüvenin ürünü; hakiki deriden tamamen el kesimi ve el
+                  dikişiyle üretilen cüzdan, çanta, kartlık ve kemer koleksiyonu.
+                </p>
+              </div>
+              <span class="project-arrow order-4 justify-self-end font-mono text-2xl text-bone/30 sm:col-span-1">↗</span>
+            </a>
+
+            <!-- 03 -->
+            <a
+              id="p3"
+              href="https://saraccad.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-row reveal group grid grid-cols-1 gap-5 border-b border-line py-10 sm:-mx-6 sm:grid-cols-12 sm:gap-8 sm:px-6 sm:py-12"
+              style="--reveal-delay: 140ms"
+              aria-label="SaraçCAD — siteyi yeni sekmede ziyaret et"
+              data-i18n-aria="aria.saraccad"
+            >
+              <span class="project-index order-1 font-serif text-[4.5rem] leading-[0.8] text-bone/15 sm:col-span-2 sm:text-[7rem]">03</span>
+              <div class="project-name-cell order-2 sm:col-span-4">
+                <div
+                  class="project-plate"
+                  style="background-image: url('assets/saraccad.jpg'); background-position: center center"
+                  aria-hidden="true"
+                ></div>
+                <h3 class="project-name font-serif text-[clamp(2.4rem,5vw,4.75rem)] leading-[0.95] tracking-[-0.035em]">
+                  SaraçCAD
+                </h3>
+              </div>
+              <div class="order-3 sm:col-span-5">
+                <div
+                  class="flex flex-wrap gap-x-6 gap-y-1 font-mono text-[10px] uppercase tracking-[0.16em] text-tan/70"
+                >
+                  <span data-i18n="saraccad.tag1">Özel Yazılım</span>
+                  <span>CAD &amp; MCP</span>
+                </div>
+                <p class="mt-5 max-w-xl text-[14px] leading-[1.85] text-bone/55" data-i18n="saraccad.desc">
+                  Deri üretimindeki kendi ihtiyaçlarımdan yola çıkarak geliştirdiğim, kalıp ve tasarım
+                  süreçlerini hızlandıran özel CAD uygulaması. Topluluk sayfasında kullanabileceğiniz
+                  ücretsiz deri kalıpları. Yapay zeka ajanları için MCP.
+                </p>
+              </div>
+              <span class="project-arrow order-4 justify-self-end font-mono text-2xl text-bone/30 sm:col-span-1">↗</span>
+            </a>
+
+            <!-- 04 -->
+            <a
+              id="p4"
+              href="https://devewood.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-row reveal group grid grid-cols-1 gap-5 border-b border-line py-10 sm:-mx-6 sm:grid-cols-12 sm:gap-8 sm:px-6 sm:py-12"
+              style="--reveal-delay: 180ms"
+              aria-label="DeveWood — siteyi yeni sekmede ziyaret et"
+              data-i18n-aria="aria.devewood"
+            >
+              <span class="project-index order-1 font-serif text-[4.5rem] leading-[0.8] text-bone/15 sm:col-span-2 sm:text-[7rem]">04</span>
+              <div class="project-name-cell order-2 sm:col-span-4">
+                <h3 class="project-name font-serif text-[clamp(2.4rem,5vw,4.75rem)] leading-[0.95] tracking-[-0.035em]">
+                  DeveWood
+                </h3>
+              </div>
+              <div class="order-3 sm:col-span-5">
+                <div
+                  class="flex flex-wrap gap-x-6 gap-y-1 font-mono text-[10px] uppercase tracking-[0.16em] text-tan/70"
+                >
+                  <span data-i18n="devewood.tag1">Ahşap Aksesuar</span>
+                  <span data-i18n="devewood.tag2">Doğal Malzeme</span>
+                </div>
+                <p class="mt-5 max-w-xl text-[14px] leading-[1.85] text-bone/55" data-i18n="devewood.desc">
+                  Doğal ahşabın karakterini modern formlarla buluşturan, günlük kullanıma yönelik
+                  özgün ahşap aksesuar markası.
+                </p>
+              </div>
+              <span class="project-arrow order-4 justify-self-end font-mono text-2xl text-bone/30 sm:col-span-1">↗</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="iletisim" class="py-24 sm:py-32">
+        <div class="mx-auto max-w-content px-5 sm:px-8">
+          <div class="grid grid-cols-1 gap-14 sm:grid-cols-12 sm:gap-16">
+            <div class="reveal sm:col-span-4">
+              <p class="mono-label" data-i18n="contact.eyebrow">02 / İLETİŞİM</p>
+              <h2
+                class="mt-6 font-serif text-[clamp(2.75rem,6vw,5.5rem)] leading-[0.95] tracking-[-0.035em]"
+                data-i18n="contact.title"
+              >
+                Birlikte bir şey üretelim.
+              </h2>
+              <p class="mt-6 max-w-md text-[15px] leading-[1.85] text-bone/55" data-i18n="contact.subtitle">
+                Sorular, iş birlikleri ya da sadece merhaba demek için yazın.
+              </p>
+              <div
+                class="mt-14 space-y-2 font-mono text-[10px] uppercase tracking-[0.18em] text-bone/35"
+              >
+                <p data-i18n="contact.note1">DERİ · AHŞAP · TEKNOLOJİ</p>
+                <p data-i18n="contact.note2">YENİ FİKİRLERE AÇIK</p>
+              </div>
+            </div>
+
+            <div class="reveal sm:col-span-8" style="--reveal-delay: 100ms">
+              <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+                <!-- Replace the placeholder with your Web3Forms access key (see README.md). -->
+                <input type="hidden" name="access_key" value="b07c5c7d-539a-440c-b979-43a3fe3a2aaf" />
+                <input type="hidden" name="from_name" value="" id="form-from-name" />
+                <input type="hidden" name="redirect" value="" />
+                <!-- Honeypot: hidden from real users, catches bots. -->
+                <div class="absolute -left-[9999px]" aria-hidden="true">
+                  <label for="website">Website</label>
+                  <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+                </div>
+
+                <div class="grid gap-9 sm:grid-cols-2">
+                  <div>
+                    <label for="name" class="field-label" data-i18n="form.name">Ad</label>
+                    <input
+                      type="text"
+                      id="name"
+                      name="name"
+                      required
+                      maxlength="100"
+                      autocomplete="name"
+                      class="field mt-3 w-full rounded-none border-0 border-b border-[#2A2520] bg-transparent px-0 py-3 text-sm text-bone outline-none"
+                      placeholder="Adınız"
+                      data-i18n-placeholder="form.namePlaceholder"
+                    />
+                  </div>
+                  <div>
+                    <label for="email" class="field-label" data-i18n="form.email">E-posta</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      required
+                      maxlength="150"
+                      autocomplete="email"
+                      class="field mt-3 w-full rounded-none border-0 border-b border-[#2A2520] bg-transparent px-0 py-3 text-sm text-bone outline-none"
+                      placeholder="ornek@eposta.com"
+                      data-i18n-placeholder="form.emailPlaceholder"
+                    />
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label for="subject" class="field-label" data-i18n="form.subject">Konu</label>
+                    <div class="relative">
+                      <select
+                        id="subject"
+                        name="subject"
+                        required
+                        class="field mt-3 w-full appearance-none rounded-none border-0 border-b border-[#2A2520] bg-transparent px-0 py-3 pr-8 text-sm text-bone outline-none"
+                      >
+                        <option value="" disabled selected data-i18n="form.subjectPlaceholder">Bir konu seçin</option>
+                        <option value="Genel görüşme" data-i18n="form.subject1">Genel görüşme</option>
+                        <option value="Kinetron Teknoloji" data-i18n="form.subject2">Kinetron Teknoloji</option>
+                        <option value="Qura Leather" data-i18n="form.subject3">Qura Leather</option>
+                        <option value="SaraçCAD">SaraçCAD</option>
+                        <option value="DeveWood">DeveWood</option>
+                        <option value="Diğer" data-i18n="form.subject4">Diğer</option>
+                      </select>
+                      <span class="pointer-events-none absolute bottom-3 right-0 font-mono text-xs text-bone/40" aria-hidden="true">▾</span>
+                    </div>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label for="message" class="field-label" data-i18n="form.message">Mesaj</label>
+                    <textarea
+                      id="message"
+                      name="message"
+                      rows="5"
+                      required
+                      maxlength="5000"
+                      class="field mt-3 w-full resize-y rounded-none border-0 border-b border-[#2A2520] bg-transparent px-0 py-3 text-sm leading-7 text-bone outline-none"
+                      placeholder="Mesajınızı yazın..."
+                      data-i18n-placeholder="form.messagePlaceholder"
+                    ></textarea>
+                  </div>
+                </div>
+
+                <div
+                  id="form-status"
+                  class="form-status mt-8 hidden items-center gap-3 border-l-2 border-tan px-4 py-3 text-sm"
+                  role="status"
+                  aria-live="polite"
+                ></div>
+
+                <div class="mt-12 flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
+                  <button type="submit" id="submit-btn" class="submit-block">
+                    <span data-i18n="form.submit">Mesaj gönder</span>
+                    <span aria-hidden="true">→</span>
+                  </button>
+                  <p class="font-mono text-[10px] uppercase tracking-[0.16em] text-bone/30" data-i18n="form.footnote">
+                    WEB3FORMS İLE GÜVENLİ İLETİM
+                  </p>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-line py-10">
+      <div
+        class="mx-auto flex max-w-content flex-col gap-4 px-5 font-mono text-[10px] uppercase tracking-[0.14em] text-bone/35 sm:flex-row sm:items-center sm:justify-between sm:px-8"
+      >
+        <p data-i18n="footer.rights">© 2026 Ömer Faruk Özdemir. Tüm hakları saklıdır.</p>
+        <div class="flex items-center gap-8">
+          <span class="text-tan/70" data-i18n="footer.craft">CRAFT × CODE</span>
+          <a href="/blog/" class="transition-colors hover:text-tan" data-i18n="nav.blog">Blog</a>
+          <a href="#ust" class="transition-colors hover:text-tan" data-i18n="footer.top">Yukarı dön ↑</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

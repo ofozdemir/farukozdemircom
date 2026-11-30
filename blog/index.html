@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n-title-tr="Blog — Ömer Faruk Özdemir" data-i18n-title-en="Blog — Ömer Faruk Özdemir"
+      >Blog — Ömer Faruk Özdemir</title
+    >
+    <meta
+      name="description"
+      content="Ömer Faruk Özdemir'in üretim, araçlar ve zanaat üzerine notları: SaraçCAD, deri işçiliği ve tezgâhın diğer ucundaki teknoloji."
+      data-i18n-desc-tr="Ömer Faruk Özdemir'in üretim, araçlar ve zanaat üzerine notları: SaraçCAD, deri işçiliği ve tezgâhın diğer ucundaki teknoloji."
+      data-i18n-desc-en="Notes by Ömer Faruk Özdemir on production, tools and craft: SaraçCAD, leatherwork, and the technology at the other end of the bench."
+    />
+    <meta name="theme-color" content="#0A0908" />
+    <meta property="og:title" content="Blog — Ömer Faruk Özdemir" />
+    <meta
+      property="og:description"
+      content="Üretim, araçlar ve aralarındaki cetvel üzerine kayıtlar."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://farukozdemir.com/blog/" />
+    <meta property="og:image" content="https://farukozdemir.com/assets/blog-saraccad-editor.jpg" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0908'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='32' fill='%23C67D4E' text-anchor='middle'%3EF%C3%96%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="canonical" href="https://farukozdemir.com/blog/" />
+    <link rel="alternate" hreflang="tr" href="https://farukozdemir.com/blog/" />
+    <link rel="alternate" hreflang="en" href="https://farukozdemir.com/blog/en/" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: '#0A0908',
+              panel: '#12100E',
+              line: '#2A2520',
+              bone: '#F5F2EB',
+              tan: '#C67D4E',
+            },
+            fontFamily: {
+              sans: ['"DM Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+              serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+              mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+            },
+            maxWidth: {
+              content: '88rem',
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="../style.css" />
+    <script src="../blog.js" defer></script>
+  </head>
+
+  <body class="bg-ink font-sans text-bone antialiased selection:bg-tan selection:text-ink">
+    <!-- Analog paper / leather grain -->
+    <div class="noise-overlay pointer-events-none fixed inset-0 z-[9999]" aria-hidden="true"></div>
+
+    <a
+      href="#ust"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:bg-tan focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink"
+    >
+      <span data-i18n-content="tr">İçeriğe geç</span><span data-i18n-content="en" hidden>Skip to content</span>
+    </a>
+
+    <!-- Header -->
+    <header class="fixed inset-x-0 top-0 z-50 border-b border-line bg-ink">
+      <div class="mx-auto flex h-20 max-w-content items-center justify-between gap-6 px-5 sm:px-8">
+        <a href="/" class="group" aria-label="Ömer Faruk Özdemir">
+          <span
+            class="text-sm font-bold uppercase tracking-[0.14em] sm:text-base"
+            >Ömer Faruk <span class="text-tan transition-colors group-hover:text-bone">Özdemir</span></span
+          >
+        </a>
+
+        <nav class="hidden items-center gap-8 md:flex" aria-label="Ana menü / Main menu">
+          <a href="/#hakkinda" class="nav-link"
+            ><span data-i18n-content="tr">Hakkımda</span><span data-i18n-content="en" hidden>About</span></a
+          >
+          <a href="/#projeler" class="nav-link"
+            ><span data-i18n-content="tr">Projeler</span><span data-i18n-content="en" hidden>Projects</span></a
+          >
+          <a href="/blog/" class="nav-link">Blog</a>
+          <a href="/#iletisim" class="nav-link"
+            ><span data-i18n-content="tr">İletişim</span><span data-i18n-content="en" hidden>Contact</span></a
+          >
+        </nav>
+
+        <div class="flex items-center gap-4">
+          <div
+            id="lang-toggle"
+            class="flex border border-line font-mono text-[10px] tracking-[0.18em]"
+            role="group"
+            aria-label="Dil seçimi / Language selection"
+            data-active="tr"
+          >
+            <button
+              type="button"
+              class="lang-btn border-r border-line px-3 py-2.5"
+              data-lang="tr"
+              aria-pressed="true"
+            >
+              TR
+            </button>
+            <button type="button" class="lang-btn px-3 py-2.5" data-lang="en" aria-pressed="false">
+              EN
+            </button>
+          </div>
+
+          <a
+            href="/#iletisim"
+            class="hidden border border-line px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-bone/70 transition-colors hover:border-tan hover:text-tan lg:inline-block"
+          >
+            <span data-i18n-content="tr">Konuşalım</span><span data-i18n-content="en" hidden>Let's talk</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="ust">
+      <!-- Listing hero -->
+      <section class="border-b border-line pb-16 pt-32 sm:pb-24 sm:pt-40">
+        <div class="mx-auto max-w-content px-5 sm:px-8">
+          <div data-i18n-content="tr">
+            <p class="mono-label flex items-center gap-3">
+              <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
+              KAYITLAR — 2026
+            </p>
+            <h1
+              class="mt-8 font-serif text-[clamp(2.75rem,7vw,6rem)] leading-[0.95] tracking-[-0.035em]"
+            >
+              Tezgâhtan notlar.
+            </h1>
+            <p class="mt-8 max-w-xl text-[15px] leading-[1.85] text-bone/55">
+              Üretim, araçlar ve aralarındaki cetvel üzerine kayıtlar.
+            </p>
+          </div>
+          <div data-i18n-content="en" hidden>
+            <p class="mono-label flex items-center gap-3">
+              <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
+              NOTES — 2026
+            </p>
+            <h1
+              class="mt-8 font-serif text-[clamp(2.75rem,7vw,6rem)] leading-[0.95] tracking-[-0.035em]"
+            >
+              Notes from the bench.
+            </h1>
+            <p class="mt-8 max-w-xl text-[15px] leading-[1.85] text-bone/55">
+              Notes on production, tools, and the ruler between them.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Post list -->
+      <section class="py-14 sm:py-20">
+        <div class="mx-auto max-w-content px-5 sm:px-8">
+          <div class="border-t border-line">
+            <a
+              href="/blog/mcp-ile-kalip-tasarimi/"
+              class="post-card group grid grid-cols-1 gap-6 border-b border-line py-8 sm:grid-cols-12 sm:gap-8 sm:py-10"
+            >
+              <div class="sm:col-span-4">
+                <img
+                  src="/assets/blog-saraccad-3d.jpg"
+                  alt="SaraçCAD 3D montaj görünümü: deri dokulu parçalar ve dikiş iplikleriyle kartlık kalıbı"
+                  loading="lazy"
+                  class="post-thumb"
+                />
+              </div>
+              <div class="sm:col-span-8">
+                <p class="mono-label">
+                  <span class="text-tan">02 · MCP</span>
+                  <span aria-hidden="true">—</span>
+                  <time datetime="2026-11-30">30.11.2026</time>
+                </p>
+                <div data-i18n-content="tr">
+                  <h2 class="mt-4 font-serif text-2xl leading-tight tracking-[-0.02em] sm:text-3xl">
+                    Ajanlar tezgâhta: SaraçCAD ve MCP
+                  </h2>
+                  <p class="mt-4 max-w-xl text-[14px] leading-[1.85] text-bone/55">
+                    MCP sunucusu yapay zekâ ajanlarına deri kalıbı tasarlama yeteneği veriyor:
+                    sıfırdan parametrik taslak ve mevcut kalıbı klonlayarak özelleştirme.
+                  </p>
+                </div>
+                <div data-i18n-content="en" hidden>
+                  <h2 class="mt-4 font-serif text-2xl leading-tight tracking-[-0.02em] sm:text-3xl">
+                    Agents at the bench: SaraçCAD and MCP
+                  </h2>
+                  <p class="mt-4 max-w-xl text-[14px] leading-[1.85] text-bone/55">
+                    The MCP server gives AI agents the ability to design leather patterns: a
+                    parametric draft from scratch and customization by cloning an existing pattern.
+                  </p>
+                </div>
+                <span
+                  class="mt-6 inline-flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-tan"
+                >
+                  <span data-i18n-content="tr">Oku</span><span data-i18n-content="en" hidden>Read</span>
+                  <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </a>
+            <a
+              href="/blog/saraccad-nedir/"
+              class="post-card group grid grid-cols-1 gap-6 border-b border-line py-8 sm:grid-cols-12 sm:gap-8 sm:py-10"
+            >
+              <div class="sm:col-span-4">
+                <img
+                  src="/assets/saraccad.jpg"
+                  alt="SaraçCAD kartı: deri kalıp çizim uygulamasının ekran görünümü"
+                  loading="lazy"
+                  class="post-thumb"
+                />
+              </div>
+              <div class="sm:col-span-8">
+                <p class="mono-label">
+                  <span class="text-tan">01 · SARACAD</span>
+                  <span aria-hidden="true">—</span>
+                  <time datetime="2026-11-30">30.11.2026</time>
+                </p>
+                <div data-i18n-content="tr">
+                  <h2 class="mt-4 font-serif text-2xl leading-tight tracking-[-0.02em] sm:text-3xl">
+                    SaraçCAD: Deri kalıbının CAD'i
+                  </h2>
+                  <p class="mt-4 max-w-xl text-[14px] leading-[1.85] text-bone/55">
+                    Deri kalıbını milimetreyle çizen, aynı geometriyi dikiş deliklerine çeviren ve
+                    1:1 üretime taşıyan tarayıcı tabanlı bir CAD. Neden yazdığımı ve nasıl
+                    çalıştığını anlattım.
+                  </p>
+                </div>
+                <div data-i18n-content="en" hidden>
+                  <h2 class="mt-4 font-serif text-2xl leading-tight tracking-[-0.02em] sm:text-3xl">
+                    SaraçCAD: A CAD for leather patterns
+                  </h2>
+                  <p class="mt-4 max-w-xl text-[14px] leading-[1.85] text-bone/55">
+                    A browser-based CAD that draws leather patterns in millimetre precision,
+                    turns the same geometry into stitch holes and carries it to 1:1 production.
+                    Why I wrote it, and how it works.
+                  </p>
+                </div>
+                <span
+                  class="mt-6 inline-flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-tan"
+                >
+                  <span data-i18n-content="tr">Oku</span><span data-i18n-content="en" hidden>Read</span>
+                  <span aria-hidden="true">→</span>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-line py-10">
+      <div
+        class="mx-auto flex max-w-content flex-col gap-4 px-5 font-mono text-[10px] uppercase tracking-[0.14em] text-bone/35 sm:flex-row sm:items-center sm:justify-between sm:px-8"
+      >
+        <p>
+          <span data-i18n-content="tr">© 2026 Ömer Faruk Özdemir. Tüm hakları saklıdır.</span
+          ><span data-i18n-content="en" hidden>© 2026 Ömer Faruk Özdemir. All rights reserved.</span>
+        </p>
+        <div class="flex items-center gap-8">
+          <span class="text-tan/70">CRAFT × CODE</span>
+          <a href="/blog/" class="transition-colors hover:text-tan">Blog</a>
+          <a href="#ust" class="transition-colors hover:text-tan"
+            ><span data-i18n-content="tr">Yukarı dön ↑</span
+            ><span data-i18n-content="en" hidden>Back to top ↑</span></a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

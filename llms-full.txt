@@ -1,0 +1,44 @@
+# Ömer Faruk Özdemir — Full text corpus
+
+Site: https://farukozdemir.com/
+Owner: Ömer Faruk Özdemir — co-founder, Kinetron Teknoloji A.Ş.
+Tagline: Craft and technology on the same workbench.
+
+## Home
+
+Personal portfolio. Four disciplines, one way of making: water park safety systems, handcrafted leather goods, bespoke CAD tools, wooden accessories.
+
+Projects:
+1. Kinetron Teknoloji A.Ş. — Safety technology. Water park safety equipment, installations at facilities around the world, years of turnkey safety partnership.
+2. Qura Leather — Handcrafted. Genuine leather wallets, bags, card holders and belts, entirely hand-cut and hand-stitched. Began as a hobby.
+3. SaraçCAD — Custom software. A bespoke CAD application developed from the owner's own needs in leather production, speeding up pattern-making and design workflows. Free leather patterns on the community page. MCP support for AI agents.
+4. DeveWood — Wooden accessories. Original line of wooden accessories for everyday use, bringing natural wood character together with modern forms.
+
+Contact form subjects: General inquiry, Kinetron Teknoloji, Qura Leather, Other. Secure delivery via Web3Forms. No public email address.
+
+## Blog index (TR)
+
+Title: Tezgâhtan notlar.
+Description: Production, tools and the ruler between them.
+
+Article 01 — SaraçCAD: Deri kalıbının CAD'i
+Date: 2026-11-30
+Summary: A browser-based CAD that draws leather patterns in millimetre precision, turns the same geometry into stitch holes, and carries it to 1:1 production. Why it was written and how it works: 2D drawing, parametric stitching (pitch 3.85 mm, hole width 1.2 mm, corner optimisation, round/diamond/French holes), gusset unroll, match stitch, 3D assembly with leather textures and X-Ray, 1:1 PDF, laser DXF, member STL.
+
+Article 02 — Ajanlar tezgâhta: SaraçCAD ve MCP
+Date: 2026-11-30
+Summary: SaraçCAD's MCP server gives AI agents the ability to design leather patterns: parametric patterns from scratch (create_wallet_pattern, create_bag_pattern, build_custom_pattern), customization by cloning an existing pattern (clone_and_modify_project, update_project), approval-first workflow. Pro Max subscription required. Tools include list_projects, get_project, get_project_summary, validate_project, render_preview, set_project_settings, delete_project. Security: API keys start with scad_live_, only SHA-256 hash and 14-char prefix stored, max 5 active keys, 60 requests per minute, Pro Max re-checked on every request, clone before modify.
+
+## Blog index (EN)
+
+Title: Notes from the bench.
+Description: Notes on production, tools and the ruler between them.
+
+English versions of both articles above.
+
+## Machine-readable files
+
+- https://farukozdemir.com/robots.txt
+- https://farukozdemir.com/sitemap.xml
+- https://farukozdemir.com/llms.txt
+- https://farukozdemir.com/llms-full.txt
