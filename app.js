@@ -11,7 +11,7 @@ const I18N = {
   tr: {
     'meta.title': 'Ömer Faruk Özdemir — Kinetron Teknoloji A.Ş. Kurucu Ortak',
     'meta.description':
-      'Ömer Faruk Özdemir kişisel portföyü: Kinetron Teknoloji, Qura Leather, SaraçCAD ve DeveWood projeleri. Zanaat ve teknoloji, aynı tezgâhda.',
+      'Ömer Faruk Özdemir kişisel portföyü: Kinetron Teknoloji, Qura Leather, SaraçCAD, hamveri.io ve DeveWood projeleri. Zanaat ve teknoloji, aynı tezgâhda.',
 
     'a11y.skip': 'İçeriğe geç',
     'nav.about': 'Hakkımda',
@@ -21,9 +21,11 @@ const I18N = {
     'nav.cta': 'Konuşalım',
 
     'hero.eyebrow': 'KİŞİSEL PORTFÖY — 2026',
-    'hero.role': 'Kinetron Teknoloji A.Ş. Kurucu Ortak',
-    'hero.about':
-      "Kinetron Teknoloji A.Ş.'nin kurucu ortağı; su parkı güvenlik sistemlerinden el yapımı deri ürünlere, özel CAD çözümlerinden ahşap aksesuarlara uzanan bir üretim yolculuğu. Zanaatı ve teknolojiyi aynı tezgâhda buluşturuyorum.",
+    'hero.role': 'ENDÜSTRİYEL OTOMASYON · MEKATRONİK · ZANAAT',
+    'hero.about1':
+      'Endüstriyel otomasyon sistemleri ve mekatronik projeler geliştiriyorum. Su parkı güvenlik sistemlerinden el yapımı deri ürünlere, özel CAD çözümlerinden ahşap aksesuarlara uzanan çok yönlü bir üretim yolculuğundayım.',
+    'hero.about2':
+      'Gündüz teknoloji tezgâhında, akşam ise hobilerim için zanaat tezgâhında çalışıyorum. Vakit buldukça bu alanı kişisel bir not defteri gibi kullanıp uğraşılarımla ilgili notlar paylaşacağım; bazen elektronik ve yazılım üzerine teknik bir detay, bazen iyi bir deri ürün seçme kılavuzu...',
     'hero.ctaProjects': 'Projeleri keşfet',
     'hero.ctaContact': 'İletişime geç',
 
@@ -36,6 +38,7 @@ const I18N = {
     'aria.kinetron': 'Kinetron Teknoloji — siteyi yeni sekmede ziyaret et',
     'aria.qura': 'Qura Leather — siteyi yeni sekmede ziyaret et',
     'aria.saraccad': 'SaraçCAD — siteyi yeni sekmede ziyaret et',
+    'aria.hamveri': 'hamveri.io — siteyi yeni sekmede ziyaret et',
     'aria.devewood': 'DeveWood — siteyi yeni sekmede ziyaret et',
 
     'ticker.1': 'SU PARKI GÜVENLİĞİ',
@@ -45,7 +48,7 @@ const I18N = {
 
     'projects.eyebrow': '01 / MARKALAR & PROJELER',
     'projects.title': 'Tezgâhtan teknolojiye.',
-    'projects.subtitle': 'Dört ayrı disiplin, tek bir üretim anlayışı.',
+    'projects.subtitle': 'Beş ayrı disiplin, tek bir üretim anlayışı.',
 
     'kinetron.tag1': 'Güvenlik Teknolojisi',
     'kinetron.tag2': 'Anahtar Teslim',
@@ -61,12 +64,33 @@ const I18N = {
     'saraccad.desc':
       'Deri üretimindeki kendi ihtiyaçlarımdan yola çıkarak geliştirdiğim, kalıp ve tasarım süreçlerini hızlandıran özel CAD uygulaması. Topluluk sayfasında kullanabileceğiniz ücretsiz deri kalıpları. Yapay zeka ajanları için MCP.',
 
+    'hamveri.short': 'Bulut IoT',
+    'hamveri.tag1': 'Bulut IoT Platformu',
+    'hamveri.tag2': 'Ultra Hafif',
+    'hamveri.desc':
+      'Saniyeler içinde cihaz ve uygulamalarınızı IoT platformuna bağlayın. Telegram ve Slack bildirimleri alın, canlı paneller tasarlayın ve müşterilerinizle paylaşın.',
+
     'devewood.tag1': 'Ahşap Aksesuar',
     'devewood.tag2': 'Doğal Malzeme',
     'devewood.desc':
       'Doğal ahşabın karakterini modern formlarla buluşturan, günlük kullanıma yönelik özgün ahşap aksesuar markası.',
 
-    'contact.eyebrow': '02 / İLETİŞİM',
+    'notes.eyebrow': '02 / NOTLAR & BLOG',
+    'notes.title': 'Tezgâhtan notlar.',
+    'notes.subtitle':
+      'Elektronikten yazılıma, deriden ahşaba; tezgâhta biriken notlar, kılavuzlar ve denemeler.',
+    'notes.indexName': 'Notlar & Blog',
+    'notes.indexTag': 'Editoryal',
+    'notes.read': 'Oku',
+    'notes.all': 'Tüm notları gör',
+    'notes.post1Title': "SaraçCAD: Deri kalıbının CAD'i",
+    'notes.post1Desc':
+      "Deri kalıbını milimetre hassasiyetinde çizen tarayıcı tabanlı CAD'in nasıl doğduğunu ve nasıl çalıştığını anlattım.",
+    'notes.post2Title': 'Ajanlar tezgâhta: SaraçCAD ve MCP',
+    'notes.post2Desc':
+      'MCP sunucusu yapay zekâ ajanlarına sıfırdan ya da mevcut kalıbı klonlayarak deri kalıbı tasarlama yeteneği veriyor.',
+
+    'contact.eyebrow': '03 / İLETİŞİM',
     'contact.title': 'Birlikte bir şey üretelim.',
     'contact.subtitle': 'Sorular, iş birlikleri ya da sadece merhaba demek için yazın.',
     'contact.note1': 'DERİ · AHŞAP · TEKNOLOJİ',
@@ -101,7 +125,7 @@ const I18N = {
   en: {
     'meta.title': 'Ömer Faruk Özdemir — Co-founder, Kinetron Teknoloji A.Ş.',
     'meta.description':
-      'Personal portfolio of Ömer Faruk Özdemir: Kinetron Teknoloji, Qura Leather, SaraçCAD and DeveWood. Craft and technology on the same workbench.',
+      'Personal portfolio of Ömer Faruk Özdemir: Kinetron Teknoloji, Qura Leather, SaraçCAD, hamveri.io and DeveWood. Craft and technology on the same workbench.',
 
     'a11y.skip': 'Skip to content',
     'nav.about': 'About',
@@ -111,9 +135,11 @@ const I18N = {
     'nav.cta': "Let's talk",
 
     'hero.eyebrow': 'PERSONAL PORTFOLIO — 2026',
-    'hero.role': 'Co-founder, Kinetron Teknoloji A.Ş.',
-    'hero.about':
-      'Co-founder of Kinetron Teknoloji A.Ş., on a making journey that runs from water park safety systems to handcrafted leather goods, bespoke CAD tools and wooden accessories. Craft and technology meet on the same workbench.',
+    'hero.role': 'INDUSTRIAL AUTOMATION · MECHATRONICS · CRAFT',
+    'hero.about1':
+      'I develop industrial automation systems and mechatronic projects. My production journey spans from waterpark safety systems and custom CAD software to handcrafted leather goods and wooden accessories.',
+    'hero.about2':
+      'By day I work at the technology bench; by evening, at the craft bench for my passions. Whenever time permits, I’ll use this space as a personal notebook to share notes on what I’m building—anything from electronics and software to a guide on choosing quality leather goods.',
     'hero.ctaProjects': 'Explore projects',
     'hero.ctaContact': 'Get in touch',
 
@@ -126,6 +152,7 @@ const I18N = {
     'aria.kinetron': 'Kinetron Teknoloji — visit website in a new tab',
     'aria.qura': 'Qura Leather — visit website in a new tab',
     'aria.saraccad': 'SaraçCAD — visit website in a new tab',
+    'aria.hamveri': 'hamveri.io — visit website in a new tab',
     'aria.devewood': 'DeveWood — visit website in a new tab',
 
     'ticker.1': 'WATER PARK SAFETY',
@@ -135,7 +162,7 @@ const I18N = {
 
     'projects.eyebrow': '01 / BRANDS & PROJECTS',
     'projects.title': 'From workbench to technology.',
-    'projects.subtitle': 'Four disciplines, one way of making.',
+    'projects.subtitle': 'Five disciplines, one way of making.',
 
     'kinetron.tag1': 'Safety Technology',
     'kinetron.tag2': 'Turnkey',
@@ -151,12 +178,33 @@ const I18N = {
     'saraccad.desc':
       'A bespoke CAD application I developed from my own needs in leather production, speeding up pattern-making and design workflows. Free leather patterns on the community page, plus MCP support for AI agents.',
 
+    'hamveri.short': 'Cloud IoT',
+    'hamveri.tag1': 'Cloud IoT Platform',
+    'hamveri.tag2': 'Ultra Lightweight',
+    'hamveri.desc':
+      'Connect your devices and applications to the IoT platform in seconds. Get Telegram and Slack notifications, design live dashboards and share them with your customers.',
+
     'devewood.tag1': 'Wooden Accessories',
     'devewood.tag2': 'Natural Material',
     'devewood.desc':
       'An original line of wooden accessories for everyday use, bringing the character of natural wood together with modern forms.',
 
-    'contact.eyebrow': '02 / CONTACT',
+    'notes.eyebrow': '02 / NOTES & BLOG',
+    'notes.title': 'Notes from the bench.',
+    'notes.subtitle':
+      'Notes, guides and experiments gathered at the bench, from electronics and software to leather and wood.',
+    'notes.indexName': 'Notes & Blog',
+    'notes.indexTag': 'Editorial',
+    'notes.read': 'Read',
+    'notes.all': 'View all notes',
+    'notes.post1Title': 'SaraçCAD: A CAD for leather patterns',
+    'notes.post1Desc':
+      'How the browser-based CAD that draws leather patterns in millimetre precision came to be, and how it works.',
+    'notes.post2Title': 'Agents at the bench: SaraçCAD and MCP',
+    'notes.post2Desc':
+      'The MCP server lets AI agents design leather patterns from scratch or by cloning an existing one.',
+
+    'contact.eyebrow': '03 / CONTACT',
     'contact.title': "Let's make something together.",
     'contact.subtitle': 'For questions, collaborations, or simply to say hello.',
     'contact.note1': 'LEATHER · WOOD · TECHNOLOGY',

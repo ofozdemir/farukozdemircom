@@ -1,10 +1,10 @@
 # Ömer Faruk Özdemir — Portfolio
 
-> Personal portfolio of Ömer Faruk Özdemir: Kinetron Teknoloji, Qura Leather, SaraçCAD and DeveWood. Craft and technology on the same workbench.
+> Personal portfolio of Ömer Faruk Özdemir: Kinetron Teknoloji, Qura Leather, SaraçCAD, hamveri.io and DeveWood. Craft and technology on the same workbench.
 
 ## Pages
 
-- [Home](https://farukozdemir.com/): Portfolio, four projects, contact form.
+- [Home](https://farukozdemir.com/): Portfolio, five projects, contact form.
 - [Blog index (TR)](https://farukozdemir.com/blog/): Notes on production, tools and craft.
 - [Blog index (EN)](https://farukozdemir.com/blog/en/): English notes.
 
@@ -20,6 +20,7 @@
 - Kinetron Teknoloji A.Ş. — water park safety technology, turnkey installations.
 - Qura Leather — hand-cut and hand-stitched genuine leather goods.
 - SaraçCAD — browser-based 2D leather pattern CAD, parametric stitching, 3D assembly, 1:1 PDF/DXF/STL outputs, MCP integration.
+- hamveri.io — ultra-lightweight cloud IoT platform: connect devices in seconds, Telegram and Slack notifications, live dashboards shared with customers.
 - DeveWood — wooden accessories.
 
 ## Contact

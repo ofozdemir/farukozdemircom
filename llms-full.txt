@@ -6,13 +6,16 @@ Tagline: Craft and technology on the same workbench.
 
 ## Home
 
-Personal portfolio. Four disciplines, one way of making: water park safety systems, handcrafted leather goods, bespoke CAD tools, wooden accessories.
+Personal portfolio. Five disciplines, one way of making: industrial automation and mechatronics, water park safety systems, handcrafted leather goods, bespoke CAD tools, cloud IoT, wooden accessories.
 
 Projects:
 1. Kinetron Teknoloji A.Ş. — Safety technology. Water park safety equipment, installations at facilities around the world, years of turnkey safety partnership.
 2. Qura Leather — Handcrafted. Genuine leather wallets, bags, card holders and belts, entirely hand-cut and hand-stitched. Began as a hobby.
 3. SaraçCAD — Custom software. A bespoke CAD application developed from the owner's own needs in leather production, speeding up pattern-making and design workflows. Free leather patterns on the community page. MCP support for AI agents.
-4. DeveWood — Wooden accessories. Original line of wooden accessories for everyday use, bringing natural wood character together with modern forms.
+4. hamveri.io — Cloud IoT platform. Connect devices and applications in seconds, receive Telegram and Slack notifications, design live dashboards and share them with customers. Ultra-lightweight.
+5. DeveWood — Wooden accessories. Original line of wooden accessories for everyday use, bringing natural wood character together with modern forms.
+
+Notes: Tezgâhtan notlar. — notes and guides from electronics and software to leather and wood, linking to the blog.
 
 Contact form subjects: General inquiry, Kinetron Teknoloji, Qura Leather, Other. Secure delivery via Web3Forms. No public email address.
 
