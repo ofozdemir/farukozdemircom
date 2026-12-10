@@ -14,6 +14,8 @@
 - [SaraçCAD: A CAD for leather patterns (EN)](https://farukozdemir.com/blog/en/saraccad-nedir/): English version of the above.
 - [Ajanlar tezgâhta: SaraçCAD ve MCP (TR)](https://farukozdemir.com/blog/mcp-ile-kalip-tasarimi/): MCP server, Pro Max only, AI agents designing leather patterns from scratch or by cloning, approval-first workflow.
 - [Agents at the bench: SaraçCAD and MCP (EN)](https://farukozdemir.com/blog/en/mcp-ile-kalip-tasarimi/): English version of the above.
+- [Hamveri.io (1): Sıfır sürtünmeyle ESP32 cihaz kurulumu, canlı telemetri, kurallar ve bildirimler (TR)](https://farukozdemir.com/blog/hamveri-esp32-cihaz-kurallari-ve-bildirimler/): First hamveri.io post — 6-digit claim-code provisioning, developer/customer ESP32 firmware, direct API keys, schema-less JSON telemetry, live WebSocket monitoring, control blocks, edge-triggered rules and Telegram/Slack/Web Push notifications.
+- [Hamveri.io (1): Zero-friction ESP32 onboarding, live telemetry, rules, and push alerts (EN)](https://farukozdemir.com/blog/en/hamveri-esp32-cihaz-kurallari-ve-bildirimler/): English version of the above.
 
 ## Projects
 

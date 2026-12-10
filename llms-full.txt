@@ -32,12 +32,17 @@ Article 02 — Ajanlar tezgâhta: SaraçCAD ve MCP
 Date: 2026-11-30
 Summary: SaraçCAD's MCP server gives AI agents the ability to design leather patterns: parametric patterns from scratch (create_wallet_pattern, create_bag_pattern, build_custom_pattern), customization by cloning an existing pattern (clone_and_modify_project, update_project), approval-first workflow. Pro Max subscription required. Tools include list_projects, get_project, get_project_summary, validate_project, render_preview, set_project_settings, delete_project. Security: API keys start with scad_live_, only SHA-256 hash and 14-char prefix stored, max 5 active keys, 60 requests per minute, Pro Max re-checked on every request, clone before modify.
 
+Article 03 — Hamveri.io (1): Sıfır sürtünmeyle ESP32 cihaz kurulumu, canlı telemetri, kurallar ve bildirimler
+Date: 2026-12-10
+URL: https://farukozdemir.com/blog/hamveri-esp32-cihaz-kurallari-ve-bildirimler/
+Summary: First post of the hamveri.io series, covering the core backbone from device provisioning to alarms. Why hamveri.io: no broker, no certificates, no predefined schema — devices post plain JSON straight to POST /api/v1/telemetry on Cloudflare Workers (Hono API, one Durable Object per device, D1 + KV, stateless pre-filter with 32 KB body limit and plan-based rate limits; free tier: 5 devices, 10-second minimum interval, 6,500 requests/day). Onboarding: 6-digit claim code (10-minute TTL) with ready developer Arduino sketch or customer captive-portal firmware (Hamveri-Kurulum-XXXX AP, ArduinoJson 7), plus direct API keys with curl/PowerShell/MacroDroid snippets; device token hv_... shown once, stored in NVS, response carries pending_rpc. Device detail page: auto-discovered metric cards, live WebSocket broadcast, 1 h / 24 h / 7 d / 30 d + custom range charts, CSV export, 35-day retention, switch/pulse/analog control blocks with a 10-minute RPC queue, offline badge after ~1.5× telemetry period. Rule engine: edge-triggered (0→1 fires, 1→0 resets), auto_resolve, combinable actions — system alert, Telegram (bring-your-own-bot), Slack, iOS/Android Web Push via installable PWA, webhook, RPC. Next post: drag-and-drop dashboard editor, widgets, folder-based panel organization.
+
 ## Blog index (EN)
 
 Title: Notes from the bench.
 Description: Notes on production, tools and the ruler between them.
 
-English versions of both articles above.
+English versions of all three articles above.
 
 ## Machine-readable files
 

@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title
+      data-i18n-title-tr="Hamveri.io (1): Sıfır Sürtünmeyle ESP32 Cihaz Kurulumu, Canlı Telemetri, Kurallar ve Bildirimler — Ömer Faruk Özdemir"
+      data-i18n-title-en="Hamveri.io (1): Zero-Friction ESP32 Onboarding, Live Telemetry, Rules, and Push Alerts — Ömer Faruk Özdemir"
+      >Hamveri.io (1): Sıfır Sürtünmeyle ESP32 Cihaz Kurulumu, Canlı Telemetri, Kurallar ve
+      Bildirimler — Ömer Faruk Özdemir</title
+    >
+    <meta
+      name="description"
+      content="Serinin ilk yazısı: hamveri.io'ya ESP32 cihazını dakikalar içinde bağlama, şemasız JSON telemetri, canlı izleme, kenar tetiklemeli kural motoru ve Telegram, Slack ile mobil Web Push bildirimleri."
+      data-i18n-desc-tr="Serinin ilk yazısı: hamveri.io'ya ESP32 cihazını dakikalar içinde bağlama, şemasız JSON telemetri, canlı izleme, kenar tetiklemeli kural motoru ve Telegram, Slack ile mobil Web Push bildirimleri."
+      data-i18n-desc-en="First in the series: connecting an ESP32 to hamveri.io in minutes, schema-less JSON telemetry, live monitoring, an edge-triggered rule engine, and notifications over Telegram, Slack and mobile Web Push."
+    />
+    <meta name="theme-color" content="#0A0908" />
+    <meta
+      property="og:title"
+      content="Hamveri.io (1): Sıfır Sürtünmeyle ESP32 Cihaz Kurulumu, Canlı Telemetri, Kurallar ve Bildirimler"
+    />
+    <meta
+      property="og:description"
+      content="Bir ESP32'yi dakikalar içinde buluta bağlayan, ölçtüğünü olduğu gibi kabul eden ve eşik aşımını bildirime taşıyan IoT omurgası."
+    />
+    <meta property="og:type" content="article" />
+    <meta
+      property="og:url"
+      content="https://farukozdemir.com/blog/hamveri-esp32-cihaz-kurallari-ve-bildirimler/"
+    />
+    <meta property="og:image" content="https://farukozdemir.com/assets/hamveri-esp32-add.jpg" />
+    <meta property="article:published_time" content="2026-12-10" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0908'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='32' fill='%23C67D4E' text-anchor='middle'%3EF%C3%96%3C/text%3E%3C/svg%3E"
+    />
+    <link
+      rel="canonical"
+      href="https://farukozdemir.com/blog/hamveri-esp32-cihaz-kurallari-ve-bildirimler/"
+    />
+    <link
+      rel="alternate"
+      hreflang="tr"
+      href="https://farukozdemir.com/blog/hamveri-esp32-cihaz-kurallari-ve-bildirimler/"
+    />
+    <link
+      rel="alternate"
+      hreflang="en"
+      href="https://farukozdemir.com/blog/en/hamveri-esp32-cihaz-kurallari-ve-bildirimler/"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: '#0A0908',
+              panel: '#12100E',
+              line: '#2A2520',
+              bone: '#F5F2EB',
+              tan: '#C67D4E',
+            },
+            fontFamily: {
+              sans: ['"DM Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+              serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+              mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+            },
+            maxWidth: {
+              content: '88rem',
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../blog.js" defer></script>
+  </head>
+
+  <body class="bg-ink font-sans text-bone antialiased selection:bg-tan selection:text-ink">
+    <!-- Analog paper / leather grain -->
+    <div class="noise-overlay pointer-events-none fixed inset-0 z-[9999]" aria-hidden="true"></div>
+
+    <a
+      href="#ust"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:bg-tan focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink"
+    >
+      <span data-i18n-content="tr">İçeriğe geç</span><span data-i18n-content="en" hidden
+        >Skip to content</span
+      >
+    </a>
+
+    <!-- Header -->
+    <header class="fixed inset-x-0 top-0 z-50 border-b border-line bg-ink">
+      <div class="mx-auto flex h-20 max-w-content items-center justify-between gap-6 px-5 sm:px-8">
+        <a href="/" class="group" aria-label="Ömer Faruk Özdemir">
+          <span
+            class="text-sm font-bold uppercase tracking-[0.14em] sm:text-base"
+            >Ömer Faruk <span class="text-tan transition-colors group-hover:text-bone">Özdemir</span></span
+          >
+        </a>
+
+        <nav class="hidden items-center gap-8 md:flex" aria-label="Ana menü / Main menu">
+          <a href="/#hakkinda" class="nav-link"
+            ><span data-i18n-content="tr">Hakkımda</span><span data-i18n-content="en" hidden>About</span></a
+          >
+          <a href="/#projeler" class="nav-link"
+            ><span data-i18n-content="tr">Projeler</span><span data-i18n-content="en" hidden>Projects</span></a
+          >
+          <a href="/blog/" class="nav-link">Blog</a>
+          <a href="/#iletisim" class="nav-link"
+            ><span data-i18n-content="tr">İletişim</span><span data-i18n-content="en" hidden>Contact</span></a
+          >
+        </nav>
+
+        <div class="flex items-center gap-4">
+          <div
+            id="lang-toggle"
+            class="flex border border-line font-mono text-[10px] tracking-[0.18em]"
+            role="group"
+            aria-label="Dil seçimi / Language selection"
+            data-active="tr"
+          >
+            <button
+              type="button"
+              class="lang-btn border-r border-line px-3 py-2.5"
+              data-lang="tr"
+              aria-pressed="true"
+            >
+              TR
+            </button>
+            <button type="button" class="lang-btn px-3 py-2.5" data-lang="en" aria-pressed="false">
+              EN
+            </button>
+          </div>
+
+          <a
+            href="/#iletisim"
+            class="hidden border border-line px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-bone/70 transition-colors hover:border-tan hover:text-tan lg:inline-block"
+          >
+            <span data-i18n-content="tr">Konuşalım</span><span data-i18n-content="en" hidden>Let's talk</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="ust">
+      <article>
+        <!-- Post hero -->
+        <header class="border-b border-line pb-14 pt-32 sm:pt-40">
+          <div class="mx-auto max-w-content px-5 sm:px-8">
+            <div data-i18n-content="tr">
+              <p class="mono-label flex items-center gap-3">
+                <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
+                <span>NOTLAR — 03 / HAMVERİ</span>
+                <span aria-hidden="true">—</span>
+                <time datetime="2026-12-10">10.12.2026</time>
+              </p>
+              <h1
+                class="mt-8 font-serif text-[clamp(2rem,5vw,4.4rem)] leading-[1.02] tracking-[-0.03em]"
+              >
+                Hamveri.io (1): Sıfır sürtünmeyle ESP32 cihaz kurulumu, canlı telemetri, kurallar ve
+                bildirimler
+              </h1>
+              <p class="mt-8 max-w-2xl text-[15px] leading-[1.85] text-bone/55">
+                Bir ESP32'yi dakikalar içinde buluta bağlayan, ölçtüğünü olduğu gibi kabul eden ve
+                eşik aşımını Telegram'dan cep bildirimine taşıyan bir IoT omurgası. Serinin ilk
+                yazısı: hamveri.io'yu kurulumdan alarm sesine kadar anlattım.
+              </p>
+            </div>
+            <div data-i18n-content="en" hidden>
+              <p class="mono-label flex items-center gap-3">
+                <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
+                <span>NOTES — 03 / HAMVERI</span>
+                <span aria-hidden="true">—</span>
+                <time datetime="2026-12-10">10.12.2026</time>
+              </p>
+              <h1
+                class="mt-8 font-serif text-[clamp(2rem,5vw,4.4rem)] leading-[1.02] tracking-[-0.03em]"
+              >
+                Hamveri.io (1): Zero-friction ESP32 onboarding, live telemetry, rules, and push
+                alerts
+              </h1>
+              <p class="mt-8 max-w-2xl text-[15px] leading-[1.85] text-bone/55">
+                An IoT backbone that connects an ESP32 to the cloud in minutes, accepts what it
+                measures as-is, and carries a threshold breach from Telegram to a phone push. First
+                in the series: hamveri.io from provisioning to the sound of an alarm.
+              </p>
+            </div>
+          </div>
+        </header>
+
+        <!-- Post body -->
+        <div class="mx-auto max-w-content px-5 py-14 sm:px-8 sm:py-20">
+          <div class="grid grid-cols-1 sm:grid-cols-12">
+            <div class="sm:col-span-6 sm:col-start-4">
+              <!-- Turkish -->
+              <div data-i18n-content="tr">
+                <p class="prose-p">
+                  Endüstriyel otomasyon işinde telemetri hep iki ucundan sıkıntılıdır. Sahada ölçen
+                  taraf için kurulum zordur: broker adresi, sertifika, topic şeması ve her yeni
+                  sensör için tekrar edilen ayar ritüeli. Masasında izleyen taraf içinse görünüm
+                  zordur: veri bir tabloya gömülür, gerçek zamanlı izleme çoğu zaman ayrı bir
+                  projedir. Kinetron'da su parkı güvenlik sistemleri kurarken bu iki ucu da
+                  yaşadım; hamveri.io bu birikimin ürünü.
+                </p>
+                <p class="prose-p">
+                  hamveri.io'nun hedefi tek cümlede şudur: bir ESP32'yi dakikalar içinde buluta
+                  bağla, ölçtüğünü olduğu gibi JSON olarak yolla, gerisini panelden izle. Slogan —
+                  "Zero-friction IOT Telemetry &amp; Dashboard Cloud" — pazarlama dili değil;
+                  mimarinin kullanıcıya yansıyan hâlinin tanımı. Bu yazı serinin ilki: panelleri ve
+                  widget tasarımını bir sonraki yazıya bırakıp, uçtan cihaz bağlantısından alarma
+                  kadar olan temel omurgayı anlatacağım. Yazının sonunda cihazınız ölçtüğünü buluta
+                  anlatıyor, siz de onu cep telefonunuzdan duyuyorsunuz.
+                </p>
+
+                <p class="prose-eyebrow"><span class="text-tan">01</span> / FİKİR</p>
+                <h2 class="prose-h2">Neden hamveri.io?</h2>
+                <p class="prose-p">
+                  Klasik bir IoT kurulum zinciri uzun ve pahalıdır: önce bir MQTT broker, sonra
+                  topic ve şema tasarımı, sonra veritabanı, sonra ayrı bir gösterim katmanı. Her
+                  halka ayrı bakım ister. hamveri.io bu zinciri kasıtlı olarak kısaltır. Cihaz
+                  HTTPS ile doğrudan telemetri ucuna bağlanır; broker yok, sertifika derdi yok,
+                  önceden tanımlı şema yok. Telemetri gövdesi düz bir JSON'dur:
+                  <span class="prose-code">{"temperature": 23.4, "humidity": 48}</span> gönderirsiniz;
+                  panel bu anahtarları ilk paketten keşfedip metrik kartlarına dönüştürür.
+                </p>
+                <p class="prose-p">
+                  Arka planda üç Cloudflare parçası çalışır: Workers üzerinde Hono API, cihaz
+                  başına bir Durable Object ve D1 ile KV. Telemetri paketi, herhangi bir ağır iş
+                  yapılmadan önce stateless bir ön filtreden geçer — gövde 32 KB sınırı, JSON biçim
+                  denetimi, plan bazlı hız sınırı. Kabul edilen paket cihazın kendi DO'suna gider:
+                  canlı yayın ve kural motoru anında çalışır, kalıcı yazımlar arka planda toplu
+                  yapılır. Kullanıcıya görünen yüz her zaman akıcıdır; DO, işi olmayan anlarda tam
+                  anlamıyla uyur. Ücretsiz katman da açık sözlüdür: hesap başına 5 cihaz, cihaz
+                  başına en az 10 saniye gönderim aralığı ve günlük 6.500 istek.
+                </p>
+                <p class="prose-p">
+                  Aynı sadelik dışarıya da taşınıyor: salt okunur
+                  <span class="prose-code">hv_ro_</span> anahtarları cihaz ve telemetri verisini
+                  Grafana Cloud'a veya kendi araçlarınıza açıyor; yazma yetkisi taşıyan JWT ise
+                  panelde kalıyor.
+                </p>
+
+                <p class="prose-eyebrow"><span class="text-tan">02</span> / KURULUM</p>
+                <h2 class="prose-h2">ESP32'yi dakikalar içinde bağlamak</h2>
+                <p class="prose-p">
+                  Cihaz ekleme ekranı iki kapı sunar. Birincisi kurulum kodu akışı: panele bir isim
+                  verip 6 haneli bir kod üretirsiniz; kod 10 dakika geçerli ve ekranda geri sayar.
+                  "Geliştirici Kodu" sekmesi, bu kodu içine gömülü ve Wi-Fi bilgilerini kendinizin
+                  girdiği hazır bir Arduino taslağı verir — kart ilk açılışta çip kimliğiyle
+                  kendini bu koda eşler, ömrü boyunca kullanacağı cihaz token'ını
+                  (<span class="prose-code">hv_••••••••</span> biçiminde, bir kez gösterilen bir
+                  anahtar) alıp NVS'e yazar. "Müşteri Kurulumu" sekmesi aynı işi kod bilgisi
+                  gerektirmeden yapar: cihaz
+                  <span class="prose-code">Hamveri-Kurulum-XXXX</span> adında bir erişim noktası
+                  açar, müşteri telefondan bağlanıp formu doldurur; eşleştirme kodunu yazması
+                  yeterlidir.
+                </p>
+                <p class="prose-p">
+                  İkinci kapı kart gerektirmeyen kaynaklar içindir: "Doğrudan API Key" ile PC,
+                  sunucu veya Android'den telemetri gönderen kalıcı bir token üretirsiniz; ekran
+                  Linux/macOS için <span class="prose-code">curl</span>, Windows için PowerShell,
+                  telefonda MacroDroid/Tasker için hazır komut parçacıkları verir. Tüm yollar aynı
+                  uca varır: <span class="prose-code">POST /api/v1/telemetry</span>, başlıkta
+                  <span class="prose-code">Bearer hv_...</span>, gövdede ölçtüğünüz JSON. Yanıt
+                  sunucu saatiyle birlikte <span class="prose-code">pending_rpc</span> listesini
+                  taşır — panelden sıraya koyduğunuz komutlar cihazın bir sonraki paketinde
+                  kendisine teslim edilir. Cihaz token'ı geçersizleştiğinde sunucu 401 döner;
+                  firmware bunu anlar, saklanan token'ı siler ve yeni bir kodla kendini yeniden
+                  eşler — kurulum akışı cihazın ömrü boyunca tekrar edilebilir.
+                </p>
+                <figure class="prose-fig">
+                  <img
+                    src="/assets/hamveri-esp32-add.jpg"
+                    alt="hamveri.io cihaz ekleme penceresi: 6 haneli kurulum kodu, kalan süre rozeti ve hazır ESP32 Arduino kodu sekmeleri"
+                    loading="lazy"
+                  />
+                  <figcaption>ŞEKİL 01 — CIHAZ EKLEME: 6 HANELİ KURULUM KODU VE HAZIR FIRMWARE</figcaption>
+                </figure>
+
+                <p class="prose-eyebrow"><span class="text-tan">03</span> / DETAY</p>
+                <h2 class="prose-h2">Cihaz detay sayfası</h2>
+                <p class="prose-p">
+                  Detay sayfası ilk paketten itibaren kendini kurar. Gönderdiğiniz her anahtar
+                  otomatik keşfedilmiş bir metrik kartına düşer; sayfa WebSocket'e bağlanır ve
+                  başlıktaki "Canlı yayın" rozeti yanar — yeni paketler hem kartlara hem grafiğe
+                  düşerçe eklenir. Geçmiş grafiği 1 sa / 24 sa / 7 g / 30 g ve özel tarih aralığı
+                  seçicisiyle dilimlenir; "CSV İndir" düğmesi seçili aralığı tablonuza taşır. Veriler
+                  35 gün boyunca sorgulanabilir biçimde saklanır. Kartları sabitleyip kendi
+                  etiket, birim ve ikonlarınızla kalıcı metrik tanımlarına çevirebilirsiniz —
+                  keşif hızlı kalır, görünüm sizin elinizde.
+                </p>
+                <p class="prose-p">
+                  Aynı sayfa çift yönlüdür. Kontrol blokları üç tiptir: anahtar (switch),
+                  ayarlanabilir darbe süreli buton (pulse) ve analog kaydırıcı. Panelden tetiklenen
+                  komut cihazın kuyruğuna girer; cihaz çevrimiçiyse WebSocket üzerinden, değilse bir
+                  sonraki telemetri paketiyle iletilir — kuyrukta 10 dakika bekler. Cihazın ayakta
+                  olup olmadığı da izlenir: telemetri periyodunun yaklaşık 1,5 katı süre boyunca
+                  (varsayılan 60 saniyede 90 saniye) veri gelmeyen cihaz listede Çevrimdışı rozetine
+                  düşer.
+                </p>
+                <figure class="prose-fig">
+                  <img
+                    src="/assets/hamveri-device-detail.jpg"
+                    alt="Demo ESP32 cihazının detay sayfası: otomatik keşfedilen metrik kartları ve 30 günlük geçmiş grafiği"
+                    loading="lazy"
+                  />
+                  <figcaption>ŞEKİL 02 — CIHAZ DETAY: METRİK KARTLARI VE GEÇMİŞ GRAFİĞİ</figcaption>
+                </figure>
+
+                <p class="prose-eyebrow"><span class="text-tan">04</span> / KURALLAR</p>
+                <h2 class="prose-h2">Kural motoru ve çok kanallı bildirimler</h2>
+                <p class="prose-p">
+                  Telemetriyi izlemek, ona tepki vermeyi de gerektirir. Kural motoru kenar
+                  tetiklemeli (edge-trigger) çalışır:
+                  <span class="prose-code">sicaklik &gt; 28</span> gibi bir eşik koşulu, durum 0'dan
+                  1'e geçtiğinde bir kez ateşlenir; değer eşiğin altına düştüğünde durum sıfırlanır
+                  ve koşul yeniden sağlanana kadar kural sessiz kalır. Her kuralın bir önem derecesi
+                  (bilgi, uyarı, kritik) ve bir soğuma süresi vardır; aynı koşul, soğuma süresi
+                  dolmadan ikinci kez ateşlenemez. Ateşlenme anında seçili aksiyonların hepsi
+                  birlikte çalışır.
+                </p>
+                <p class="prose-p">
+                  Aksiyonlar bağımsız ve birleştirilebilir: sistem alarmı (merkezi alarm listesi,
+                  panel bileşeni ve önem derecesiyle), Telegram bildirimi, Slack bildirimi,
+                  kurulabilir PWA uygulaması üzerinden iOS/Android Web Push, harici webhook ve
+                  cihaza RPC komutu. Telegram tarafında kendi botunuzu da bağlayabilirsiniz —
+                  token'ınız ayarlarda kalır, arayüze asla geri dönmez. "Koşul düzelince alarmı
+                  kapat" seçeneği açıksa, değer normale döndüğünde kuralın açtığı alarm otomatik
+                  çözülmüş işaretlenir; tetiklenme ve çözülme olayları kuralın olay geçmişine satır
+                  satır düşer.
+                </p>
+                <figure class="prose-fig">
+                  <img
+                    src="/assets/hamveri-rules-push.jpg"
+                    alt="Kural formu: anahtar, operatör ve eşik girişinin altında birleştirilebilir aksiyon onay kutuları — alarm, Telegram, Slack, mobil Push, webhook ve RPC"
+                    loading="lazy"
+                  />
+                  <figcaption>ŞEKİL 03 — KURAL FORMU: BİLDİRİM KANALLARI BİRLİKTE SEÇİLİR</figcaption>
+                </figure>
+
+                <p class="prose-eyebrow"><span class="text-tan">05</span> / SIRA PANELLERDE</p>
+                <h2 class="prose-h2">Bir sonraki yazı</h2>
+                <p class="prose-p">
+                  Bu yazının kapsamı bilinçli olarak omurgayla sınırlı kaldı: cihazı bağladık,
+                  veriyi canlı izledik, kuralları ve bildirim kanallarını kurduk. Bir sonraki
+                  yazıda bu omurganın üzerine oturan görünür katman var: sürükle-bırak panel
+                  editörü, KPI, gösterge, grafik ve harita bileşenleri ile klasörlerle panel
+                  organizasyonu.
+                </p>
+                <p class="prose-p">
+                  Platformu <a class="link-tan" href="https://hamveri.io/">hamveri.io</a>
+                  adresinde deneyebilirsiniz; elinizde bir ESP32 varsa bir kurulum kodu üretmek ilk
+                  dakikayı alıyor. Serinin diğer notları
+                  <a class="link-tan" href="/blog/">/blog/</a> altında toplanacak —
+                  <a class="link-tan" href="/blog/saraccad-nedir/">SaraçCAD'in nasıl doğduğunu</a>
+                  anlattığım yazı ve
+                  <a class="link-tan" href="/blog/mcp-ile-kalip-tasarimi/">ajanlara açık tezgâhı</a>
+                  anlatan MCP yazısı da orada.
+                </p>
+              </div>
+
+              <!-- English -->
+              <div data-i18n-content="en" hidden>
+                <p class="prose-p">
+                  In industrial automation, telemetry has always been troublesome at both ends. For
+                  the side that measures in the field, setup is hard: broker address, certificates,
+                  topic schemas, and a configuration ritual repeated for every new sensor. For the
+                  side that watches from a desk, visibility is hard: data gets buried in a table,
+                  and real-time monitoring is usually a separate project. Installing water park
+                  safety systems at Kinetron, I lived through both ends; hamveri.io is the product
+                  of that experience.
+                </p>
+                <p class="prose-p">
+                  hamveri.io's goal fits in one sentence: connect an ESP32 to the cloud in minutes,
+                  send what it measures as plain JSON, and watch the rest from the panel. The
+                  slogan — "Zero-friction IOT Telemetry &amp; Dashboard Cloud" — is not marketing
+                  language; it is a description of how the architecture shows up to the user. This
+                  is the first post in the series: leaving dashboards and widget design for the next
+                  one, I will walk the core backbone from device provisioning to alarms. By the end
+                  of the post, your device tells the cloud what it measures, and you hear about it
+                  from your phone.
+                </p>
+
+                <p class="prose-eyebrow"><span class="text-tan">01</span> / IDEA</p>
+                <h2 class="prose-h2">Why hamveri.io?</h2>
+                <p class="prose-p">
+                  A classic IoT setup chain is long and expensive: first an MQTT broker, then topic
+                  and schema design, then a database, then a separate presentation layer. Every link
+                  asks for its own maintenance. hamveri.io deliberately shortens that chain. The
+                  device connects to the telemetry endpoint over plain HTTPS; no broker, no
+                  certificate hassle, no predefined schema. The telemetry body is plain JSON: you
+                  send
+                  <span class="prose-code">{"temperature": 23.4, "humidity": 48}</span>, and the
+                  panel discovers those keys from the first packet and turns them into metric
+                  cards.
+                </p>
+                <p class="prose-p">
+                  Behind the scenes three Cloudflare pieces do the work: a Hono API on Workers, one
+                  Durable Object per device, and D1 with KV. A telemetry packet passes through a
+                  stateless pre-filter before any heavy work happens — a 32 KB body limit, JSON
+                  shape checks, plan-based rate limiting. The accepted packet lands in the device's
+                  own DO: live broadcast and the rule engine run instantly, while persistent writes
+                  are batched in the background. The face the user sees is always fluid; the DO
+                  sleeps fully whenever there is nothing to do. The free tier is equally
+                  straightforward: 5 devices per account, a minimum 10-second send interval per
+                  device, and 6,500 requests per day.
+                </p>
+                <p class="prose-p">
+                  The same simplicity reaches outward: read-only
+                  <span class="prose-code">hv_ro_</span> keys open device and telemetry data to
+                  Grafana Cloud or your own tooling, while the write-capable JWT stays inside the
+                  panel.
+                </p>
+
+                <p class="prose-eyebrow"><span class="text-tan">02</span> / ONBOARDING</p>
+                <h2 class="prose-h2">Connecting an ESP32 in minutes</h2>
+                <p class="prose-p">
+                  The add-device screen opens two doors. The first is the claim-code flow: you give
+                  the device a name and generate a 6-digit code; it stays valid for 10 minutes with a
+                  countdown on screen. The "Developer Code" tab hands you a ready-made Arduino
+                  sketch with that code embedded and your Wi-Fi credentials to fill in — on first
+                  boot the board pairs itself with the code using its chip id, receives the device
+                  token it will use for the rest of its life (a
+                  <span class="prose-code">hv_••••••••</span>-shaped key, shown exactly once), and
+                  stores it in NVS. The "Customer Setup" tab does the same job without any code
+                  knowledge: the device opens an access point named
+                  <span class="prose-code">Hamveri-Kurulum-XXXX</span>, the customer connects from a
+                  phone and fills in a form; typing the pairing code is all it takes.
+                </p>
+                <p class="prose-p">
+                  The second door is for sources without a board: "Direct API Key" mints a
+                  permanent token that sends telemetry from a PC, a server or an Android device; the
+                  screen provides ready snippets for <span class="prose-code">curl</span> on
+                  Linux/macOS, PowerShell on Windows, and MacroDroid/Tasker on a phone. Every road
+                  arrives at the same place: <span class="prose-code">POST /api/v1/telemetry</span>
+                  with <span class="prose-code">Bearer hv_...</span> in the header and the JSON you
+                  measured in the body. The response carries the server time along with a
+                  <span class="prose-code">pending_rpc</span> list — commands you queued from the
+                  panel are delivered to the device on its next packet. When the token goes stale
+                  the server answers 401; the firmware notices, deletes the stored token and
+                  re-pairs itself with a fresh code — provisioning stays repeatable for the life
+                  of the device.
+                </p>
+                <figure class="prose-fig">
+                  <img
+                    src="/assets/hamveri-esp32-add.jpg"
+                    alt="hamveri.io add-device dialog: the 6-digit claim code, remaining-time badge, and ready ESP32 Arduino code tabs"
+                    loading="lazy"
+                  />
+                  <figcaption>FIGURE 01 — ADDING A DEVICE: 6-DIGIT CLAIM CODE AND READY FIRMWARE</figcaption>
+                </figure>
+
+                <p class="prose-eyebrow"><span class="text-tan">03</span> / DETAIL</p>
+                <h2 class="prose-h2">The device detail page</h2>
+                <p class="prose-p">
+                  The detail page builds itself from the first packet on. Every key you send drops
+                  onto an auto-discovered metric card; the page connects over WebSocket and the
+                  "live broadcast" badge lights up — new points append to both the cards and the
+                  chart as they arrive. The history chart is sliced by a range selector (1 h /
+                  24 h / 7 d / 30 d, plus a custom range), and the "Download CSV" button carries the
+                  selected window into your spreadsheet. Data stays queryable for 35 days. You can
+                  pin cards and turn them into permanent metric definitions with your own labels,
+                  units and icons — discovery stays fast, the look stays yours.
+                </p>
+                <p class="prose-p">
+                  The same page is bidirectional. Control blocks come in three types: a switch, a
+                  momentary button with an adjustable pulse duration, and an analog slider. A
+                  command fired from the panel enters the device's queue; it reaches the device over
+                  WebSocket when it is online, or with its next telemetry packet otherwise — the
+                  queue holds for 10 minutes. Liveness is watched too: a device that sends no data
+                  for roughly 1.5 times its telemetry period (90 seconds at the default 60) drops to
+                  an Offline badge in the list.
+                </p>
+                <figure class="prose-fig">
+                  <img
+                    src="/assets/hamveri-device-detail.jpg"
+                    alt="Demo ESP32 device detail page: auto-discovered metric cards and the 30-day history chart"
+                    loading="lazy"
+                  />
+                  <figcaption>FIGURE 02 — DEVICE DETAIL: METRIC CARDS AND THE HISTORY CHART</figcaption>
+                </figure>
+
+                <p class="prose-eyebrow"><span class="text-tan">04</span> / RULES</p>
+                <h2 class="prose-h2">The rule engine and multi-channel notifications</h2>
+                <p class="prose-p">
+                  Watching telemetry also means reacting to it. The rule engine is edge-triggered: a
+                  threshold condition like <span class="prose-code">sicaklik &gt; 28</span> fires
+                  once when the state moves from 0 to 1; when the value falls back below the
+                  threshold the state resets, and the rule stays quiet until the condition is met
+                  again. Every rule carries a severity (info, warning, critical) and a cooldown
+                  window; the same condition cannot fire a second time before the cooldown expires.
+                  At the moment of firing, every selected action runs together.
+                </p>
+                <p class="prose-p">
+                  Actions are independent and combinable: a system alert (central alarm list, panel
+                  widget and severity), a Telegram message, a Slack message, Web Push to iOS and
+                  Android through the installable PWA, an outbound webhook, and an RPC command back
+                  to the device. On the Telegram side you can bring your own bot — your token stays
+                  in settings and is never echoed back to the UI. With "resolve the alert when the
+                  condition clears" enabled, the alarm the rule raised is automatically marked
+                  resolved once the value normalizes; firings and resolutions land line by line in
+                  the rule's event history.
+                </p>
+                <figure class="prose-fig">
+                  <img
+                    src="/assets/hamveri-rules-push.jpg"
+                    alt="Rule form: key, operator and threshold inputs above combinable action checkboxes — alert, Telegram, Slack, mobile push, webhook and RPC"
+                    loading="lazy"
+                  />
+                  <figcaption>FIGURE 03 — THE RULE FORM: NOTIFICATION CHANNELS, SELECTED TOGETHER</figcaption>
+                </figure>
+
+                <p class="prose-eyebrow"><span class="text-tan">05</span> / NEXT, DASHBOARDS</p>
+                <h2 class="prose-h2">The next post</h2>
+                <p class="prose-p">
+                  This post deliberately stayed with the backbone: we connected a device, watched
+                  the data live, and set up rules and notification channels. The next post covers
+                  the visible layer that sits on top: the drag-and-drop dashboard editor, the KPI,
+                  gauge, chart and map widgets, and organizing panels into folders.
+                </p>
+                <p class="prose-p">
+                  You can try the platform at
+                  <a class="link-tan" href="https://hamveri.io/">hamveri.io</a>; with an ESP32 on
+                  hand, generating a claim code takes the first minute. The rest of the series will
+                  gather under <a class="link-tan" href="/blog/">/blog/</a> — including
+                  <a class="link-tan" href="/blog/saraccad-nedir/">how SaraçCAD came to be</a> and
+                  the post on
+                  <a class="link-tan" href="/blog/mcp-ile-kalip-tasarimi/">agents at the bench with
+                  MCP</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-line py-10">
+      <div
+        class="mx-auto flex max-w-content flex-col gap-4 px-5 font-mono text-[10px] uppercase tracking-[0.14em] text-bone/35 sm:flex-row sm:items-center sm:justify-between sm:px-8"
+      >
+        <p>
+          <span data-i18n-content="tr">© 2026 Ömer Faruk Özdemir. Tüm hakları saklıdır.</span
+          ><span data-i18n-content="en" hidden>© 2026 Ömer Faruk Özdemir. All rights reserved.</span>
+        </p>
+        <div class="flex items-center gap-8">
+          <span class="text-tan/70">CRAFT × CODE</span>
+          <a href="/blog/" class="transition-colors hover:text-tan">Blog</a>
+          <a href="#ust" class="transition-colors hover:text-tan"
+            ><span data-i18n-content="tr">Yukarı dön ↑</span
+            ><span data-i18n-content="en" hidden>Back to top ↑</span></a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
