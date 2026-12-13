@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title
+      data-i18n-title-tr="Passport Holder Free PDF — Ömer Faruk Özdemir"
+      data-i18n-title-en="Passport Holder Free PDF — Ömer Faruk Özdemir"
+      >Passport Holder Free PDF — Ömer Faruk Özdemir</title
+    >
+    <meta
+      name="description"
+      content="The passport holder pattern I drew in SaraçCAD is free: a 1:1 project, an SVG file, stitch holes, and the steps to make your own version."
+      data-i18n-desc-tr="SaraçCAD ile çizdiğim pasaport kılıfı kalıbı ücretsiz: 1:1 proje, SVG dosyası, dikiş delikleri ve kendi versiyonunuzu üretme adımları."
+      data-i18n-desc-en="The passport holder pattern I drew in SaraçCAD is free: a 1:1 project, an SVG file, stitch holes, and the steps to make your own version."
+    />
+    <meta name="theme-color" content="#0A0908" />
+    <meta property="og:title" content="Passport Holder Free PDF — Ömer Faruk Özdemir" />
+    <meta
+      property="og:description"
+      content="A free passport holder pattern drawn in SaraçCAD: open the project, copy it, and edit it to your own measurements."
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://farukozdemir.com/blog/en/passport-holder-free-pdf/" />
+    <meta property="og:image" content="https://farukozdemir.com/assets/passport-holder.jpg" />
+    <meta property="article:published_time" content="2026-12-14" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230A0908'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='32' fill='%23C67D4E' text-anchor='middle'%3EF%C3%96%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="canonical" href="https://farukozdemir.com/blog/en/passport-holder-free-pdf/" />
+    <link rel="alternate" hreflang="tr" href="https://farukozdemir.com/blog/passport-holder-free-pdf/" />
+    <link rel="alternate" hreflang="en" href="https://farukozdemir.com/blog/en/passport-holder-free-pdf/" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ink: '#0A0908',
+              panel: '#12100E',
+              line: '#2A2520',
+              bone: '#F5F2EB',
+              tan: '#C67D4E',
+            },
+            fontFamily: {
+              sans: ['"DM Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+              serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+              mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+            },
+            maxWidth: {
+              content: '88rem',
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="../../../style.css" />
+    <script src="../../../blog.js" defer></script>
+  </head>
+
+  <body class="bg-ink font-sans text-bone antialiased selection:bg-tan selection:text-ink">
+    <!-- Analog paper / leather grain -->
+    <div class="noise-overlay pointer-events-none fixed inset-0 z-[9999]" aria-hidden="true"></div>
+
+    <a
+      href="#ust"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:bg-tan focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink"
+    >
+      <span data-i18n-content="tr" hidden>İçeriğe geç</span><span data-i18n-content="en">Skip to content</span>
+    </a>
+
+    <!-- Header -->
+    <header class="fixed inset-x-0 top-0 z-50 border-b border-line bg-ink">
+      <div class="mx-auto flex h-20 max-w-content items-center justify-between gap-6 px-5 sm:px-8">
+        <a href="/" class="group" aria-label="Ömer Faruk Özdemir">
+          <span
+            class="text-sm font-bold uppercase tracking-[0.14em] sm:text-base"
+            >Ömer Faruk <span class="text-tan transition-colors group-hover:text-bone">Özdemir</span></span
+          >
+        </a>
+
+        <nav class="hidden items-center gap-8 md:flex" aria-label="Ana menü / Main menu">
+          <a href="/#hakkinda" class="nav-link"
+            ><span data-i18n-content="tr" hidden>Hakkımda</span><span data-i18n-content="en">About</span></a
+          >
+          <a href="/#projeler" class="nav-link"
+            ><span data-i18n-content="tr" hidden>Projeler</span><span data-i18n-content="en">Projects</span></a
+          >
+          <a href="/blog/" class="nav-link">Blog</a>
+          <a href="/#iletisim" class="nav-link"
+            ><span data-i18n-content="tr" hidden>İletişim</span><span data-i18n-content="en">Contact</span></a
+          >
+        </nav>
+
+        <div class="flex items-center gap-4">
+          <div
+            id="lang-toggle"
+            class="flex border border-line font-mono text-[10px] tracking-[0.18em]"
+            role="group"
+            aria-label="Dil seçimi / Language selection"
+            data-active="en"
+          >
+            <button
+              type="button"
+              class="lang-btn border-r border-line px-3 py-2.5"
+              data-lang="tr"
+              aria-pressed="false"
+            >
+              TR
+            </button>
+            <button type="button" class="lang-btn px-3 py-2.5" data-lang="en" aria-pressed="true">
+              EN
+            </button>
+          </div>
+
+          <a
+            href="/#iletisim"
+            class="hidden border border-line px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-bone/70 transition-colors hover:border-tan hover:text-tan lg:inline-block"
+          >
+            <span data-i18n-content="tr" hidden>Konuşalım</span><span data-i18n-content="en">Let's talk</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="ust">
+      <article>
+        <!-- Post hero -->
+        <header class="border-b border-line pb-14 pt-32 sm:pt-40">
+          <div class="mx-auto max-w-content px-5 sm:px-8">
+            <div data-i18n-content="tr" hidden>
+              <p class="mono-label flex items-center gap-3">
+                <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
+                <span>NOTLAR — 04 / KALIP</span>
+                <span aria-hidden="true">—</span>
+                <time datetime="2026-12-14">14.12.2026</time>
+              </p>
+              <h1
+                class="mt-8 font-serif text-[clamp(2.6rem,6.5vw,5.5rem)] leading-[0.95] tracking-[-0.035em]"
+              >
+                Passport Holder Free PDF
+              </h1>
+              <p class="mt-8 max-w-2xl text-[15px] leading-[1.85] text-bone/55">
+                SaraçCAD ile çizdiğim pasaport kılıfını ücretsiz paylaşıyorum. Projeyi açıp
+                olduğu gibi üretebilir, kendi hesabınıza kopyalayıp ölçülerini değiştirebilirsiniz.
+                Yanında 1:1 SVG dosyası da var.
+              </p>
+            </div>
+            <div data-i18n-content="en">
+              <p class="mono-label flex items-center gap-3">
+                <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
+                <span>NOTES — 04 / PATTERN</span>
+                <span aria-hidden="true">—</span>
+                <time datetime="2026-12-14">14.12.2026</time>
+              </p>
+              <h1
+                class="mt-8 font-serif text-[clamp(2.6rem,6.5vw,5.5rem)] leading-[0.95] tracking-[-0.035em]"
+              >
+                Passport Holder Free PDF
+              </h1>
+              <p class="mt-8 max-w-2xl text-[15px] leading-[1.85] text-bone/55">
+                I am sharing the passport holder I drew in SaraçCAD for free. Open the project and
+                make it as it is, or copy it to your own account and change the dimensions. A 1:1
+                SVG file sits next to it.
+              </p>
+            </div>
+          </div>
+        </header>
+
+        <!-- Post body -->
+        <div class="mx-auto max-w-content px-5 py-14 sm:px-8 sm:py-20">
+          <div class="grid grid-cols-1 sm:grid-cols-12">
+            <div class="sm:col-span-6 sm:col-start-4">
+              <!-- Turkish -->
+              <div data-i18n-content="tr" hidden>
+                <p class="prose-p">
+                  Pasaport kılıfı, seyahat çantasının en çok el değiştiren parçalarından biri.
+                  Pasaport, biniş kartı, otel kartı ve bazen birkaç banknot aynı yerde dolaşır;
+                  kılıf açıldığında her şeyin yerli yerinde olması gerekir. Bu yüzden bir kılıfı
+                  yalnızca dış görünüşüyle değil, kaç kez açılıp kapandığıyla ve kart gözlerinin
+                  hizasıyla değerlendiririm.
+                </p>
+                <p class="prose-p">
+                  Bu yazıdaki kılıfı SaraçCAD'de çizdim. Kalıbı ücretsiz paylaşıyorum: bağlantıdan
+                  projeyi açabilir, olduğu gibi üretebilir ya da kendi hesabınıza kopyalayıp
+                  ölçülerini, kart gözlerini ve dikişini değiştirebilirsiniz. Yanında 1:1 SVG
+                  dosyası da var; lazer kesim veya vektör düzenleme için doğrudan kullanılabilir.
+                </p>
+                <p class="prose-p">
+                  Tasarlarken üç şeyi gözettim: pasaportun tek elle çıkabilmesi, kart gözlerinin
+                  dikiş hattına basmaması ve sırtın uzun süre formunu koruması. Kalıp bu üç
+                  dengeyi kuruyor; gerisini deri kalınlığı ve dikiş tercihiniz belirliyor.
+                </p>
+
+                <div class="mt-12 border border-line bg-panel/30 p-6 sm:p-8">
+                  <p class="mono-label">
+                    <span class="text-tan">ÜCRETSİZ KALIP</span>
+                    <span aria-hidden="true">—</span>
+                    SARAÇCAD
+                  </p>
+                  <p class="mt-4 text-[15px] leading-[1.85] text-bone/70">
+                    Projeyi SaraçCAD'de açın, kendi hesabınıza kopyalayın ve düzenleyin. Lazer ve
+                    vektör çalışması için SVG dosyası ayrıca indirilebilir.
+                  </p>
+                  <div class="mt-6 flex flex-col gap-4 sm:flex-row">
+                    <a
+                      class="inline-flex items-center justify-between gap-8 bg-bone px-6 py-4 font-mono text-[10px] uppercase tracking-[0.18em] text-ink transition-colors hover:bg-tan"
+                      href="https://www.saraccad.com/?project=ab46da38-2624-459b-9e76-72c57443d81a"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span>Projeyi aç</span><span aria-hidden="true">↗</span>
+                    </a>
+                    <a
+                      class="inline-flex items-center justify-between gap-8 border border-line px-6 py-4 font-mono text-[10px] uppercase tracking-[0.18em] text-bone/70 transition-colors hover:border-tan hover:text-tan"
+                      href="/blog/passport-holder-free-pdf/passportHolder.svg"
+                      download="passportHolder.svg"
+                    >
+                      <span>SVG indir</span><span aria-hidden="true">↓</span>
+                    </a>
+                  </div>
+                </div>
+
+                <p class="prose-eyebrow"><span class="text-tan">01</span> / DOSYA</p>
+                <h2 class="prose-h2">Paylaştığım dosyada ne var?</h2>
+                <p class="prose-p">
+                  Proje, kapalı bir pasaport kılıfının iki boyutlu kalıbını taşıyor: gövde, iki
+                  kart gözü ve sırt parçası. Dikiş delikleri kalıba işlenmiş durumda; kesim,
+                  dikiş, katlama ve yapıştırma katmanları ayrı tutuluyor. Aynı dosyadan elle kesim
+                  için 1:1 PDF, lazer için DXF ve 3D yazıcı için STL çıkarabilirsiniz.
+                </p>
+                <p class="prose-p">
+                  Görseldeki 3D montaj, kılıfın kesim öncesi provası. Turuncu yüzeyler deri
+                  gövdeyi, mavi kart gözlerini, bordo şerit sırtı temsil ediyor. Dikiş iplikleri
+                  gerçek delik dizilerinden geçiyor; kart gözü kaymışsa ya da sırt genişliği
+                  tutmamışsa bunu deriye dokunmadan görüyorsunuz.
+                </p>
+                <figure class="prose-fig">
+                  <img
+                    src="/assets/passport-holder.jpg"
+                    alt="SaraçCAD 3D montaj görünümünde pasaport kılıfı: deri dokulu gövde, iki kart gözü, sırt şeridi ve dikiş iplikleri"
+                    loading="lazy"
+                  />
+                  <figcaption>ŞEKİL 01 — PASAPORT KILIFININ 3D MONTAJI</figcaption>
+                </figure>
+
+                <p class="prose-eyebrow"><span class="text-tan">02</span> / ÖLÇÜ</p>
+                <h2 class="prose-h2">Pasaport ölçüsüyle başlamak</h2>
+                <p class="prose-p">
+                  Standart bir pasaport defteri kapalıyken yaklaşık 125 × 88 mm'dir. Kalıbı bu
+                  ölçüden yola çıkarak kurdum; iç boşluk defterin rahat girip çıkmasına izin verir,
+                  dış kontur ise dikiş payını ve kenar dönüşünü taşır. SaraçCAD'de her şey
+                  milimetre cinsindedir; yakınlaştırma seviyesi ölçüyü değiştirmez.
+                </p>
+                <p class="prose-p">
+                  Katmanlar deri işçiliğinin dilini izler: Kesim Çizgisi makasın ve lazerin
+                  gördüğü hattır; Dikiş iğnenin gireceği delikleri taşır; Katlama İzi sırtın
+                  kırılma eksenini verir; Yapıştırma Bölgesi birleşim öncesi temas yüzeyini
+                  işaretler. Referans katmanı yalnızca çalışma sırasında görünür, hiçbir çıktıya
+                  girmez.
+                </p>
+
+                <p class="prose-eyebrow"><span class="text-tan">03</span> / MALZEME</p>
+                <h2 class="prose-h2">Tezgâhta ne gerekir?</h2>
+                <p class="prose-p">
+                  Kalıp herhangi bir deri kalınlığına kilitlenmiş değil; ama ilk deneme için
+                  ölçülerin oturduğu bir kombinasyon var. Gövde için 1,2–1,5 mm, kart gözleri için
+                  0,8–1 mm bitkisel tabaklanmış deri rahat çalışılıyor. Daha kalın bir gövde
+                  kılıfı sertleştirir, daha ince bir gövde ise sırtı zayıflatır.
+                </p>
+                <ul class="prose-list">
+                  <li>
+                    <span>Deri</span>
+                    Gövde 1,2–1,5 mm, kart gözleri 0,8–1 mm; aynı kalınlıkta deneme parçası.
+                  </li>
+                  <li>
+                    <span>İplik ve iğne</span>
+                    El dikişi ipliği, iki iğne ve dikiş deliği için 1,2 mm uç.
+                  </li>
+                  <li>
+                    <span>Kenar</span>
+                    Zımpara, kenar boyası veya cila; ince bir fileto.
+                  </li>
+                  <li>
+                    <span>Kesim</span>
+                    1:1 PDF, maket bıçağı veya lazer; SVG dosyası vektör kesim için hazır.
+                  </li>
+                </ul>
+
+                <p class="prose-eyebrow"><span class="text-tan">04</span> / DİKİŞ</p>
+                <h2 class="prose-h2">Dikişi kalıptan okumak</h2>
+                <p class="prose-p">
+                  Kılıftaki delik dizileri sonradan eklenmiş süslemeler değil; kalıbın parçası.
+                  SaraçCAD'de varsayılan adım 3,85 mm, delik genişliği 1,2 mm. Delik tipini
+                  yuvarlak, baklava veya Fransız olarak seçebilirsiniz. Kapalı konturlarda köşe
+                  optimizasyonu devreye girer: delikler köşeye hizalanır, kalan pay son iki delik
+                  arasında paylaştırılır.
+                </p>
+                <p class="prose-p">
+                  Projeyi kopyaladığınızda bu değerlerin hepsi sizin. Daha iri bir dikiş
+                  istiyorsanız adımı büyütür, daha ince bir iplikle çalışacaksanız delikleri
+                  küçültürsünüz. Geometri değiştiğinde dikiş dizisi kendini yeniden hesaplar;
+                  iğneyi değil kalıbı düşünürsünüz. Dikiş motorunun ayrıntıları SaraçCAD'in
+                  <a class="link-tan" href="https://www.saraccad.com/docs/stitching/parametric-stitch/"
+                    >parametrik dikiş</a
+                  >
+                  sayfasında.
+                </p>
+
+                <p class="prose-eyebrow"><span class="text-tan">05</span> / İNDİRME</p>
+                <h2 class="prose-h2">Projeyi açmak ve kopyalamak</h2>
+                <p class="prose-p">
+                  Bağlantı projeyi salt okunur açar. <span class="prose-key">Kalıbı Uyarla
+                  (Kopyala)</span> düğmesiyle projeyi kendi hesabınıza kopyalarsınız; artık
+                  düzenlenebilir bir kopyanız vardır. Bu adım önemli: herkese açık proje üzerine
+                  doğrudan kayıt yapılmaz, değişiklikler sizin kopyanızda kalır.
+                </p>
+                <p class="prose-p">
+                  Kopyayı açtıktan sonra ölçüleri, kart gözü sayısını, dikiş aralığını ve sırt
+                  genişliğini değiştirebilirsiniz. Düzenli yedek için
+                  <span class="prose-key">Ctrl/⌘ + Shift + S</span> ile .sarac dosyasını indirin;
+                  projeyi kendi bulutunuza kaydetmek için
+                  <span class="prose-key">Ctrl/⌘ + S</span> yeterli.
+                </p>
+                <p class="prose-p">
+                  1:1 PDF alırken yazdırma iletişim kutusunda Gerçek boyut veya %100 seçeneğini
+                  koruyun. Her sayfanın sağ alt köşesindeki L-cetvel 50 mm'yi göstermelidir; ölçek
+                  kayarsa dikiş delikleri birbirini tutmaz. Adımların tamamı SaraçCAD'in
+                  <a class="link-tan" href="https://www.saraccad.com/docs/export/pdf-1to1/"
+                    >1:1 PDF dokümanında</a
+                  >
+                  ve proje kopyalama akışı
+                  <a class="link-tan" href="https://www.saraccad.com/docs/cloud/projects-and-sharing/"
+                    >bulut projeleri</a
+                  >
+                  sayfasında anlatılıyor.
+                </p>
+
+                <p class="prose-eyebrow"><span class="text-tan">06</span> / SVG</p>
+                <h2 class="prose-h2">SVG dosyası ne işe yarar?</h2>
+                <p class="prose-p">
+                  Yanındaki SVG, 1:1 milimetre ölçeğinde bir vektör çıktısı: 208,6 × 145 mm tuval,
+                  kesim katmanı ayrı bir grup, çizgiler 0,2 mm kalınlıkta. Lazer atölyesine
+                  göndermek, Illustrator veya Inkscape'te açıp düzenlemek ya da kendi kesim
+                  dosyanıza referans almak için kullanabilirsiniz.
+                </p>
+                <p class="prose-p">
+                  Lazere gönderirken belge biriminin milimetre olduğunu doğrulayın. Atölyeler
+                  genellikle ilk işte bir deneme kesimi ister; kılıf gibi küçük bir parçada bu
+                  alışkanlık, kart gözünün bir milim kaymasından daha ucuza gelir.
+                </p>
+
+                <p class="prose-eyebrow"><span class="text-tan">07</span> / UYARLA</p>
+                <h2 class="prose-h2">Kendi versiyonunuzu üretmek</h2>
+                <p class="prose-p">
+                  Kalıbı olduğu gibi üretmek bir başlangıç; asıl keyif kendi versiyonunuzu
+                  çıkarmak. Kimlik kartı için ek bir göz, biniş kartı için arka ceplik, farklı bir
+                  sırt genişliği veya kapağa lazerle işlenecek baş harfler... Hepsi aynı projenin
+                  içinde yapılabilir.
+                </p>
+                <p class="prose-p">
+                  Önerim önce bir deneme parçası: aynı kalınlıkta ucuz bir deriyle kesip dikin,
+                  pasaportunuzu içine koyun, kapağın ne kadar rahat kapandığına bakın. Ölçü doğru
+                  olsa bile deri kalınlığı ve dikiş payı hissi değiştirir. Deneme parçası size
+                  kalıbın nerede esnediğini söyler.
+                </p>
+                <p class="prose-p">
+                  Bu kalıbı ilk kez paylaşıyorum; düzenleyip yeniden paylaşırsanız ya da bir hata
+                  bulursanız yazın. Diğer kalıplar ve notlar
+                  <a class="link-tan" href="/blog/">/blog/</a> altında toplanıyor. SaraçCAD'i
+                  <a class="link-tan" href="https://saraccad.com">saraccad.com</a>'da
+                  deneyebilirsiniz.
+                </p>
+              </div>
+
+              <!-- English -->
+              <div data-i18n-content="en">
+                <p class="prose-p">
+                  A passport holder is one of the most handled pieces in a travel bag. The passport,
+                  boarding pass, hotel key and sometimes a few banknotes all travel together; when
+                  the holder opens, everything has to be in its place. That is why I judge a holder
+                  not only by how it looks, but by how many times it opens and closes, and by how
+                  its card slots line up.
+                </p>
+                <p class="prose-p">
+                  I drew the holder in this post in SaraçCAD. The pattern is free: open the project
+                  from the link and make it as it is, or copy it to your own account and change the
+                  dimensions, card slots and stitching. A 1:1 SVG file sits next to it, ready for
+                  laser cutting or vector editing.
+                </p>
+                <p class="prose-p">
+                  Three things guided the design: the passport should slide out with one hand, the
+                  card slots should not sit on the stitch line, and the spine should keep its shape
+                  over time. The pattern holds those three balances; leather thickness and your
+                  stitching choice do the rest.
+                </p>
+
+                <div class="mt-12 border border-line bg-panel/30 p-6 sm:p-8">
+                  <p class="mono-label">
+                    <span class="text-tan">FREE PATTERN</span>
+                    <span aria-hidden="true">—</span>
+                    SARAÇCAD
+                  </p>
+                  <p class="mt-4 text-[15px] leading-[1.85] text-bone/70">
+                    Open the project in SaraçCAD, copy it to your own account and edit it. The SVG
+                    file is also available for laser and vector work.
+                  </p>
+                  <div class="mt-6 flex flex-col gap-4 sm:flex-row">
+                    <a
+                      class="inline-flex items-center justify-between gap-8 bg-bone px-6 py-4 font-mono text-[10px] uppercase tracking-[0.18em] text-ink transition-colors hover:bg-tan"
+                      href="https://www.saraccad.com/?project=ab46da38-2624-459b-9e76-72c57443d81a"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <span>Open project</span><span aria-hidden="true">↗</span>
+                    </a>
+                    <a
+                      class="inline-flex items-center justify-between gap-8 border border-line px-6 py-4 font-mono text-[10px] uppercase tracking-[0.18em] text-bone/70 transition-colors hover:border-tan hover:text-tan"
+                      href="/blog/passport-holder-free-pdf/passportHolder.svg"
+                      download="passportHolder.svg"
+                    >
+                      <span>Download SVG</span><span aria-hidden="true">↓</span>
+                    </a>
+                  </div>
+                </div>
+
+                <p class="prose-eyebrow"><span class="text-tan">01</span> / FILE</p>
+                <h2 class="prose-h2">What is in the file?</h2>
+                <p class="prose-p">
+                  The project carries the two-dimensional pattern of a closed passport holder: the
+                  body, two card slots and a spine piece. The stitch holes are already in the
+                  pattern; cut, stitch, crease and glue layers stay separate. From the same file you
+                  can export a 1:1 PDF for hand cutting, a DXF for the laser and an STL for a 3D
+                  printer.
+                </p>
+                <p class="prose-p">
+                  The image above is the 3D assembly — the rehearsal before cutting. The orange
+                  surfaces are the leather body, the blue pieces are the card slots, the burgundy
+                  strip is the spine. Threads pass through the real hole rows; if a card slot has
+                  drifted or the spine is too wide, you see it before the knife touches leather.
+                </p>
+                <figure class="prose-fig">
+                  <img
+                    src="/assets/passport-holder.jpg"
+                    alt="A passport holder in the SaraçCAD 3D assembly view: leather-textured body, two card slots, spine strip and stitching threads"
+                    loading="lazy"
+                  />
+                  <figcaption>FIGURE 01 — 3D ASSEMBLY OF THE PASSPORT HOLDER</figcaption>
+                </figure>
+
+                <p class="prose-eyebrow"><span class="text-tan">02</span> / MEASURE</p>
+                <h2 class="prose-h2">Starting from the passport size</h2>
+                <p class="prose-p">
+                  A standard passport booklet is about 14 × 10 cm when closed. I built the pattern
+                  from that measurement; the inner space lets the booklet slide in and out freely,
+                  while the outer contour carries the stitch margin and the edge turn. Everything in
+                  SaraçCAD is in millimetres; the zoom level never changes a measurement.
+                </p>
+                <p class="prose-p">
+                  The layers follow the language of leatherwork: the Cut Line is what scissors and
+                  the laser see; Stitch carries the holes the needle will enter; Crease gives the
+                  folding axis of the spine; Glue Zone marks the mating surface before bonding. The
+                  Reference layer is visible only while working and never reaches an export.
+                </p>
+
+                <p class="prose-eyebrow"><span class="text-tan">03</span> / MATERIALS</p>
+                <h2 class="prose-h2">What the bench needs</h2>
+                <p class="prose-p">
+                  The pattern is not locked to one leather thickness, but there is a combination
+                  that settles quickly on a first attempt. For the body, 1.2–1.5 mm veg-tanned
+                  leather works comfortably; for the card slots, 0.8–1 mm. A thicker body makes the
+                  holder stiff, a thinner one weakens the spine.
+                </p>
+                <ul class="prose-list">
+                  <li>
+                    <span>Leather</span>
+                    Body 1.2–1.5 mm, card slots 0.8–1 mm; a test piece in the same thickness.
+                  </li>
+                  <li>
+                    <span>Thread and needle</span>
+                    Hand-stitching thread, two needles and a 1.2 mm hole punch.
+                  </li>
+                  <li>
+                    <span>Edge</span>
+                    Sandpaper, edge paint or wax; a light bevel.
+                  </li>
+                  <li>
+                    <span>Cutting</span>
+                    1:1 PDF, craft knife or laser; the SVG is ready for vector cutting.
+                  </li>
+                </ul>
+
+                <p class="prose-eyebrow"><span class="text-tan">04</span> / STITCH</p>
+                <h2 class="prose-h2">Reading the stitch from the pattern</h2>
+                <p class="prose-p">
+                  The hole rows are not decoration added afterwards; they are part of the pattern.
+                  In SaraçCAD the default pitch is 3.85 mm and the hole width 1.2 mm. The tip can be
+                  round, diamond or French. On closed contours, corner optimisation aligns the holes
+                  with the corners and shares the remainder between the last two.
+                </p>
+                <p class="prose-p">
+                  Once you copy the project, all of those values are yours. Widen the pitch for a
+                  heavier stitch, reduce the holes for a finer thread. When the geometry changes,
+                  the stitch row recalculates itself; you think about the pattern, not the needle.
+                  The details of the stitch engine live in SaraçCAD's
+                  <a class="link-tan" href="https://www.saraccad.com/docs/en/stitching/parametric-stitch/"
+                    >parametric stitching</a
+                  >
+                  page.
+                </p>
+
+                <p class="prose-eyebrow"><span class="text-tan">05</span> / DOWNLOAD</p>
+                <h2 class="prose-h2">Opening and copying the project</h2>
+                <p class="prose-p">
+                  The link opens the project read-only. Use
+                  <span class="prose-key">Adapt Pattern (Copy)</span> to copy it into your own
+                  account; from then on you have an editable copy. This step matters: a public
+                  project cannot be saved over directly, so your changes stay in your own copy.
+                </p>
+                <p class="prose-p">
+                  With the copy open you can change dimensions, the number of card slots, the stitch
+                  pitch and the spine width. Download a .sarac file with
+                  <span class="prose-key">Ctrl/⌘ + Shift + S</span> for a regular backup; save the
+                  project to your cloud with <span class="prose-key">Ctrl/⌘ + S</span>.
+                </p>
+                <p class="prose-p">
+                  When exporting the 1:1 PDF, keep Actual size or 100% in the print dialog. The L
+                  ruler in the bottom right corner of every page must read 50 mm; if the scale
+                  drifts, the stitch holes no longer meet. The full steps are in SaraçCAD's
+                  <a class="link-tan" href="https://www.saraccad.com/docs/en/export/pdf-1to1/"
+                    >1:1 PDF documentation</a
+                  >, and the copy workflow in the
+                  <a class="link-tan" href="https://www.saraccad.com/docs/en/cloud/projects-and-sharing/"
+                    >cloud projects</a
+                  >
+                  page.
+                </p>
+
+                <p class="prose-eyebrow"><span class="text-tan">06</span> / SVG</p>
+                <h2 class="prose-h2">What is the SVG for?</h2>
+                <p class="prose-p">
+                  The SVG beside it is a vector export at 1:1 millimetre scale: a 208.6 × 145 mm
+                  canvas, the cut layer in its own group, lines at 0.2 mm. Use it to send the job to
+                  a laser shop, to open and edit in Illustrator or Inkscape, or as a reference for
+                  your own cutting file.
+                </p>
+                <p class="prose-p">
+                  Before sending it to a laser, confirm that the document unit is millimetres. Shops
+                  usually ask for a test cut on a first job; on a small piece like this, that habit
+                  costs less than a card slot drifting by a millimetre.
+                </p>
+
+                <p class="prose-eyebrow"><span class="text-tan">07</span> / REMIX</p>
+                <h2 class="prose-h2">Making your own version</h2>
+                <p class="prose-p">
+                  Making the pattern as it is is a start; the real pleasure is your own version. An
+                  extra slot for an ID card, a rear pocket for a boarding pass, a different spine
+                  width, or initials laser-engraved on the cover — all of it happens inside the same
+                  project.
+                </p>
+                <p class="prose-p">
+                  My advice is to cut a test piece first: same thickness, cheap leather, stitched and
+                  folded, with your passport inside. Check how easily the cover closes. Even a
+                  correct measurement changes feel with leather thickness and stitch margin. The
+                  test piece tells you where the pattern gives.
+                </p>
+                <p class="prose-p">
+                  This is the first time I am sharing the pattern; write if you remix it or find a
+                  mistake. Other patterns and notes gather under
+                  <a class="link-tan" href="/blog/">/blog/</a>. You can try SaraçCAD at
+                  <a class="link-tan" href="https://saraccad.com">saraccad.com</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-line py-10">
+      <div
+        class="mx-auto flex max-w-content flex-col gap-4 px-5 font-mono text-[10px] uppercase tracking-[0.14em] text-bone/35 sm:flex-row sm:items-center sm:justify-between sm:px-8"
+      >
+        <p>
+          <span data-i18n-content="tr" hidden>© 2026 Ömer Faruk Özdemir. Tüm hakları saklıdır.</span
+          ><span data-i18n-content="en">© 2026 Ömer Faruk Özdemir. All rights reserved.</span>
+        </p>
+        <div class="flex items-center gap-8">
+          <span class="text-tan/70">CRAFT × CODE</span>
+          <a href="/blog/" class="transition-colors hover:text-tan">Blog</a>
+          <a href="#ust" class="transition-colors hover:text-tan"
+            ><span data-i18n-content="tr" hidden>Yukarı dön ↑</span
+            ><span data-i18n-content="en">Back to top ↑</span></a
+          >
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

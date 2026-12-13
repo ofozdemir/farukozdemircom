@@ -42,7 +42,12 @@ Summary: First post of the hamveri.io series, covering the core backbone from de
 Title: Notes from the bench.
 Description: Notes on production, tools and the ruler between them.
 
-English versions of all three articles above.
+Article 04 — Passport Holder Free PDF
+Date: 2026-12-14
+URL: https://farukozdemir.com/blog/passport-holder-free-pdf/
+Summary: A free passport holder pattern drawn in SaraçCAD. The project opens read-only and can be copied with Adapt Pattern (Copy) for editing: body, two card slots, spine, stitch holes, cut/stitch/crease/glue layers. Recommended leather: 1.2–1.5 mm body, 0.8–1 mm card slots. A 1:1 SVG (208.6 × 145 mm, cut layer, 0.2 mm lines) is provided for laser cutting or vector editing. Export a 1:1 PDF at 100% and verify the 50 mm L ruler.
+
+English versions of all four articles above.
 
 ## Machine-readable files
 
