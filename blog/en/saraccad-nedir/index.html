@@ -3,16 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title
-      data-i18n-title-tr="SaraçCAD: Deri Kalıbının CAD'i — Ömer Faruk Özdemir"
-      data-i18n-title-en="SaraçCAD: A CAD for Leather Patterns — Ömer Faruk Özdemir"
-      >SaraçCAD: A CAD for Leather Patterns — Ömer Faruk Özdemir</title
-    >
+    <title>SaraçCAD: A CAD for Leather Patterns — Ömer Faruk Özdemir</title>
     <meta
       name="description"
       content="SaraçCAD is a browser-based CAD that draws leather patterns in millimetre precision, turns the same geometry into stitch holes and carries it to 1:1 production. Why I wrote it, and how it works."
-      data-i18n-desc-tr="SaraçCAD, deri kalıbını milimetre hassasiyetiyle çizen, aynı geometriyi dikiş deliklerine çeviren ve 1:1 üretime taşıyan tarayıcı tabanlı bir CAD. Neden yazdığımı ve nasıl çalıştığını anlattım."
-      data-i18n-desc-en="SaraçCAD is a browser-based CAD that draws leather patterns in millimetre precision, turns the same geometry into stitch holes and carries it to 1:1 production. Why I wrote it, and how it works."
     />
     <meta name="theme-color" content="#0A0908" />
     <meta property="og:title" content="SaraçCAD: A CAD for Leather Patterns — Ömer Faruk Özdemir" />
@@ -31,6 +25,7 @@
     <link rel="canonical" href="https://farukozdemir.com/blog/en/saraccad-nedir/" />
     <link rel="alternate" hreflang="tr" href="https://farukozdemir.com/blog/saraccad-nedir/" />
     <link rel="alternate" hreflang="en" href="https://farukozdemir.com/blog/en/saraccad-nedir/" />
+    <link rel="alternate" hreflang="x-default" href="https://farukozdemir.com/blog/saraccad-nedir/" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -75,8 +70,7 @@
       href="#ust"
       class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:bg-tan focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink"
     >
-      <span data-i18n-content="tr" hidden>Skip to content</span
-      ><span data-i18n-content="en">Skip to content</span>
+      <span>Skip to content</span>
     </a>
 
     <!-- Header -->
@@ -91,44 +85,46 @@
 
         <nav class="hidden items-center gap-8 md:flex" aria-label="Main menu / Ana menü">
           <a href="/#hakkinda" class="nav-link"
-            ><span data-i18n-content="tr" hidden>About</span><span data-i18n-content="en">About</span></a
+            ><span>About</span></a
           >
           <a href="/#projeler" class="nav-link"
-            ><span data-i18n-content="tr" hidden>Projects</span><span data-i18n-content="en">Projects</span></a
+            ><span>Projects</span></a
           >
           <a href="/blog/en/" class="nav-link">Blog</a>
           <a href="/#iletisim" class="nav-link"
-            ><span data-i18n-content="tr" hidden>Contact</span><span data-i18n-content="en">Contact</span></a
+            ><span>Contact</span></a
           >
         </nav>
 
         <div class="flex items-center gap-4">
           <div
             id="lang-toggle"
-            class="flex border border-line font-mono text-[10px] tracking-[0.18em]"
+            class="lang-toggle flex border border-line font-mono text-[10px] tracking-[0.18em]"
             role="group"
-            aria-label="Language selection / Dil seçimi"
+            aria-label="Language selection"
             data-active="en"
           >
-            <button
-              type="button"
+            <a
+              href="/blog/saraccad-nedir/"
               class="lang-btn border-r border-line px-3 py-2.5"
               data-lang="tr"
-              aria-pressed="false"
+              hreflang="tr"
+              >TR</a
             >
-              TR
-            </button>
-            <button type="button" class="lang-btn px-3 py-2.5" data-lang="en" aria-pressed="true">
-              EN
-            </button>
+            <a
+              href="/blog/en/saraccad-nedir/"
+              class="lang-btn px-3 py-2.5"
+              data-lang="en"
+              hreflang="en" aria-current="page"
+              >EN</a
+            >
           </div>
 
           <a
             href="/#iletisim"
             class="hidden border border-line px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-bone/70 transition-colors hover:border-tan hover:text-tan lg:inline-block"
           >
-            <span data-i18n-content="tr" hidden>Let's talk</span
-            ><span data-i18n-content="en">Let's talk</span>
+            <span>Let's talk</span>
           </a>
         </div>
       </div>
@@ -139,28 +135,10 @@
         <!-- Post hero -->
         <header class="border-b border-line pb-14 pt-32 sm:pt-40">
           <div class="mx-auto max-w-content px-5 sm:px-8">
-            <div data-i18n-content="tr" hidden>
+            <div>
               <p class="mono-label flex items-center gap-3">
                 <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
-                <span>NOTLAR — 01 / SARACAD</span>
-                <span aria-hidden="true">—</span>
-                <time datetime="2026-11-30">30.11.2026</time>
-              </p>
-              <h1
-                class="mt-8 font-serif text-[clamp(2.6rem,6.5vw,5.5rem)] leading-[0.95] tracking-[-0.035em]"
-              >
-                SaraçCAD: Deri kalıbının CAD'i
-              </h1>
-              <p class="mt-8 max-w-2xl text-[15px] leading-[1.85] text-bone/55">
-                Deri kalıbını milimetreyle çizen, aynı geometriyi dikiş deliklerine çeviren ve tek
-                projeden 1:1 üretime taşıyan tarayıcı tabanlı bir CAD'i kendi tezgâhımdaki
-                ihtiyaç için yazdım. Nasıl çalıştığını anlattım.
-              </p>
-            </div>
-            <div data-i18n-content="en">
-              <p class="mono-label flex items-center gap-3">
-                <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
-                <span>NOTES — 01 / SARACAD</span>
+                <span>NOTES — 01 / SARACCAD</span>
                 <span aria-hidden="true">—</span>
                 <time datetime="2026-11-30">30.11.2026</time>
               </p>
@@ -182,241 +160,8 @@
         <div class="mx-auto max-w-content px-5 py-14 sm:px-8 sm:py-20">
           <div class="grid grid-cols-1 sm:grid-cols-12">
             <div class="sm:col-span-6 sm:col-start-4">
-              <!-- Turkish -->
-              <div data-i18n-content="tr" hidden>
-                <p class="prose-p">
-                  Kalıp, deri işinin ilk kesimidir. Cetveli, pergeli, kartın kenarını
-                  gezdirdiğiniz şablonu bir yana bırakın; dikiş deliği aralıkları hesaba girdiğinde
-                  iş çoğu zaman kâğıt üzerinde başlar. Kâğıt esner, deri de esner; ikisi de
-                  milimetreyle konuşmaz. Bir delik kayarsa iğne yanlış yere girer — ve hata ancak
-                  parça kesildikten sonra ortaya çıkar.
-                </p>
-                <p class="prose-p">
-                  Bu sorunu yıllarca kendi tezgâhımda yaşadım. Qura Leather'da her yeni kartlık
-                  veya cüzdan önce kâğıda düşer, sonra kartona, sonra deriye. Ölçüyü her aşamada
-                  yeniden girmek, aynı çizgiyi tekrar tekrar çizmek, üretime değil araca vakit
-                  harcamaktır. Deri üretimindeki kendi ihtiyacımdan doğan şey tam buydu: deri
-                  işçiliğinin diliyle konuşan bir CAD. SaraçCAD bu ihtiyacın cevabı.
-                </p>
 
-                <p class="prose-eyebrow"><span class="text-tan">01</span> / KALIP</p>
-                <h2 class="prose-h2">SaraçCAD tam olarak nedir?</h2>
-                <p class="prose-p">
-                  SaraçCAD, tarayıcıda açılan bir CAD çalışma alanı: deri kalıbını milimetre
-                  hassasiyetinde çizmenizi, aynı geometriyi dikiş deliklerine dönüştürmenizi ve
-                  tek projeden 1:1 PDF, lazer DXF, 3D yazıcı STL ve 3D montaj görünümü üretmenizi
-                  sağlar. Kurulum yok; ücretsiz planla doğrudan çizmeye başlıyorsunuz.
-                </p>
-                <blockquote class="prose-quote">
-                  SaraçCAD bir çizim defteri değil, bir üretim hattıdır.
-                </blockquote>
-                <p class="prose-p">
-                  Tuvalde çizdiğiniz her doğru, yay ve spline; hangi katmanda durduğunu ve
-                  milimetre koordinatlarını belleğinde taşır. Aynı veri dikiş hesabında, 3D
-                  montajda ve üretim çıktısında yeniden kullanılır. Ölçüyü bir kez girersiniz;
-                  kalanı SaraçCAD hatırlar.
-                </p>
-                <p class="prose-p">
-                  Çizim araçları tanıdıktır: doğru (<span class="prose-key">L</span>), çoklu
-                  çizgi (<span class="prose-key">P</span>), dikdörtgen
-                  (<span class="prose-key">R</span>), daire (<span class="prose-key">C</span>),
-                  yay (<span class="prose-key">A</span>), spline
-                  (<span class="prose-key">SPL</span>). Çevresinde köşe yuvarlama
-                  (<span class="prose-key">F</span>), öteleme
-                  (<span class="prose-key">O</span>), ayna
-                  (<span class="prose-key">MI</span>), kırpma
-                  (<span class="prose-key">TR</span>) gibi düzenleme komutları ve komut satırından
-                  sayısal giriş vardır; imlecin yanında uzunluk ve ölçü canlı görünür. Kartın
-                  gerçek boyutu 85,6 × 54 mm ise tuvale de o yazılır — yakınlaştırma seviyesi
-                  ölçüyü değiştirmez. Komut satırına 90,55 yazdığınızda bu, 90 mm genişlik ve
-                  55 mm yükseklik demektir.
-                  </p>
-                <p class="prose-p">
-                  Akış da tektir: bir referans şablonu ekleyin, konturu çizin,
-                  <span class="prose-key">S</span> ile dikişi tanımlayın, 3D'de kontrol edin ve
-                  1:1 PDF'i alın. Dokümanlardaki
-                  <a class="link-tan" href="https://www.saraccad.com/docs/getting-started/first-project/"
-                    >İlk Projeniz</a
-                  >
-                  sayfası bu turu beş dakikada anlatıyor. Araca ayrılan vakit azaldıkça kalan
-                  zaman kalıbın kendisine kalıyor; zaten saraç kelimesi de tam olarak bu tezgâhı
-                  anlatır — deriyi en iyi bilen el.
-                </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">02</span> / KATMANLAR</p>
-                <h2 class="prose-h2">Derinin dili: katmanlar</h2>
-                <p class="prose-p">
-                  Deri işçiliği zaten katman katman çalışır: neyi keseceğiniz, nereyi
-                  dikeceğiniz, nereye yapıştıracağınız, nereden bükeceğiniz. SaraçCAD bu dili
-                  doğrudan katman sistemine çevirir:
-                </p>
-                <ul class="prose-list">
-                  <li>
-                    <span>Kesim Çizgisi</span>
-                    Makas ve lazer yalnızca bu katmandan keser.
-                  </li>
-                  <li>
-                    <span>Dikiş</span>
-                    İğnenin gireceği delik dizileri.
-                  </li>
-                  <li>
-                    <span>Yapıştırma Bölgesi</span>
-                    Birleştirme öncesi temas yüzeyi.
-                  </li>
-                  <li>
-                    <span>Katlama İzi</span>
-                    Cüzdan gövdesinin kırılma ekseni.
-                  </li>
-                  <li>
-                    <span>Lazer Kazıma</span>
-                    Yüzeye işlenecek yazı ve desen.
-                  </li>
-                  <li>
-                    <span>Referans</span>
-                    Kart, banknot ve ölçü çizgileri; çıktılara girmez.
-                  </li>
-                </ul>
-                <p class="prose-p">
-                  En sevdiğim ayrıntı referans katmanının çıktılara girmemesidir. Kredi kartı
-                  şablonunu tuvale bırakıp kalıbınızı ona göre çizersiniz; kartın izdüşümü lazer
-                  dosyasına asla taşınmaz. Ölçüyü yanlışlıkla kesim katmanında bırakırsanız lazer
-                  atölyesi o çizgiyi kesmeye çalışır — SaraçCAD bu ayrımı yapıya gömdüğü için
-                  hatanın önü baştan alınır.
-                </p>
-                <figure class="prose-fig">
-                  <img
-                    src="/assets/blog-saraccad-editor.jpg"
-                    alt="SaraçCAD 2D editörü: milimetrik tuval, katman yöneticisi ve dikiş önizlemesiyle kartlık kalıbı çizim ekranı"
-                    loading="lazy"
-                  />
-                  <figcaption>ŞEKİL 01 — 2D KALIP EDİTÖRÜ</figcaption>
-                </figure>
-
-                <p class="prose-eyebrow"><span class="text-tan">03</span> / DİKİŞ</p>
-                <h2 class="prose-h2">Delik, işin imzasıdır</h2>
-                <p class="prose-p">
-                  El dikişinde delik dizisi ürünün imzasıdır. SaraçCAD'de bir hat seçip
-                  <span class="prose-key">S</span>'ye basarsınız; motor o hattı adım adım
-                  deliklere çevirir. Varsayılan adım 3,85 mm, delik genişliği 1,2 mm; uç tipini
-                  siz seçersiniz: yuvarlak, baklava veya Fransız. Kapalı kalıplarda köşe
-                  optimizasyonu devreye girer — delikler köşeye hizalanır, kalan pay son iki
-                  delik arasında adil bölünür.
-                </p>
-                <p class="prose-p">
-                  Asıl mesele şu: kalıbın geometrisini değiştirdiğinizde dikiş dizisi kendini
-                  yeniden hesaplar. İğneyi değil kalıbı düşünürsünüz. Çanta işi için iki ayrı
-                  araç daha vardır: Körük Açılımı (<span class="prose-key">GU</span>) yay
-                  uzunluğundan körük şeridini ve büküm çentiklerini çıkarır; Denk Dikiş
-                  (<span class="prose-key">MD</span>) bir referans hattın uzunluğunu ve delik
-                  sayısını yeni bir hatta birebir kopyalar. İki parçanın dikişleri, kesimden önce
-                  birbirine denk gelir. Delik dizileri parçalar arasında aktarılabilir; perçin ve
-                  mıknatıslı çıtçıt da aynı motorla yerleştirilir.
-                  </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">04</span> / MONTAJ</p>
-                <h2 class="prose-h2">Kesimden önce görmek</h2>
-                <p class="prose-p">
-                  Kalıp iki boyutludur; ürün değildir. 3D Montaj sekmesi parçaları kendi deri
-                  kalınlığında ekstrüde eder: alt deri altta, üst katmanlar yığın seviyesine göre
-                  üstte; prosedürel deri dokusu, iplik rengi ve gerçek deliklerle. Patlatılmış
-                  görünüm katmanları dikeyde ayırır, X-Ray modu birleşim yerlerini denetler.
-                  Sahnenin görüntüsünü PNG olarak alabilirsiniz: Pro planda 2K, Pro Max'te 4K.
-                  </p>
-                <p class="prose-p">
-                  Kart gözünün hizası kaymışsa, sap kulakları simetrik değilse bunu deriye
-                  kesmeden önce görürsünüz. 3D montaj bir gösteriş değil; kalıbın provasıdır.
-                </p>
-                <figure class="prose-fig">
-                  <img
-                    src="/assets/blog-saraccad-3d.jpg"
-                    alt="Kartlık kalıbının SaraçCAD 3D montaj görünümü: deri dokulu parçalar, katman sırası ve dikiş ipliklerinin önizlemesi"
-                    loading="lazy"
-                  />
-                  <figcaption>ŞEKİL 02 — 3D MONTAJ VE DİKİŞ ÖNİZLEME</figcaption>
-                </figure>
-
-                <p class="prose-eyebrow"><span class="text-tan">05</span> / ÜRETİM</p>
-                <h2 class="prose-h2">Üretime geçiş</h2>
-                <p class="prose-p">
-                  Çıktı, kalıbın sınavıdır. SaraçCAD tek projeden dört kapı açar:
-                </p>
-                <ul class="prose-list">
-                  <li>
-                    <span>1:1 PDF</span>
-                    Gerçek ölçekli, çok sayfalı baskı; sayfalar 20 mm bindirmeli birleşir, her
-                    sayfada ölçek cetveli vardır.
-                  </li>
-                  <li>
-                    <span>Lazer DXF</span>
-                    mm birimli kesim dosyası (birim tanımı $INSUNITS = 4); içinde 50 × 50 mm
-                    ölçek karesi taşır.
-                  </li>
-                  <li>
-                    <span>3D Yazıcı STL</span>
-                    mm cinsinden, z = 0 tabanlı şablon parçaları.
-                  </li>
-                  <li>
-                    <span>.sarac</span>
-                    Kalıp, dikiş, 3D ayarları ve montaj kılavuzunun tamamı tek dosyada.
-                  </li>
-                </ul>
-                <p class="prose-p">
-                  Bunlara montaj kılavuzu ekleniyor: A4 sayfalarında 1:1 parça görünümleri, adım
-                  rozetleri ve otomatik doldurulan malzeme listesi. PDF'i yazdırırken yüzde yüz
-                  ölçek kuralına uyulmalı; ölçek kayarsa delikler yanlış hizalanır. DXF'teki
-                  ölçek karesi de atölyede kesimden önceki son kontroldür.
-                </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">06</span> / KİME</p>
-                <h2 class="prose-h2">Kimin işine yarar?</h2>
-                <p class="prose-p">
-                  Cüzdan, kartlık yapan zanaatkâr kart şablonunu varlık kütüphanesinden alır,
-                  dikiş payını öteleme ile verir. Çanta tasarımcısı çok parçalı blokları
-                  aynalayarak simetri kurar, delikleri alt parçalara aktarır. Lazer atölyesi
-                  yalnızca Kesim Çizgisi katmanını DXF'e alır. 3D yazıcı kullanan, kalıp
-                  şablonunu STL'e çevirir. Eğitmen bulut projesini paylaşır ve kılavuzu malzeme
-                  listesiyle birlikte çıkarır.
-                </p>
-                <p class="prose-eyebrow"><span class="text-tan">07</span> / AJANLAR</p>
-                <h2 class="prose-h2">Bir dipnot: ajanlara açık tezgâh</h2>
-                <p class="prose-p">
-                  Sayfanın en alt katmanını da not düşmek isterim: SaraçCAD bir MCP sunucusu.
-                  Yapay zekâ istemcileri — Claude Desktop, Claude Code, Cursor, OpenCode — Pro
-                  Max aboneliğiyle aynı araçlara bağlanır; bulut projelerinizi okur, ölçülerle
-                  parametrik kalıp üretir ve sizin onayınızla taslak oluşturur. Tezgâhın dilini
-                  bilen bir asistan: ölçüyü siz verirsiniz, kalemi o çevirir, imzayı yine siz
-                  atarsınız.
-                </p>
-                <p class="prose-p">
-                  SaraçCAD'i kendi tezgâhımdaki bir ihtiyaç için yazdım; bugün aynı tezgâhın
-                  diğer ucunda duran herkese açık. Zanaatla teknolojinin aynı odada olduğunu
-                  zaten biliyordum — SaraçCAD yalnızca aradaki cetveli kodladı.
-                </p>
-                <p class="prose-p">
-                  Uygulamayı <a class="link-tan" href="https://saraccad.com">saraccad.com</a>'da
-                  deneyebilirsiniz.
-                  <a
-                    class="link-tan"
-                    href="https://www.saraccad.com/docs/getting-started/what-is-saraccad/"
-                    >SaraçCAD Nedir?</a
-                  >
-                  rehberi ve
-                  <a class="link-tan" href="https://www.saraccad.com/docs/stitching/parametric-stitch/"
-                    >Parametrik Dikiş</a
-                  >
-                  sayfası işe başlamak için yeterli;
-                  <a class="link-tan" href="https://www.saraccad.com/docs/export/pdf-1to1/"
-                    >1:1 PDF çıktısının</a
-                  >
-                  ayrıntıları da dokümanlarda; görüntülü anlatımlar için
-                  <a class="link-tan" href="https://www.youtube.com/@SaracCAD">SaraçCAD'in
-                  YouTube kanalı</a> da açık. Bu kayıt bir ilk: diğer notlar da
-                  <a class="link-tan" href="/blog/">/blog/</a> altında toplanacak.
-                </p>
-              </div>
-
-              <!-- English -->
-              <div data-i18n-content="en">
+              <div>
                 <p class="prose-p">
                   A pattern is the first cut of leatherwork. Once stitch spacing enters the picture,
                   the work usually begins on paper. Paper flexes, and so does leather; neither speaks
@@ -645,7 +390,7 @@
                   are in the docs as well, and video walkthroughs live on the
                   <a class="link-tan" href="https://www.youtube.com/@SaracCAD">SaraçCAD YouTube
                   channel</a>. This note is a first: other notes will gather under
-                  <a class="link-tan" href="/blog/">/blog/</a>.
+                  <a class="link-tan" href="/blog/en/">/blog/en/</a>.
                 </p>
               </div>
             </div>
@@ -660,15 +405,13 @@
         class="mx-auto flex max-w-content flex-col gap-4 px-5 font-mono text-[10px] uppercase tracking-[0.14em] text-bone/35 sm:flex-row sm:items-center sm:justify-between sm:px-8"
       >
         <p>
-          <span data-i18n-content="tr" hidden>© 2026 Ömer Faruk Özdemir. Tüm hakları saklıdır.</span
-          ><span data-i18n-content="en">© 2026 Ömer Faruk Özdemir. All rights reserved.</span>
+          <span>© 2026 Ömer Faruk Özdemir. All rights reserved.</span>
         </p>
         <div class="flex items-center gap-8">
           <span class="text-tan/70">CRAFT × CODE</span>
-          <a href="/blog/" class="transition-colors hover:text-tan">Blog</a>
+          <a href="/blog/en/" class="transition-colors hover:text-tan">Blog</a>
           <a href="#ust" class="transition-colors hover:text-tan"
-            ><span data-i18n-content="tr" hidden>Yukarı dön ↑</span
-            ><span data-i18n-content="en">Back to top ↑</span></a
+            ><span>Back to top ↑</span></a
           >
         </div>
       </div>

@@ -3,16 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title
-      data-i18n-title-tr="SaraçCAD: Deri Kalıbının CAD'i — Ömer Faruk Özdemir"
-      data-i18n-title-en="SaraçCAD: A CAD for Leather Patterns — Ömer Faruk Özdemir"
-      >SaraçCAD: Deri Kalıbının CAD'i — Ömer Faruk Özdemir</title
-    >
+    <title>SaraçCAD: Deri Kalıbının CAD'i — Ömer Faruk Özdemir</title>
     <meta
       name="description"
       content="SaraçCAD, deri kalıbını milimetre hassasiyetiyle çizen, aynı geometriyi dikiş deliklerine çeviren ve 1:1 üretime taşıyan tarayıcı tabanlı bir CAD. Neden yazdığımı ve nasıl çalıştığını anlattım."
-      data-i18n-desc-tr="SaraçCAD, deri kalıbını milimetre hassasiyetiyle çizen, aynı geometriyi dikiş deliklerine çeviren ve 1:1 üretime taşıyan tarayıcı tabanlı bir CAD. Neden yazdığımı ve nasıl çalıştığını anlattım."
-      data-i18n-desc-en="SaraçCAD is a browser-based CAD that draws leather patterns in millimetre precision, turns the same geometry into stitch holes and carries it to 1:1 production. Why I wrote it, and how it works."
     />
     <meta name="theme-color" content="#0A0908" />
     <meta property="og:title" content="SaraçCAD: Deri Kalıbının CAD'i — Ömer Faruk Özdemir" />
@@ -31,6 +25,7 @@
     <link rel="canonical" href="https://farukozdemir.com/blog/saraccad-nedir/" />
     <link rel="alternate" hreflang="tr" href="https://farukozdemir.com/blog/saraccad-nedir/" />
     <link rel="alternate" hreflang="en" href="https://farukozdemir.com/blog/en/saraccad-nedir/" />
+    <link rel="alternate" hreflang="x-default" href="https://farukozdemir.com/blog/saraccad-nedir/" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -75,7 +70,7 @@
       href="#ust"
       class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:bg-tan focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink"
     >
-      <span data-i18n-content="tr">İçeriğe geç</span><span data-i18n-content="en" hidden>Skip to content</span>
+      <span>İçeriğe geç</span>
     </a>
 
     <!-- Header -->
@@ -90,43 +85,46 @@
 
         <nav class="hidden items-center gap-8 md:flex" aria-label="Ana menü / Main menu">
           <a href="/#hakkinda" class="nav-link"
-            ><span data-i18n-content="tr">Hakkımda</span><span data-i18n-content="en" hidden>About</span></a
+            ><span>Hakkımda</span></a
           >
           <a href="/#projeler" class="nav-link"
-            ><span data-i18n-content="tr">Projeler</span><span data-i18n-content="en" hidden>Projects</span></a
+            ><span>Projeler</span></a
           >
           <a href="/blog/" class="nav-link">Blog</a>
           <a href="/#iletisim" class="nav-link"
-            ><span data-i18n-content="tr">İletişim</span><span data-i18n-content="en" hidden>Contact</span></a
+            ><span>İletişim</span></a
           >
         </nav>
 
         <div class="flex items-center gap-4">
           <div
             id="lang-toggle"
-            class="flex border border-line font-mono text-[10px] tracking-[0.18em]"
+            class="lang-toggle flex border border-line font-mono text-[10px] tracking-[0.18em]"
             role="group"
-            aria-label="Dil seçimi / Language selection"
+            aria-label="Dil seçimi"
             data-active="tr"
           >
-            <button
-              type="button"
+            <a
+              href="/blog/saraccad-nedir/"
               class="lang-btn border-r border-line px-3 py-2.5"
               data-lang="tr"
-              aria-pressed="true"
+              hreflang="tr" aria-current="page"
+              >TR</a
             >
-              TR
-            </button>
-            <button type="button" class="lang-btn px-3 py-2.5" data-lang="en" aria-pressed="false">
-              EN
-            </button>
+            <a
+              href="/blog/en/saraccad-nedir/"
+              class="lang-btn px-3 py-2.5"
+              data-lang="en"
+              hreflang="en"
+              >EN</a
+            >
           </div>
 
           <a
             href="/#iletisim"
             class="hidden border border-line px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-bone/70 transition-colors hover:border-tan hover:text-tan lg:inline-block"
           >
-            <span data-i18n-content="tr">Konuşalım</span><span data-i18n-content="en" hidden>Let's talk</span>
+            <span>Konuşalım</span>
           </a>
         </div>
       </div>
@@ -137,10 +135,10 @@
         <!-- Post hero -->
         <header class="border-b border-line pb-14 pt-32 sm:pt-40">
           <div class="mx-auto max-w-content px-5 sm:px-8">
-            <div data-i18n-content="tr">
+            <div>
               <p class="mono-label flex items-center gap-3">
                 <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
-                <span>NOTLAR — 01 / SARACAD</span>
+                <span>NOTLAR — 01 / SARAÇCAD</span>
                 <span aria-hidden="true">—</span>
                 <time datetime="2026-11-30">30.11.2026</time>
               </p>
@@ -155,24 +153,6 @@
                 ihtiyaç için yazdım. Nasıl çalıştığını anlattım.
               </p>
             </div>
-            <div data-i18n-content="en" hidden>
-              <p class="mono-label flex items-center gap-3">
-                <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
-                <span>NOTES — 01 / SARACAD</span>
-                <span aria-hidden="true">—</span>
-                <time datetime="2026-11-30">30.11.2026</time>
-              </p>
-              <h1
-                class="mt-8 font-serif text-[clamp(2.6rem,6.5vw,5.5rem)] leading-[0.95] tracking-[-0.035em]"
-              >
-                SaraçCAD: A CAD for leather patterns
-              </h1>
-              <p class="mt-8 max-w-2xl text-[15px] leading-[1.85] text-bone/55">
-                I wrote a browser-based CAD that draws leather patterns in millimetre precision,
-                turns the same geometry into stitch holes and carries a single project to 1:1
-                production — for a need at my own bench. Here is how it works.
-              </p>
-            </div>
           </div>
         </header>
 
@@ -180,8 +160,7 @@
         <div class="mx-auto max-w-content px-5 py-14 sm:px-8 sm:py-20">
           <div class="grid grid-cols-1 sm:grid-cols-12">
             <div class="sm:col-span-6 sm:col-start-4">
-              <!-- Turkish -->
-              <div data-i18n-content="tr">
+              <div>
                 <p class="prose-p">
                   Kalıp, deri işinin ilk kesimidir. Cetveli, pergeli, kartın kenarını
                   gezdirdiğiniz şablonu bir yana bırakın; dikiş deliği aralıkları hesaba girdiğinde
@@ -413,239 +392,6 @@
                 </p>
               </div>
 
-              <!-- English -->
-              <div data-i18n-content="en" hidden>
-                <p class="prose-p">
-                  A pattern is the first cut of leatherwork. Once stitch spacing enters the picture,
-                  the work usually begins on paper. Paper flexes, and so does leather; neither speaks
-                  in millimetres. When a hole drifts the needle lands wrong — and the mistake only
-                  shows after the piece is cut.
-                </p>
-                <p class="prose-p">
-                  I lived with that problem for years at my own bench. At Qura Leather every new
-                  card holder or wallet is drafted on paper first, then cardboard, then leather.
-                  Re-entering the same measurements at every stage, redrawing the same line again
-                  and again, is time spent on the tool rather than the making. Out of my own need
-                  in leather production grew exactly this: a CAD that speaks the language of
-                  leatherwork.
-                </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">01</span> / PATTERN</p>
-                <h2 class="prose-h2">What exactly is SaraçCAD?</h2>
-                <p class="prose-p">
-                  SaraçCAD is a CAD workspace that opens in your browser: draw leather
-                  patterns at millimetre precision, turn the same geometry into stitch holes and
-                  produce 1:1 PDF, laser DXF, 3D-printer STL and 3D assembly views from a single
-                  project. There is nothing to install; the free plan gets you drawing straight
-                  away.
-                </p>
-                <blockquote class="prose-quote">
-                  SaraçCAD is not a sketchbook — it is a production line.
-                </blockquote>
-                <p class="prose-p">
-                  Every line, arc and spline on the canvas carries its layer identity and its
-                  millimetre coordinates. The same data feeds the stitch engine, the 3D assembly
-                  and every export. You enter a measurement once; SaraçCAD remembers it.
-                </p>
-                <p class="prose-p">
-                  The drawing tools feel familiar: line (<span class="prose-key">L</span>),
-                  polyline (<span class="prose-key">P</span>), rectangle
-                  (<span class="prose-key">R</span>), circle (<span class="prose-key">C</span>),
-                  arc (<span class="prose-key">A</span>), spline
-                  (<span class="prose-key">SPL</span>). Around them sit editing commands — fillet
-                  (<span class="prose-key">F</span>), offset
-                  (<span class="prose-key">O</span>), mirror
-                  (<span class="prose-key">MI</span>), trim
-                  (<span class="prose-key">TR</span>) — and numeric entry from the command line,
-                  with a live measurement beside the cursor. If a card is 85.6 × 54 mm, that is
-                  exactly what goes on the canvas; the zoom level never changes the measurement.
-                </p>
-                <p class="prose-p">
-                  The first run is a single flow too: add a reference template, draw the contour,
-                  define the stitching with <span class="prose-key">S</span>, check it in 3D and
-                  take the 1:1 PDF. The
-                  <a
-                    class="link-tan"
-                    href="https://www.saraccad.com/docs/en/getting-started/first-project/"
-                    >Your First Project</a
-                  >
-                  page walks this tour in five minutes. The less time the tool asks for, the more stays with the pattern — and saraç is already the word for the
-                  hand that knows leather best.
-                </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">02</span> / LAYERS</p>
-                <h2 class="prose-h2">The language of leather: layers</h2>
-                <p class="prose-p">
-                  Leatherwork already runs in layers: what you cut, where you stitch, where you
-                  glue, where you fold. SaraçCAD maps that language straight onto its layer
-                  system:
-                </p>
-                <ul class="prose-list">
-                  <li>
-                    <span>Cut Line</span>
-                    What scissors and laser actually cut.
-                  </li>
-                  <li>
-                    <span>Stitch</span>
-                    The hole rows the needle will follow.
-                  </li>
-                  <li>
-                    <span>Glue Zone</span>
-                    Mating surfaces before bonding.
-                  </li>
-                  <li>
-                    <span>Crease</span>
-                    The folding axis of a wallet body.
-                  </li>
-                  <li>
-                    <span>Laser Engrave</span>
-                    Text and artwork burned into the surface.
-                  </li>
-                  <li>
-                    <span>Reference</span>
-                    Cards, banknotes and dimension lines; never reaches the exports.
-                  </li>
-                </ul>
-                <p class="prose-p">
-                  My favourite detail is that the reference layer stays out of every export. You
-                  drop a credit-card template on the canvas and build your pattern against it;
-                  the card's outline never travels into the laser file. Leave a dimension on the
-                  cut layer and the laser will try to cut it; SaraçCAD bakes that separation into
-                  the structure.
-                </p>
-                <figure class="prose-fig">
-                  <img
-                    src="/assets/blog-saraccad-editor.jpg"
-                    alt="SaraçCAD 2D editor: the card-holder pattern drawing screen with a millimetre canvas, layer manager and stitch preview"
-                    loading="lazy"
-                  />
-                  <figcaption>FIGURE 01 — 2D PATTERN EDITOR</figcaption>
-                </figure>
-
-                <p class="prose-eyebrow"><span class="text-tan">03</span> / STITCH</p>
-                <h2 class="prose-h2">The holes are the signature</h2>
-                <p class="prose-p">
-                  In hand stitching the holes are the signature. Select a line, press
-                  <span class="prose-key">S</span>, and the engine turns it into holes, step by
-                  step. The default pitch is 3.85 mm, the hole width 1.2 mm; the tip is yours:
-                  round, diamond or French. On closed patterns corner optimisation aligns the
-                  holes with the corners and shares the remainder between the last two.
-                </p>
-                <p class="prose-p">
-                  The real point is this: change the pattern geometry and the stitch row
-                  recomputes itself. You think about the pattern, not the needle. Bag makers get
-                  two dedicated tools as well: Gusset Unroll (<span class="prose-key">GU</span>)
-                  turns an arc length into a gusset strip with bend notches; Match Stitch
-                  (<span class="prose-key">MD</span>) copies a reference line's length and hole
-                  count exactly onto a new line. Two parts arrive at the cut already matched.
-                  Stitch rows transfer between parts; rivets and magnetic snaps are placed the
-                  same way.
-                  </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">04</span> / ASSEMBLY</p>
-                <h2 class="prose-h2">Seeing it before the knife</h2>
-                <p class="prose-p">
-                  A pattern is two-dimensional; a product is not. The 3D Assembly tab extrudes
-                  every part at its own leather thickness — the base layer below, upper layers
-                  stacked by level — with procedural grain, thread colour and real holes. The
-                  exploded view separates the layers vertically; X-Ray inspects the seams. Render
-                  the scene as PNG — 2K on Pro, 4K on Pro Max.
-                </p>
-                <p class="prose-p">
-                  If a card slot is misaligned, if the handle ears aren't symmetric, you see it
-                  before the knife touches leather. The 3D assembly is not a flourish; it is the
-                  pattern's rehearsal.
-                </p>
-                <figure class="prose-fig">
-                  <img
-                    src="/assets/blog-saraccad-3d.jpg"
-                    alt="Card-holder pattern in the SaraçCAD 3D assembly view: leather-textured parts, stack order and a preview of the stitching thread"
-                    loading="lazy"
-                  />
-                  <figcaption>FIGURE 02 — 3D ASSEMBLY AND STITCH PREVIEW</figcaption>
-                </figure>
-
-                <p class="prose-eyebrow"><span class="text-tan">05</span> / PRODUCTION</p>
-                <h2 class="prose-h2">To the cutting table</h2>
-                <p class="prose-p">
-                  The export is the pattern's exam. From a single project SaraçCAD opens four
-                  doors:
-                </p>
-                <ul class="prose-list">
-                  <li>
-                    <span>1:1 PDF</span>
-                    True-scale, multi-page printing; pages join with a 20 mm overlap and a scale
-                    ruler on every page.
-                  </li>
-                  <li>
-                    <span>Laser DXF</span>
-                    A millimetre-unit cut file ($INSUNITS = 4) with a 50 × 50 mm calibration
-                    square.
-                  </li>
-                  <li>
-                    <span>3D-Printer STL</span>
-                    Template parts in millimetres with the base at z = 0.
-                  </li>
-                  <li>
-                    <span>.sarac</span>
-                    The pattern, stitches, 3D settings and the assembly guide in one file.
-                  </li>
-                </ul>
-                <p class="prose-p">
-                  On top of these comes the assembly guide: 1:1 part views on A4 pages, step
-                  badges and an auto-filled bill of materials. When printing the PDF, keep the
-                  scale at 100 percent; if the scale drifts, the holes misalign. The DXF's
-                  calibration square is the last check before cutting.
-                </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">06</span> / WHO</p>
-                <h2 class="prose-h2">Who is it for?</h2>
-                <p class="prose-p">
-                  A wallet maker takes the card template from the asset library and offsets a
-                  stitch margin. A bag designer mirrors multi-part blocks into symmetry and
-                  transfers holes to the layers below. A laser shop takes only the Cut Line layer
-                  to DXF. A 3D-printing user turns the pattern into an STL template. An instructor
- shares the cloud project and publishes the guide with its BOM.
-                </p>
-                <p class="prose-eyebrow"><span class="text-tan">07</span> / AGENTS</p>
-                <h2 class="prose-h2">A footnote: an open bench for agents</h2>
-                <p class="prose-p">
-                  One layer at the very bottom is worth a note: SaraçCAD is also an MCP server.
-                  AI clients — Claude Desktop, Claude Code, Cursor, OpenCode — connect to the
-                  same tools with a Pro Max subscription; they read your cloud projects, generate
-                  patterns from measurements and create drafts with your approval. An assistant
-                  that speaks the bench's own language: you give the measurements, it turns the
-                  pencil, and the signature is still yours.
-                </p>
-                <p class="prose-p">
-                  I wrote SaraçCAD for a need at my own bench; today it stands open to anyone at
-                  the other end of that bench. That craft and technology belong in the same room I
-                  already knew — SaraçCAD simply turned the ruler between them into code.
-                </p>
-                <p class="prose-p">
-                  Try the application at
-                  <a class="link-tan" href="https://saraccad.com">saraccad.com</a>. The
-                  <a
-                    class="link-tan"
-                    href="https://www.saraccad.com/docs/en/getting-started/what-is-saraccad/"
-                    >What Is SaraçCAD?</a
-                  >
-                  guide and the
-                  <a
-                    class="link-tan"
-                    href="https://www.saraccad.com/docs/en/stitching/parametric-stitch/"
-                    >Parametric Stitch</a
-                  >
-                  page are enough to get started; the details of the
-                  <a class="link-tan" href="https://www.saraccad.com/docs/en/export/pdf-1to1/"
-                    >1:1 PDF export</a
-                  >
-                  are in the docs as well, and video walkthroughs live on the
-                  <a class="link-tan" href="https://www.youtube.com/@SaracCAD">SaraçCAD YouTube
-                  channel</a>. This note is a first: other notes will gather under
-                  <a class="link-tan" href="/blog/">/blog/</a>.
-                </p>
-              </div>
             </div>
           </div>
         </div>
@@ -658,15 +404,15 @@
         class="mx-auto flex max-w-content flex-col gap-4 px-5 font-mono text-[10px] uppercase tracking-[0.14em] text-bone/35 sm:flex-row sm:items-center sm:justify-between sm:px-8"
       >
         <p>
-          <span data-i18n-content="tr">© 2026 Ömer Faruk Özdemir. Tüm hakları saklıdır.</span
-          ><span data-i18n-content="en" hidden>© 2026 Ömer Faruk Özdemir. All rights reserved.</span>
+          <span>© 2026 Ömer Faruk Özdemir. Tüm hakları saklıdır.</span
+          >
         </p>
         <div class="flex items-center gap-8">
           <span class="text-tan/70">CRAFT × CODE</span>
           <a href="/blog/" class="transition-colors hover:text-tan">Blog</a>
           <a href="#ust" class="transition-colors hover:text-tan"
-            ><span data-i18n-content="tr">Yukarı dön ↑</span
-            ><span data-i18n-content="en" hidden>Back to top ↑</span></a
+            ><span>Yukarı dön ↑</span
+            ></a
           >
         </div>
       </div>

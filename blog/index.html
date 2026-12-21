@@ -3,14 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title data-i18n-title-tr="Blog — Ömer Faruk Özdemir" data-i18n-title-en="Blog — Ömer Faruk Özdemir"
-      >Blog — Ömer Faruk Özdemir</title
-    >
+    <title>Blog — Ömer Faruk Özdemir</title>
     <meta
       name="description"
       content="Ömer Faruk Özdemir'in üretim, araçlar ve zanaat üzerine notları: SaraçCAD, deri işçiliği ve tezgâhın diğer ucundaki teknoloji."
-      data-i18n-desc-tr="Ömer Faruk Özdemir'in üretim, araçlar ve zanaat üzerine notları: SaraçCAD, deri işçiliği ve tezgâhın diğer ucundaki teknoloji."
-      data-i18n-desc-en="Notes by Ömer Faruk Özdemir on production, tools and craft: SaraçCAD, leatherwork, and the technology at the other end of the bench."
     />
     <meta name="theme-color" content="#0A0908" />
     <meta property="og:title" content="Blog — Ömer Faruk Özdemir" />
@@ -28,6 +24,7 @@
     <link rel="canonical" href="https://farukozdemir.com/blog/" />
     <link rel="alternate" hreflang="tr" href="https://farukozdemir.com/blog/" />
     <link rel="alternate" hreflang="en" href="https://farukozdemir.com/blog/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://farukozdemir.com/blog/" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -72,7 +69,7 @@
       href="#ust"
       class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:bg-tan focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink"
     >
-      <span data-i18n-content="tr">İçeriğe geç</span><span data-i18n-content="en" hidden>Skip to content</span>
+      <span>İçeriğe geç</span>
     </a>
 
     <!-- Header -->
@@ -87,43 +84,46 @@
 
         <nav class="hidden items-center gap-8 md:flex" aria-label="Ana menü / Main menu">
           <a href="/#hakkinda" class="nav-link"
-            ><span data-i18n-content="tr">Hakkımda</span><span data-i18n-content="en" hidden>About</span></a
+            ><span>Hakkımda</span></a
           >
           <a href="/#projeler" class="nav-link"
-            ><span data-i18n-content="tr">Projeler</span><span data-i18n-content="en" hidden>Projects</span></a
+            ><span>Projeler</span></a
           >
           <a href="/blog/" class="nav-link">Blog</a>
           <a href="/#iletisim" class="nav-link"
-            ><span data-i18n-content="tr">İletişim</span><span data-i18n-content="en" hidden>Contact</span></a
+            ><span>İletişim</span></a
           >
         </nav>
 
         <div class="flex items-center gap-4">
           <div
             id="lang-toggle"
-            class="flex border border-line font-mono text-[10px] tracking-[0.18em]"
+            class="lang-toggle flex border border-line font-mono text-[10px] tracking-[0.18em]"
             role="group"
-            aria-label="Dil seçimi / Language selection"
+            aria-label="Dil seçimi"
             data-active="tr"
           >
-            <button
-              type="button"
+            <a
+              href="/blog/"
               class="lang-btn border-r border-line px-3 py-2.5"
               data-lang="tr"
-              aria-pressed="true"
+              hreflang="tr" aria-current="page"
+              >TR</a
             >
-              TR
-            </button>
-            <button type="button" class="lang-btn px-3 py-2.5" data-lang="en" aria-pressed="false">
-              EN
-            </button>
+            <a
+              href="/blog/en/"
+              class="lang-btn px-3 py-2.5"
+              data-lang="en"
+              hreflang="en"
+              >EN</a
+            >
           </div>
 
           <a
             href="/#iletisim"
             class="hidden border border-line px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-bone/70 transition-colors hover:border-tan hover:text-tan lg:inline-block"
           >
-            <span data-i18n-content="tr">Konuşalım</span><span data-i18n-content="en" hidden>Let's talk</span>
+            <span>Konuşalım</span>
           </a>
         </div>
       </div>
@@ -133,7 +133,7 @@
       <!-- Listing hero -->
       <section class="border-b border-line pb-16 pt-32 sm:pb-24 sm:pt-40">
         <div class="mx-auto max-w-content px-5 sm:px-8">
-          <div data-i18n-content="tr">
+          <div>
             <p class="mono-label flex items-center gap-3">
               <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
               KAYITLAR — 2026
@@ -145,20 +145,6 @@
             </h1>
             <p class="mt-8 max-w-xl text-[15px] leading-[1.85] text-bone/55">
               Üretim, araçlar ve aralarındaki cetvel üzerine kayıtlar.
-            </p>
-          </div>
-          <div data-i18n-content="en" hidden>
-            <p class="mono-label flex items-center gap-3">
-              <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
-              NOTES — 2026
-            </p>
-            <h1
-              class="mt-8 font-serif text-[clamp(2.75rem,7vw,6rem)] leading-[0.95] tracking-[-0.035em]"
-            >
-              Notes from the bench.
-            </h1>
-            <p class="mt-8 max-w-xl text-[15px] leading-[1.85] text-bone/55">
-              Notes on production, tools, and the ruler between them.
             </p>
           </div>
         </div>
@@ -186,7 +172,7 @@
                   <span aria-hidden="true">—</span>
                   <time datetime="2026-12-14">14.12.2026</time>
                 </p>
-                <div data-i18n-content="tr">
+                <div>
                   <h2 class="mt-4 font-serif text-2xl leading-tight tracking-[-0.02em] sm:text-3xl">
                     Passport Holder Free PDF
                   </h2>
@@ -195,19 +181,10 @@
                     ve kendi ölçülerinizle düzenleyin. 1:1 SVG dosyası da yanında.
                   </p>
                 </div>
-                <div data-i18n-content="en" hidden>
-                  <h2 class="mt-4 font-serif text-2xl leading-tight tracking-[-0.02em] sm:text-3xl">
-                    Passport Holder Free PDF
-                  </h2>
-                  <p class="mt-4 max-w-xl text-[14px] leading-[1.85] text-bone/55">
-                    The passport holder pattern I drew in SaraçCAD is free: open the project, copy
-                    it and edit it to your own measurements. The 1:1 SVG file comes with it.
-                  </p>
-                </div>
                 <span
                   class="mt-6 inline-flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-tan"
                 >
-                  <span data-i18n-content="tr">Oku</span><span data-i18n-content="en" hidden>Read</span>
+                  <span>Oku</span>
                   <span aria-hidden="true">→</span>
                 </span>
               </div>
@@ -230,7 +207,7 @@
                   <span aria-hidden="true">—</span>
                   <time datetime="2026-12-10">10.12.2026</time>
                 </p>
-                <div data-i18n-content="tr">
+                <div>
                   <h2 class="mt-4 font-serif text-2xl leading-tight tracking-[-0.02em] sm:text-3xl">
                     Hamveri.io (1): Zahmetsiz ESP32 cihaz kurulumu, canlı telemetri, kurallar
                     ve bildirimler
@@ -241,21 +218,10 @@
                     omurgası.
                   </p>
                 </div>
-                <div data-i18n-content="en" hidden>
-                  <h2 class="mt-4 font-serif text-2xl leading-tight tracking-[-0.02em] sm:text-3xl">
-                    Hamveri.io (1): Zero-friction ESP32 onboarding, live telemetry, rules, and push
-                    alerts
-                  </h2>
-                  <p class="mt-4 max-w-xl text-[14px] leading-[1.85] text-bone/55">
-                    First in the series: an IoT backbone that connects an ESP32 in minutes, accepts
-                    schema-less JSON telemetry, and carries threshold breaches to Telegram, Slack and
-                    mobile push.
-                  </p>
-                </div>
                 <span
                   class="mt-6 inline-flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-tan"
                 >
-                  <span data-i18n-content="tr">Oku</span><span data-i18n-content="en" hidden>Read</span>
+                  <span>Oku</span>
                   <span aria-hidden="true">→</span>
                 </span>
               </div>
@@ -278,7 +244,7 @@
                   <span aria-hidden="true">—</span>
                   <time datetime="2026-11-30">30.11.2026</time>
                 </p>
-                <div data-i18n-content="tr">
+                <div>
                   <h2 class="mt-4 font-serif text-2xl leading-tight tracking-[-0.02em] sm:text-3xl">
                     Ajanlar tezgâhta: SaraçCAD ve MCP
                   </h2>
@@ -287,19 +253,10 @@
                     sıfırdan parametrik taslak ve mevcut kalıbı klonlayarak özelleştirme.
                   </p>
                 </div>
-                <div data-i18n-content="en" hidden>
-                  <h2 class="mt-4 font-serif text-2xl leading-tight tracking-[-0.02em] sm:text-3xl">
-                    Agents at the bench: SaraçCAD and MCP
-                  </h2>
-                  <p class="mt-4 max-w-xl text-[14px] leading-[1.85] text-bone/55">
-                    The MCP server gives AI agents the ability to design leather patterns: a
-                    parametric draft from scratch and customization by cloning an existing pattern.
-                  </p>
-                </div>
                 <span
                   class="mt-6 inline-flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-tan"
                 >
-                  <span data-i18n-content="tr">Oku</span><span data-i18n-content="en" hidden>Read</span>
+                  <span>Oku</span>
                   <span aria-hidden="true">→</span>
                 </span>
               </div>
@@ -318,11 +275,11 @@
               </div>
               <div class="sm:col-span-8">
                 <p class="mono-label">
-                  <span class="text-tan">01 · SARACAD</span>
+                  <span class="text-tan">01 · SARAÇCAD</span>
                   <span aria-hidden="true">—</span>
                   <time datetime="2026-11-30">30.11.2026</time>
                 </p>
-                <div data-i18n-content="tr">
+                <div>
                   <h2 class="mt-4 font-serif text-2xl leading-tight tracking-[-0.02em] sm:text-3xl">
                     SaraçCAD: Deri kalıbının CAD'i
                   </h2>
@@ -332,20 +289,10 @@
                     çalıştığını anlattım.
                   </p>
                 </div>
-                <div data-i18n-content="en" hidden>
-                  <h2 class="mt-4 font-serif text-2xl leading-tight tracking-[-0.02em] sm:text-3xl">
-                    SaraçCAD: A CAD for leather patterns
-                  </h2>
-                  <p class="mt-4 max-w-xl text-[14px] leading-[1.85] text-bone/55">
-                    A browser-based CAD that draws leather patterns in millimetre precision,
-                    turns the same geometry into stitch holes and carries it to 1:1 production.
-                    Why I wrote it, and how it works.
-                  </p>
-                </div>
                 <span
                   class="mt-6 inline-flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-tan"
                 >
-                  <span data-i18n-content="tr">Oku</span><span data-i18n-content="en" hidden>Read</span>
+                  <span>Oku</span>
                   <span aria-hidden="true">→</span>
                 </span>
               </div>
@@ -361,15 +308,15 @@
         class="mx-auto flex max-w-content flex-col gap-4 px-5 font-mono text-[10px] uppercase tracking-[0.14em] text-bone/35 sm:flex-row sm:items-center sm:justify-between sm:px-8"
       >
         <p>
-          <span data-i18n-content="tr">© 2026 Ömer Faruk Özdemir. Tüm hakları saklıdır.</span
-          ><span data-i18n-content="en" hidden>© 2026 Ömer Faruk Özdemir. All rights reserved.</span>
+          <span>© 2026 Ömer Faruk Özdemir. Tüm hakları saklıdır.</span
+          >
         </p>
         <div class="flex items-center gap-8">
           <span class="text-tan/70">CRAFT × CODE</span>
           <a href="/blog/" class="transition-colors hover:text-tan">Blog</a>
           <a href="#ust" class="transition-colors hover:text-tan"
-            ><span data-i18n-content="tr">Yukarı dön ↑</span
-            ><span data-i18n-content="en" hidden>Back to top ↑</span></a
+            ><span>Yukarı dön ↑</span
+            ></a
           >
         </div>
       </div>

@@ -3,16 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title
-      data-i18n-title-tr="Ajanlar tezgâhta: SaraçCAD ve MCP — Ömer Faruk Özdemir"
-      data-i18n-title-en="Agents at the bench: SaraçCAD and MCP — Ömer Faruk Özdemir"
-      >Ajanlar tezgâhta: SaraçCAD ve MCP — Ömer Faruk Özdemir</title
-    >
+    <title>Ajanlar tezgâhta: SaraçCAD ve MCP — Ömer Faruk Özdemir</title>
     <meta
       name="description"
       content="SaraçCAD'in MCP sunucusu yapay zekâ ajanlarına deri kalıbı tasarlama yeteneği veriyor: ölçüyle sıfırdan parametrik kalıp, mevcut kalıbı klonlayarak özelleştirme ve onaylı taslak akışı."
-      data-i18n-desc-tr="SaraçCAD'in MCP sunucusu yapay zekâ ajanlarına deri kalıbı tasarlama yeteneği veriyor: ölçüyle sıfırdan parametrik kalıp, mevcut kalıbı klonlayarak özelleştirme ve onaylı taslak akışı."
-      data-i18n-desc-en="SaraçCAD's MCP server gives AI agents the ability to design leather patterns: parametric patterns from scratch, customization by cloning an existing pattern, and an approval-first workflow."
     />
     <meta name="theme-color" content="#0A0908" />
     <meta property="og:title" content="Ajanlar tezgâhta: SaraçCAD ve MCP — Ömer Faruk Özdemir" />
@@ -31,6 +25,7 @@
     <link rel="canonical" href="https://farukozdemir.com/blog/mcp-ile-kalip-tasarimi/" />
     <link rel="alternate" hreflang="tr" href="https://farukozdemir.com/blog/mcp-ile-kalip-tasarimi/" />
     <link rel="alternate" hreflang="en" href="https://farukozdemir.com/blog/en/mcp-ile-kalip-tasarimi/" />
+    <link rel="alternate" hreflang="x-default" href="https://farukozdemir.com/blog/mcp-ile-kalip-tasarimi/" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -75,7 +70,7 @@
       href="#ust"
       class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:bg-tan focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink"
     >
-      <span data-i18n-content="tr">İçeriğe geç</span><span data-i18n-content="en" hidden>Skip to content</span>
+      <span>İçeriğe geç</span>
     </a>
 
     <!-- Header -->
@@ -90,43 +85,46 @@
 
         <nav class="hidden items-center gap-8 md:flex" aria-label="Ana menü / Main menu">
           <a href="/#hakkinda" class="nav-link"
-            ><span data-i18n-content="tr">Hakkımda</span><span data-i18n-content="en" hidden>About</span></a
+            ><span>Hakkımda</span></a
           >
           <a href="/#projeler" class="nav-link"
-            ><span data-i18n-content="tr">Projeler</span><span data-i18n-content="en" hidden>Projects</span></a
+            ><span>Projeler</span></a
           >
           <a href="/blog/" class="nav-link">Blog</a>
           <a href="/#iletisim" class="nav-link"
-            ><span data-i18n-content="tr">İletişim</span><span data-i18n-content="en" hidden>Contact</span></a
+            ><span>İletişim</span></a
           >
         </nav>
 
         <div class="flex items-center gap-4">
           <div
             id="lang-toggle"
-            class="flex border border-line font-mono text-[10px] tracking-[0.18em]"
+            class="lang-toggle flex border border-line font-mono text-[10px] tracking-[0.18em]"
             role="group"
-            aria-label="Dil seçimi / Language selection"
+            aria-label="Dil seçimi"
             data-active="tr"
           >
-            <button
-              type="button"
+            <a
+              href="/blog/mcp-ile-kalip-tasarimi/"
               class="lang-btn border-r border-line px-3 py-2.5"
               data-lang="tr"
-              aria-pressed="true"
+              hreflang="tr" aria-current="page"
+              >TR</a
             >
-              TR
-            </button>
-            <button type="button" class="lang-btn px-3 py-2.5" data-lang="en" aria-pressed="false">
-              EN
-            </button>
+            <a
+              href="/blog/en/mcp-ile-kalip-tasarimi/"
+              class="lang-btn px-3 py-2.5"
+              data-lang="en"
+              hreflang="en"
+              >EN</a
+            >
           </div>
 
           <a
             href="/#iletisim"
             class="hidden border border-line px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-bone/70 transition-colors hover:border-tan hover:text-tan lg:inline-block"
           >
-            <span data-i18n-content="tr">Konuşalım</span><span data-i18n-content="en" hidden>Let's talk</span>
+            <span>Konuşalım</span>
           </a>
         </div>
       </div>
@@ -137,7 +135,7 @@
         <!-- Post hero -->
         <header class="border-b border-line pb-14 pt-32 sm:pt-40">
           <div class="mx-auto max-w-content px-5 sm:px-8">
-            <div data-i18n-content="tr">
+            <div>
               <p class="mono-label flex items-center gap-3">
                 <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
                 <span>NOTLAR — 02 / MCP</span>
@@ -156,25 +154,6 @@
                 özelleştirebiliyor — ama son söz yine sizde.
               </p>
             </div>
-            <div data-i18n-content="en" hidden>
-              <p class="mono-label flex items-center gap-3">
-                <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
-                <span>NOTES — 02 / MCP</span>
-                <span aria-hidden="true">—</span>
-                <time datetime="2026-11-30">30.11.2026</time>
-              </p>
-              <h1
-                class="mt-8 font-serif text-[clamp(2.6rem,6.5vw,5.5rem)] leading-[0.95] tracking-[-0.035em]"
-              >
-                Agents at the bench: SaraçCAD and MCP
-              </h1>
-              <p class="mt-8 max-w-2xl text-[15px] leading-[1.85] text-bone/55">
-                If changing one measurement means redrawing half the pattern, repetition is the
-                most expensive thing at the bench. SaraçCAD's MCP server opens the same parametric
-                tools to AI agents: they can build a pattern from scratch or clone and customize an
-                existing one — with the final word still yours.
-              </p>
-            </div>
           </div>
         </header>
 
@@ -182,8 +161,7 @@
         <div class="mx-auto max-w-content px-5 py-14 sm:px-8 sm:py-20">
           <div class="grid grid-cols-1 sm:grid-cols-12">
             <div class="sm:col-span-6 sm:col-start-4">
-              <!-- Turkish -->
-              <div data-i18n-content="tr">
+              <div>
                 <p class="prose-p">
                   Deri işinde asıl iş çizmek değil, değiştirmektir. Bir cüzdanın kart gözünü
                   genişletmek, dikiş sayısını yeniden hesaplamak, aynı gövdenin üç ayrı varyantını
@@ -386,216 +364,6 @@
                 </p>
               </div>
 
-              <!-- English -->
-              <div data-i18n-content="en" hidden>
-                <p class="prose-p">
-                  In leatherwork the real work is not drawing but changing. Widen a wallet's card
-                  slot, recompute the stitch count, produce three variants of the same body — and
-                  you redraw the same lines and re-enter the same measurements every time.
-                  Repetition is the quietest cost in craft.
-                </p>
-                <p class="prose-p">
-                  That is why I wrote SaraçCAD parametric from the start: line, layer and
-                  measurement live in one model; stitches and exports are derived from it. The MCP
-                  server takes that model one step further. The agent is not a hand that uses the
-                  canvas for you; it is a counterpart that can call the same parametric tools.
-                </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">01</span> / BRIDGE</p>
-                <h2 class="prose-h2">What MCP actually does</h2>
-                <p class="prose-p">
-                  MCP (Model Context Protocol) is a bridge that lets AI clients connect to an
-                  application's tools in a standard language. On the SaraçCAD side that bridge is a
-                  server: Claude Desktop, Claude Code, Cursor and OpenCode connect to the same
-                  tools with a Pro Max subscription.
-                </p>
-                <p class="prose-p">
-                  Setup starts inside the application. In the Account menu → MCP / API you create a
-                  key; it begins with <code class="prose-code">scad_live_</code> and the raw key is
-                  shown only once. The server stores only its SHA-256 hash and the first fourteen
-                  characters as a prefix. You can hold at most five active keys, and the server
-                  accepts up to sixty requests a minute. The full setup is on the
-                  <a class="link-tan" href="https://www.saraccad.com/docs/en/cloud/mcp/"
-                    >MCP Integration</a
-                  >
-                  page.
-                </p>
-                <p class="prose-p">
-                  That is what the protocol means: one server, different clients. The same tool set
-                  and the same security rules; the pattern stays in your account.
-                </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">02</span> / TOOLS</p>
-                <h2 class="prose-h2">The tools in the agent's hands</h2>
-                <p class="prose-p">
-                  There is no separate magic in the agent's hands; it gets programmatic
-                  counterparts of the tools you use on the canvas. Reading first:
-                  <code class="prose-code">list_projects</code>,
-                  <code class="prose-code">get_project</code>,
-                  <code class="prose-code">get_project_summary</code>. Then creation:
-                  <code class="prose-code">create_wallet_pattern</code>,
-                  <code class="prose-code">create_bag_pattern</code>,
-                  <code class="prose-code">build_custom_pattern</code>. Then customization:
-                  <code class="prose-code">clone_and_modify_project</code> and
-                  <code class="prose-code">update_project</code>. For review there is
-                  <code class="prose-code">validate_project</code> and
-                  <code class="prose-code">render_preview</code>; for settings,
-                  <code class="prose-code">set_project_settings</code>.
-                </p>
-                <p class="prose-p">
-                  Before it starts a pattern,
-                  <code class="prose-code">get_leathercraft_standards</code> is called: the
-                  leather-thickness matrix and the workshop's six rules are read first. The agent
-                  listens to the language of leather before it touches a measurement.
-                </p>
-                <p class="prose-p">
-                  When it opens a project, it reads the summary first: how many parts, which layers
-                  are in use, what the stitch settings are. It treats your pattern not as a
-                  stranger's file but as one it has read.
-                </p>
-                <blockquote class="prose-quote">
-                  An agent is a fast apprentice: you give the measurement, it turns the pencil.
-                </blockquote>
-
-                <p class="prose-eyebrow"><span class="text-tan">03</span> / FROM SCRATCH</p>
-                <h2 class="prose-h2">From scratch: speaking in measurements</h2>
-                <p class="prose-p">
-                  The most visible benefit is building a new pattern from nothing. The agent
-                  produces a first parametric draft with
-                  <code class="prose-code">create_wallet_pattern</code> or
-                  <code class="prose-code">create_bag_pattern</code>;
-                  <code class="prose-code">build_custom_pattern</code> is there for a freer brief.
-                  You give the measurements and constraints: how many card slots, how much stitch
-                  margin, which leather thickness, which hole tip.
-                </p>
-                <p class="prose-p">
-                  Suppose you want a card holder in a thin leather. The agent reads the thickness
-                  matrix and builds the layers and stitch margin around it; you only say how many
-                  slots you want and which hole tip you prefer. The measurement is yours, the
-                  geometry is its.
-                </p>
-                <p class="prose-p">
-                  The point is not that the agent decides for you. Seeing the first draft
-                  immediately lets you make the real decision earlier. Because the pattern's
-                  layers, stitch holes and 1:1 output are born from the same model, trying is
-                  cheap; a wrong measurement stays a draft on screen, not cut leather.
-                </p>
-                <p class="prose-p">
-                  If you don't like the variant, you change the measurement and the stitch row
-                  recomputes itself. You argue about the idea, not the pattern.
-                </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">04</span> / EXISTING PATTERN</p>
-                <h2 class="prose-h2">Customizing an existing pattern: the real strength</h2>
-                <p class="prose-p">
-                  To me the strongest use of MCP is not drawing from scratch but customizing a
-                  pattern that already exists. The agent cannot modify a project directly; it first
-                  takes a copy with
-                  <code class="prose-code">clone_and_modify_project</code>, then works on that copy
-                  with <code class="prose-code">update_project</code>. That may sound like a
-                  restriction, but it is the healthiest flow: your original stays where it is, and
-                  the variant is born as a separate project.
-                </p>
-                <p class="prose-p">
-                  Suppose you want to turn a three-slot card holder into a four-slot one. The agent
-                  clones it, updates the slot spacing and stitch line to the new measurement,
-                  checks the result with <code class="prose-code">validate_project</code> and
-                  renders a preview with <code class="prose-code">render_preview</code>. You look;
-                  if you don't like it, you give a new measurement and it recomputes.
-                </p>
-                <p class="prose-p">
-                  Same body, different slot count. Same bag, different gusset. Same belt, different
-                  tip. A pattern family grows this way: instead of returning to the bench for every
-                  variant, you let a copy of the pattern in your hand do the talking.
-                </p>
-                <p class="prose-p">
-                  This flow is especially useful in a workshop that produces the same pattern at
-                  different measurements for different customers: instead of drawing from scratch
-                  for every order, you start from a copy of an approved pattern. The original stays
-                  put; the new measurement becomes a new project. Every attempt leaves a clean
-                  trace in the archive, and the original is always there to return to.
-                </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">05</span> / THE LOOP</p>
-                <h2 class="prose-h2">Preview, approval, signature</h2>
-                <p class="prose-p">
-                  What the agent produces is a proposal. The image from
-                  <code class="prose-code">render_preview</code> is like a rehearsal in 3D
-                  assembly: the place to look before cutting. Stitch alignment, seam allowance,
-                  layer order — all pass review. You write the draft you like into the project; the
-                  one you don't gets another round.
-                </p>
-                <p class="prose-p">
-                  The final word stays in your hand. The agent holds the pencil, not the signature.
-                  You still check a pattern's 1:1 output, laser file or assembly guide; MCP does
-                  not remove that check, it only raises the number of attempts.
-                </p>
-                <p class="prose-p">
-                  <code class="prose-code">validate_project</code> is a structural check;
-                  <code class="prose-code">render_preview</code> is a check by eye. One does not
-                  replace the other: one looks at the file's consistency, the other at how the
-                  product looks.
-                </p>
-                <figure class="prose-fig">
-                  <img
-                    src="/assets/blog-saraccad-editor.jpg"
-                    alt="SaraçCAD 2D editor: the card-holder pattern with its layer manager, millimetre canvas and stitch preview"
-                    loading="lazy"
-                  />
-                  <figcaption>FIGURE 01 — 2D PATTERN AND LAYERS</figcaption>
-                </figure>
-
-                <p class="prose-eyebrow"><span class="text-tan">06</span> / LIMITS</p>
-                <h2 class="prose-h2">What it is not</h2>
-                <p class="prose-p">
-                  MCP is not magic. It requires a
-                  <a
-                    class="link-tan"
-                    href="https://www.saraccad.com/docs/en/cloud/pricing-and-plans/"
-                    >Pro Max subscription</a
-                  >; free and standard Pro accounts get a 403 on MCP requests. The agent works only
-                  with the projects in your own account and cannot touch anyone else's. And most
-                  importantly: you still know the measurement, the proportion, and how leather
-                  behaves.
-                </p>
-                <p class="prose-p">
-                  So it is better to think of the tool as a fast apprentice rather than a stand-in.
-                  An apprentice turns the pencil well; the master knows which leather will fold and
-                  which stitch will become the product's signature.
-                </p>
-                <p class="prose-p">
-                  You still take the last look before a pattern goes to production; MCP's job is to
-                  leave more material for that look.
-                </p>
-
-                <p class="prose-p">
-                  I wrote SaraçCAD to reduce repetition at my own bench. MCP opens that bench to an
-                  agent as well: a counterpart that can build a pattern from scratch, clone and
-                  customize an existing one, and ask for approval at every step. I already knew
-                  craft and technology belong in the same room; this time I handed the ruler
-                  between them to an agent — not the pencil.
-                </p>
-                <p class="prose-p">
-                  Designing your own pattern from scratch and adapting an existing one to a new
-                  measurement both stay in the same model. The agent only takes on the repetition
-                  between the two ends; the decision, the measurement and the signature remain
-                  yours.
-                </p>
-                <p class="prose-p">
-                  Setup and security rules are on the
-                  <a class="link-tan" href="https://www.saraccad.com/docs/en/cloud/mcp/"
-                    >MCP Integration</a
-                  >
-                  page; the general flow is in
-                  <a
-                    class="link-tan"
-                    href="https://www.saraccad.com/docs/en/getting-started/what-is-saraccad/"
-                    >What Is SaraçCAD?</a
-                  >
-                  and the <a class="link-tan" href="/blog/en/saraccad-nedir/">first note</a>. Other
-                  notes gather under <a class="link-tan" href="/blog/en/">the blog</a>.
-                </p>
-              </div>
             </div>
           </div>
         </div>
@@ -608,15 +376,15 @@
         class="mx-auto flex max-w-content flex-col gap-4 px-5 font-mono text-[10px] uppercase tracking-[0.14em] text-bone/35 sm:flex-row sm:items-center sm:justify-between sm:px-8"
       >
         <p>
-          <span data-i18n-content="tr">© 2026 Ömer Faruk Özdemir. Tüm hakları saklıdır.</span
-          ><span data-i18n-content="en" hidden>© 2026 Ömer Faruk Özdemir. All rights reserved.</span>
+          <span>© 2026 Ömer Faruk Özdemir. Tüm hakları saklıdır.</span
+          >
         </p>
         <div class="flex items-center gap-8">
           <span class="text-tan/70">CRAFT × CODE</span>
           <a href="/blog/" class="transition-colors hover:text-tan">Blog</a>
           <a href="#ust" class="transition-colors hover:text-tan"
-            ><span data-i18n-content="tr">Yukarı dön ↑</span
-            ><span data-i18n-content="en" hidden>Back to top ↑</span></a
+            ><span>Yukarı dön ↑</span
+            ></a
           >
         </div>
       </div>

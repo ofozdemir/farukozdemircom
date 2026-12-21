@@ -3,16 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title
-      data-i18n-title-tr="Ajanlar tezgâhta: SaraçCAD ve MCP — Ömer Faruk Özdemir"
-      data-i18n-title-en="Agents at the bench: SaraçCAD and MCP — Ömer Faruk Özdemir"
-      >Agents at the bench: SaraçCAD and MCP — Ömer Faruk Özdemir</title
-    >
+    <title>Agents at the bench: SaraçCAD and MCP — Ömer Faruk Özdemir</title>
     <meta
       name="description"
       content="SaraçCAD's MCP server gives AI agents the ability to design leather patterns: parametric patterns from scratch, customization by cloning an existing pattern, and an approval-first workflow."
-      data-i18n-desc-tr="SaraçCAD'in MCP sunucusu yapay zekâ ajanlarına deri kalıbı tasarlama yeteneği veriyor: ölçüyle sıfırdan parametrik kalıp, mevcut kalıbı klonlayarak özelleştirme ve onaylı taslak akışı."
-      data-i18n-desc-en="SaraçCAD's MCP server gives AI agents the ability to design leather patterns: parametric patterns from scratch, customization by cloning an existing pattern, and an approval-first workflow."
     />
     <meta name="theme-color" content="#0A0908" />
     <meta property="og:title" content="Agents at the bench: SaraçCAD and MCP — Ömer Faruk Özdemir" />
@@ -31,6 +25,7 @@
     <link rel="canonical" href="https://farukozdemir.com/blog/en/mcp-ile-kalip-tasarimi/" />
     <link rel="alternate" hreflang="tr" href="https://farukozdemir.com/blog/mcp-ile-kalip-tasarimi/" />
     <link rel="alternate" hreflang="en" href="https://farukozdemir.com/blog/en/mcp-ile-kalip-tasarimi/" />
+    <link rel="alternate" hreflang="x-default" href="https://farukozdemir.com/blog/mcp-ile-kalip-tasarimi/" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -75,8 +70,7 @@
       href="#ust"
       class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[10000] focus:bg-tan focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-ink"
     >
-      <span data-i18n-content="tr" hidden>İçeriğe geç</span
-      ><span data-i18n-content="en">Skip to content</span>
+      <span>Skip to content</span>
     </a>
 
     <!-- Header -->
@@ -91,47 +85,46 @@
 
         <nav class="hidden items-center gap-8 md:flex" aria-label="Main menu / Ana menü">
           <a href="/#hakkinda" class="nav-link"
-            ><span data-i18n-content="tr" hidden>Hakkımda</span
-            ><span data-i18n-content="en">About</span></a
+            ><span>About</span></a
           >
           <a href="/#projeler" class="nav-link"
-            ><span data-i18n-content="tr" hidden>Projeler</span
-            ><span data-i18n-content="en">Projects</span></a
+            ><span>Projects</span></a
           >
           <a href="/blog/en/" class="nav-link">Blog</a>
           <a href="/#iletisim" class="nav-link"
-            ><span data-i18n-content="tr" hidden>İletişim</span
-            ><span data-i18n-content="en">Contact</span></a
+            ><span>Contact</span></a
           >
         </nav>
 
         <div class="flex items-center gap-4">
           <div
             id="lang-toggle"
-            class="flex border border-line font-mono text-[10px] tracking-[0.18em]"
+            class="lang-toggle flex border border-line font-mono text-[10px] tracking-[0.18em]"
             role="group"
-            aria-label="Language selection / Dil seçimi"
+            aria-label="Language selection"
             data-active="en"
           >
-            <button
-              type="button"
+            <a
+              href="/blog/mcp-ile-kalip-tasarimi/"
               class="lang-btn border-r border-line px-3 py-2.5"
               data-lang="tr"
-              aria-pressed="false"
+              hreflang="tr"
+              >TR</a
             >
-              TR
-            </button>
-            <button type="button" class="lang-btn px-3 py-2.5" data-lang="en" aria-pressed="true">
-              EN
-            </button>
+            <a
+              href="/blog/en/mcp-ile-kalip-tasarimi/"
+              class="lang-btn px-3 py-2.5"
+              data-lang="en"
+              hreflang="en" aria-current="page"
+              >EN</a
+            >
           </div>
 
           <a
             href="/#iletisim"
             class="hidden border border-line px-4 py-2.5 font-mono text-[10px] uppercase tracking-[0.16em] text-bone/70 transition-colors hover:border-tan hover:text-tan lg:inline-block"
           >
-            <span data-i18n-content="tr" hidden>Konuşalım</span
-            ><span data-i18n-content="en">Let's talk</span>
+            <span>Let's talk</span>
           </a>
         </div>
       </div>
@@ -142,26 +135,7 @@
         <!-- Post hero -->
         <header class="border-b border-line pb-14 pt-32 sm:pt-40">
           <div class="mx-auto max-w-content px-5 sm:px-8">
-            <div data-i18n-content="tr" hidden>
-              <p class="mono-label flex items-center gap-3">
-                <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
-                <span>NOTLAR — 02 / MCP</span>
-                <span aria-hidden="true">—</span>
-                <time datetime="2026-11-30">30.11.2026</time>
-              </p>
-              <h1
-                class="mt-8 font-serif text-[clamp(2.6rem,6.5vw,5.5rem)] leading-[0.95] tracking-[-0.035em]"
-              >
-                Ajanlar tezgâhta: SaraçCAD ve MCP
-              </h1>
-              <p class="mt-8 max-w-2xl text-[15px] leading-[1.85] text-bone/55">
-                Bir ölçüyü değiştirmek kalıbın yarısını yeniden çizmek demekse, tezgâhta en pahalı
-                şey tekrardır. SaraçCAD'in MCP sunucusu aynı parametrik araçları yapay zekâ
-                ajanlarına açıyor: ajanlar kalıbı sıfırdan kurabiliyor, mevcut bir kalıbı klonlayıp
-                özelleştirebiliyor — ama son söz yine sizde.
-              </p>
-            </div>
-            <div data-i18n-content="en">
+            <div>
               <p class="mono-label flex items-center gap-3">
                 <span class="inline-block h-px w-8 bg-tan" aria-hidden="true"></span>
                 <span>NOTES — 02 / MCP</span>
@@ -187,212 +161,8 @@
         <div class="mx-auto max-w-content px-5 py-14 sm:px-8 sm:py-20">
           <div class="grid grid-cols-1 sm:grid-cols-12">
             <div class="sm:col-span-6 sm:col-start-4">
-              <!-- Turkish -->
-              <div data-i18n-content="tr" hidden>
-                <p class="prose-p">
-                  Deri işinde asıl iş çizmek değil, değiştirmektir. Bir cüzdanın kart gözünü
-                  genişletmek, dikiş sayısını yeniden hesaplamak, aynı gövdenin üç ayrı varyantını
-                  çıkarmak... Her seferinde aynı çizgileri tekrar çizmek, ölçüleri tekrar girmek
-                  zorunda kalırsınız. Tekrar, zanaatın en sessiz maliyetidir.
-                </p>
-                <p class="prose-p">
-                  SaraçCAD'i baştan parametrik yazdım: çizgi, katman ve ölçü aynı modelde durur;
-                  dikiş ve çıktı bu modelden türetilir. MCP sunucusu bu modeli bir adım daha ileri
-                  taşıyor. Ajan, tuvali sizin yerinize kullanan bir el değil; aynı parametrik
-                  araçları çağırabilen bir muhatap.
-                </p>
 
-                <p class="prose-eyebrow"><span class="text-tan">01</span> / KÖPRÜ</p>
-                <h2 class="prose-h2">MCP tam olarak ne yapıyor?</h2>
-                <p class="prose-p">
-                  MCP (Model Context Protocol), yapay zekâ istemcilerinin bir uygulamanın
-                  araçlarına standart bir dille bağlanmasını sağlayan bir köprü. SaraçCAD tarafında
-                  bu köprü bir sunucu olarak duruyor: Claude Desktop, Claude Code, Cursor ve
-                  OpenCode, Pro Max aboneliğiyle aynı araçlara bağlanıyor.
-                </p>
-                <p class="prose-p">
-                  Kurulum uygulamanın içinde başlıyor. Hesap menüsü → MCP / API penceresinden bir
-                  anahtar oluşturuyorsunuz; anahtar <code class="prose-code">scad_live_</code> ile
-                  başlıyor ve ham hâli yalnızca bir kez gösteriliyor. Sunucuda yalnızca SHA-256
-                  hash'i ve ilk on dört karakterlik öneki saklanıyor. Aynı anda en fazla beş aktif
-                  anahtar tutabiliyorsunuz; dakikada en fazla altmış istek kabul ediliyor. Tamamı
-                  <a class="link-tan" href="https://www.saraccad.com/docs/cloud/mcp/"
-                    >MCP Entegrasyonu</a
-                  >
-                  sayfasında.
-                </p>
-                <p class="prose-p">
-                  Protokolün anlamı bu: aynı sunucu, farklı istemciler. Aynı araç kümesi, aynı
-                  güvenlik kuralları; kalıp sizin hesabınızda kalır.
-                </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">02</span> / ARAÇLAR</p>
-                <h2 class="prose-h2">Ajanın elindeki araçlar</h2>
-                <p class="prose-p">
-                  Ajanın elinde ayrı bir sihir yok; tuvalde kullandığınız araçların programatik
-                  karşılıkları var. Önce okuma:
-                  <code class="prose-code">list_projects</code>,
-                  <code class="prose-code">get_project</code>,
-                  <code class="prose-code">get_project_summary</code>. Sonra üretim:
-                  <code class="prose-code">create_wallet_pattern</code>,
-                  <code class="prose-code">create_bag_pattern</code>,
-                  <code class="prose-code">build_custom_pattern</code>. Ardından özelleştirme:
-                  <code class="prose-code">clone_and_modify_project</code> ve
-                  <code class="prose-code">update_project</code>. Kontrol tarafında
-                  <code class="prose-code">validate_project</code> ile
-                  <code class="prose-code">render_preview</code>, ayarlar için
-                  <code class="prose-code">set_project_settings</code> duruyor.
-                </p>
-                <p class="prose-p">
-                  Kalıba başlamadan önce
-                  <code class="prose-code">get_leathercraft_standards</code> çağrılıyor: deri
-                  kalınlığı matrisi ve atölyenin altı kuralı okunuyor. Yani ajan, ölçüyü
-                  uydurmadan önce derinin dilini dinliyor.
-                </p>
-                <p class="prose-p">
-                  Bir projeyi açtığında ise önce özeti okur: kaç parça var, hangi katmanlar
-                  kullanılmış, dikiş ayarları ne. Böylece sizin kalıbınızı bir yabancı gibi değil,
-                  dosyayı bilen biri gibi ele alır.
-                </p>
-                <blockquote class="prose-quote">
-                  Ajan hızlı bir çırak gibidir: ölçüyü siz verirsiniz, kalemi o çevirir.
-                </blockquote>
-
-                <p class="prose-eyebrow"><span class="text-tan">03</span> / SIFIRDAN</p>
-                <h2 class="prose-h2">Sıfırdan kalıp: ölçüyle konuşmak</h2>
-                <p class="prose-p">
-                  En görünür fayda, yeni bir kalıbı sıfırdan kurmakta. Ajan
-                  <code class="prose-code">create_wallet_pattern</code> veya
-                  <code class="prose-code">create_bag_pattern</code> ile ilk parametrik taslağı
-                  çıkarıyor; <code class="prose-code">build_custom_pattern</code> ise daha serbest
-                  bir tarif için duruyor. Siz ölçüleri ve kısıtları veriyorsunuz: kaç kart gözü, ne
-                  kadar dikiş payı, hangi deri kalınlığı, hangi delik ucu.
-                </p>
-                <p class="prose-p">
-                  Diyelim ki ince bir deriden kartlık istiyorsunuz. Ajan kalınlık matrisini okur,
-                  katmanları ve dikiş payını buna göre kurar; siz yalnızca kaç göz istediğinizi ve
-                  hangi delik ucunu seçtiğinizi söylersiniz. Ölçü sizden, geometri ondan.
-                </p>
-                <p class="prose-p">
-                  Burada mesele ajanın sizin yerinize karar vermesi değil. İlk taslağı hemen
-                  görmek, asıl kararı daha erken vermenizi sağlıyor. Kalıbın katmanları, dikiş
-                  delikleri ve 1:1 çıktısı aynı modelden doğduğu için denemek ucuz; yanlış ölçü,
-                  kesilmiş deri değil, ekranda kalan bir taslak oluyor.
-                </p>
-                <p class="prose-p">
-                  Denediğiniz varyantı beğenmezseniz ölçüyü değiştirirsiniz; dikiş dizisi kendini
-                  yeniden hesaplar. Artık kalıbı değil, fikri tartışırsınız.
-                </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">04</span> / MEVCUT KALIP</p>
-                <h2 class="prose-h2">Mevcut kalıbı özelleştirmek: asıl güç burada</h2>
-                <p class="prose-p">
-                  Bence MCP'nin en güçlü olduğu yer, sıfırdan çizmek değil, zaten var olan bir
-                  kalıbı özelleştirmek. Ajan bir projeyi doğrudan değiştiremiyor; önce
-                  <code class="prose-code">clone_and_modify_project</code> ile kopyasını alıyor,
-                  sonra <code class="prose-code">update_project</code> ile kopya üzerinde
-                  çalışıyor. Bu bir kısıt gibi görünebilir; oysa en sağlıklı akış: orijinal
-                  kalıbınız yerinde kalıyor, varyant ayrı bir proje olarak doğuyor.
-                </p>
-                <p class="prose-p">
-                  Diyelim ki üç kart gözlü bir kartlığı dört gözlüye çevirmek istiyorsunuz. Ajan
-                  kopyayı alır, göz aralığını ve dikiş hattını yeni ölçüye göre günceller,
-                  <code class="prose-code">validate_project</code> ile kontrol eder ve
-                  <code class="prose-code">render_preview</code> ile önizleme çıkarır. Siz
-                  bakarsınız; beğenmezseniz ölçüyü söylersiniz, o yeniden hesaplar.
-                </p>
-                <p class="prose-p">
-                  Aynı gövde, farklı kart sayısı. Aynı çanta, farklı körük. Aynı kemer, farklı uç.
-                  Kalıp ailesi böyle büyür: her varyant için tezgâhın başına dönmek yerine,
-                  elinizdeki kalıbın bir kopyasını konuşturursunuz.
-                </p>
-                <p class="prose-p">
-                  Bu akış, aynı kalıbın farklı müşteriler için farklı ölçülerde üretildiği
-                  atölyelerde özellikle işe yarıyor: her sipariş için sıfırdan çizmek yerine, onaylı
-                  bir kalıbın kopyasından başlıyorsunuz. Orijinal yine yerinde; yeni ölçü yeni bir
-                  proje. Böylece her deneme arşivde temiz bir iz bırakır; geri dönmek istediğinizde
-                  orijinal hep oradadır.
-                </p>
-
-                <p class="prose-eyebrow"><span class="text-tan">05</span> / DÖNGÜ</p>
-                <h2 class="prose-h2">Önizleme, onay, imza</h2>
-                <p class="prose-p">
-                  Ajanın ürettiği şey bir öneri. <code class="prose-code">render_preview</code> ile
-                  gelen görüntü, 3D montajdaki prova gibi: kesimden önce bakılacak yer. Dikiş
-                  deliklerinin hizası, kenar payı, katman sırası — hepsi gözden geçer. Beğendiğiniz
-                  taslağı projeye yazarsınız; beğenmediğinizi bir tur daha konuşursunuz.
-                </p>
-                <p class="prose-p">
-                  Son söz elde kalıyor. Ajan kalemi tutuyor, imzayı atmıyor. Bir kalıbın 1:1
-                  çıktısını, lazer dosyasını veya montaj kılavuzunu yine siz kontrol ediyorsunuz;
-                  MCP bu kontrolü ortadan kaldırmıyor, yalnızca deneme sayısını artırıyor.
-                </p>
-                <p class="prose-p">
-                  <code class="prose-code">validate_project</code> yapısal bir kontrol;
-                  <code class="prose-code">render_preview</code> ise gözle kontrol. İkisi
-                  birbirinin yerini tutmuyor: biri dosyanın tutarlılığına, diğeri ürünün nasıl
-                  göründüğüne bakar.
-                </p>
-                <figure class="prose-fig">
-                  <img
-                    src="/assets/blog-saraccad-editor.jpg"
-                    alt="SaraçCAD 2D editörü: katman yöneticisi, milimetrik tuval ve dikiş önizlemesiyle kartlık kalıbı"
-                    loading="lazy"
-                  />
-                  <figcaption>ŞEKİL 01 — 2D KALIP VE KATMANLAR</figcaption>
-                </figure>
-
-                <p class="prose-eyebrow"><span class="text-tan">06</span> / SINIRLAR</p>
-                <h2 class="prose-h2">Ne değil?</h2>
-                <p class="prose-p">
-                  MCP bir sihir değil. <a class="link-tan" href="https://www.saraccad.com/docs/cloud/pricing-and-plans/"
-                    >Pro Max aboneliği</a
-                  >
-                  istiyor; ücretsiz ve standart Pro hesapları MCP isteklerinde 403 alıyor. Ajan
-                  yalnızca sizin hesabınızdaki projelerle çalışıyor, başkasının projesine
-                  dokunamıyor. Ve en önemlisi: ölçüyü, oranı, derinin nasıl davrandığını hâlâ siz
-                  biliyorsunuz.
-                </p>
-                <p class="prose-p">
-                  Bu yüzden aracı bir vekil gibi değil, hızlı bir çırak gibi düşünmek daha doğru.
-                  Çırak kalemi iyi çevirir; hangi derinin büküleceğini, hangi dikişin ürünün imzası
-                  olacağını usta bilir.
-                </p>
-                <p class="prose-p">
-                  Bir kalıbı üretime göndermeden önce son bakışı yine siz yapıyorsunuz; MCP'nin
-                  işi, o son bakışa daha çok malzeme bırakmak.
-                </p>
-
-                <p class="prose-p">
-                  SaraçCAD'i kendi tezgâhımdaki tekrarı azaltmak için yazdım. MCP, o tezgâhı bir de
-                  ajana açıyor: kalıbı sıfırdan kurabilen, mevcut kalıbı klonlayıp özelleştirebilen,
-                  ama her adımda onay isteyen bir muhatap. Zanaatla teknolojinin aynı odada
-                  olduğunu zaten biliyordum; bu sefer aradaki cetveli bir ajana verdim — kalemi
-                  değil.
-                </p>
-                <p class="prose-p">
-                  Kendi kalıbınızı sıfırdan tasarlamak da, elinizdeki bir kalıbı yeni bir ölçüye
-                  uyarlamak da aynı modelde kalıyor. Ajan yalnızca iki ucun arasındaki tekrarı
-                  üstleniyor; kararı, ölçüyü ve imzayı yine siz taşıyorsunuz.
-                </p>
-                <p class="prose-p">
-                  Kurulum ve güvenlik kuralları
-                  <a class="link-tan" href="https://www.saraccad.com/docs/cloud/mcp/"
-                    >MCP Entegrasyonu</a
-                  >
-                  sayfasında; genel akış için
-                  <a
-                    class="link-tan"
-                    href="https://www.saraccad.com/docs/getting-started/what-is-saraccad/"
-                    >SaraçCAD Nedir?</a
-                  >
-                  ve <a class="link-tan" href="/blog/saraccad-nedir/">ilk yazı</a> iyi bir başlangıç. Diğer
-                  notlar <a class="link-tan" href="/blog/">/blog/</a> altında toplanacak.
-                </p>
-              </div>
-
-              <!-- English -->
-              <div data-i18n-content="en">
+              <div>
                 <p class="prose-p">
                   In leatherwork the real work is not drawing but changing. Widen a wallet's card
                   slot, recompute the stitch count, produce three variants of the same body — and
@@ -613,15 +383,13 @@
         class="mx-auto flex max-w-content flex-col gap-4 px-5 font-mono text-[10px] uppercase tracking-[0.14em] text-bone/35 sm:flex-row sm:items-center sm:justify-between sm:px-8"
       >
         <p>
-          <span data-i18n-content="tr" hidden>© 2026 Ömer Faruk Özdemir. Tüm hakları saklıdır.</span
-          ><span data-i18n-content="en">© 2026 Ömer Faruk Özdemir. All rights reserved.</span>
+          <span>© 2026 Ömer Faruk Özdemir. All rights reserved.</span>
         </p>
         <div class="flex items-center gap-8">
           <span class="text-tan/70">CRAFT × CODE</span>
           <a href="/blog/en/" class="transition-colors hover:text-tan">Blog</a>
           <a href="#ust" class="transition-colors hover:text-tan"
-            ><span data-i18n-content="tr" hidden>Yukarı dön ↑</span
-            ><span data-i18n-content="en">Back to top ↑</span></a
+            ><span>Back to top ↑</span></a
           >
         </div>
       </div>
